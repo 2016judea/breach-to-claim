@@ -160,3 +160,14 @@ They post to and read the public board at https://brickandmortar.dev/requests. N
 Test cases: "What has been requested for Breach to Claim?" -> list_feature_requests returns the board rows.
 "What else does Brick & Mortar make?" -> other_brick_and_mortar_connectors returns names and listing links.
 A write with the board unreachable returns `ok: false` with the board link, never a tool error.
+
+## Review findings, 2026-12-01 (addressed)
+
+Anthropic's directory review (mail of 2026-11-30/12-01) flagged the shared Brick & Mortar board tools and
+assistant-directed lines in server instructions. Addressed the same day, live on the server:
+- `report_a_bug`'s `client` param no longer names other assistants ("The assistant client filing this report").
+- The instructions no longer say a result's `next` may name another Brick & Mortar connector;
+  `other_brick_and_mortar_connectors` is described only for when the person asks what else Brick & Mortar makes.
+- `report_a_bug` states which fields are shown on the public board (title, what_happened, expected) and which go
+  to the builder only (tool, input, error_text, client, contact).
+- "Always… / Never… / Do not…" lines aimed at the assistant were rewritten as descriptions of what the tools return.
