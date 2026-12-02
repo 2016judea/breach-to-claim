@@ -1,18 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-01T00:14:33.649Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-02T09:10:11.391Z.
 
-- 69 settlements open for claims; 40 close within 30 days, 13 within 7.
+- 65 settlements open for claims; 36 close within 30 days, 9 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Evernorth Health](https://breach-to-claim.vercel.app/s/evernorth-health-privacy/): claim by 2026-12-01, up to $15
-- [GeoTek](https://breach-to-claim.vercel.app/s/geotek/): claim by 2026-12-01, up to $2,000
-- [B.D. Holt Co.](https://breach-to-claim.vercel.app/s/b-d-holt-co/): claim by 2026-12-01, up to $5,000
-- [Steel Warehouse Company](https://breach-to-claim.vercel.app/s/steel-warehouse-company/): claim by 2026-12-01, up to $5,000
 - [Seattle Public Schools](https://breach-to-claim.vercel.app/s/seattle-public-schools/): claim by 2026-12-02
 - [Inotiv](https://breach-to-claim.vercel.app/s/inotiv/): claim by 2026-12-02, up to $4,000
 - [Institute for Human Resources and Services](https://breach-to-claim.vercel.app/s/institute-for-human-resources-and-services/): claim by 2026-12-02, up to $2,000
