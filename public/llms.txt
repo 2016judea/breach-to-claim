@@ -1,15 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-03T13:37:42.363Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-04T19:51:32.501Z.
 
-- 61 settlements open for claims; 32 close within 30 days, 6 within 7.
+- 60 settlements open for claims; 31 close within 30 days, 5 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Fertility Centers of Illinois](https://breach-to-claim.vercel.app/s/fertility-centers-of-illinois-privacy/): claim by 2026-12-03
 - [ITS Technologies & Logistics](https://breach-to-claim.vercel.app/s/its-technologies-and-logistics-privacy/): claim by 2026-12-04, up to $964
 - [USC Arcadia Hospital](https://breach-to-claim.vercel.app/s/usc-arcadia-hospital-privacy/): claim by 2026-12-07
 - [Wayne Memorial Hospital Auxiliary](https://breach-to-claim.vercel.app/s/wayne-memorial-hospital-auxiliary/): claim by 2026-12-07
