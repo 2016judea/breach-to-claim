@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:51:32.501Z",
+ "generated_at": "2026-12-05T19:24:10.375Z",
  "model": "claude-opus-5-5",
  "settlements": [
   {
@@ -89,7 +89,7 @@
     "https://ccudatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:00.221Z",
+   "verified_at": "2026-12-05T19:19:32.926Z",
    "page_hash": "e46083c63f9353d2",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -187,7 +187,7 @@
     "https://mhadatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:43.940Z",
+   "verified_at": "2026-12-05T19:22:19.203Z",
    "page_hash": "2de2e46301400dc9",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -274,7 +274,7 @@
     "https://migdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:49.574Z",
+   "verified_at": "2026-12-05T19:22:25.263Z",
    "page_hash": "fb25682d940413dd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -363,7 +363,7 @@
     "https://ljgdatasettlement.com/important-deadlines/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:25.817Z",
+   "verified_at": "2026-12-05T19:22:00.865Z",
    "page_hash": "eee795d75f69d38d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -452,7 +452,7 @@
     "https://vasindasdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:09.132Z",
+   "verified_at": "2026-12-05T19:23:46.461Z",
    "page_hash": "462e8448e9a2e1d1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -538,7 +538,7 @@
     "https://lscdatasettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:34.601Z",
+   "verified_at": "2026-12-05T19:22:09.640Z",
    "page_hash": "7fbe19a35f14b5a4",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -637,7 +637,7 @@
     "https://flbdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:09.115Z",
+   "verified_at": "2026-12-05T19:20:42.754Z",
    "page_hash": "6f92758b7acd0c3c",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -719,7 +719,7 @@
     "https://www.skin360bipasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:41.507Z",
+   "verified_at": "2026-12-05T19:23:18.742Z",
    "page_hash": "fdb53352dffd1d37",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -793,7 +793,7 @@
     "https://bekdataincidentsettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:24.185Z",
+   "verified_at": "2026-12-05T19:18:57.995Z",
    "page_hash": "41596a00aab30cab",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -881,7 +881,7 @@
     "https://cpapdataincidentsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:28.504Z",
+   "verified_at": "2026-12-05T19:20:01.502Z",
    "page_hash": "a4f623330b61c29e",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -970,7 +970,7 @@
     "https://finastradatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:06.104Z",
+   "verified_at": "2026-12-05T19:20:39.721Z",
    "page_hash": "e34b8cf4f005cda5",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1059,7 +1059,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Hire Velocity",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "jacksdatabreachsettlement.com",
@@ -1153,7 +1153,7 @@
     "https://jacksdatabreachsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:57.946Z",
+   "verified_at": "2026-12-05T19:21:31.823Z",
    "page_hash": "87828499e2f939f3",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1230,7 +1230,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Evernorth Health",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "geotekcyberincident.com",
@@ -1312,7 +1312,7 @@
     "https://geotekcyberincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:14.648Z",
+   "verified_at": "2026-12-05T19:20:48.181Z",
    "page_hash": "6d1b14d37ea432c2",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1408,7 +1408,7 @@
     "https://holtgroupdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:27.861Z",
+   "verified_at": "2026-12-05T19:21:01.540Z",
    "page_hash": "830f0170c3d7d3fe",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1507,7 +1507,7 @@
     "https://steelwarehousedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:47.107Z",
+   "verified_at": "2026-12-05T19:23:24.164Z",
    "page_hash": "1399db8fb1b5be35",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1571,7 +1571,7 @@
     "https://carruthsettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:51.806Z",
+   "verified_at": "2026-12-05T19:19:25.154Z",
    "page_hash": "b1763d8092024757",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1671,7 +1671,7 @@
     "https://inotivdatabreachsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:43.094Z",
+   "verified_at": "2026-12-05T19:21:16.780Z",
    "page_hash": "fb803bb10696e6ed",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1762,7 +1762,7 @@
     "https://institutehrdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:45.873Z",
+   "verified_at": "2026-12-05T19:21:19.507Z",
    "page_hash": "d14b24661ae245eb",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1862,7 +1862,7 @@
     "https://safefleetdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:32.745Z",
+   "verified_at": "2026-12-05T19:23:09.802Z",
    "page_hash": "4c5dcdc8724493e1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1939,7 +1939,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Fertility Centers of Illinois",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "itsbipasettlement.com",
@@ -2009,7 +2009,7 @@
     "https://itsbipasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:55.042Z",
+   "verified_at": "2026-12-05T19:21:28.904Z",
    "page_hash": "023e282eead172dd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2084,7 +2084,7 @@
     "https://uscarcadiahospitalsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:03.375Z",
+   "verified_at": "2026-12-05T19:23:40.820Z",
    "page_hash": "c72388ed8c65325b",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2167,7 +2167,7 @@
     "https://www.wmhdatasettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:23.710Z",
+   "verified_at": "2026-12-05T19:24:01.465Z",
    "page_hash": "b30aefcab055fc7d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2264,7 +2264,7 @@
     "https://bhsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:30.008Z",
+   "verified_at": "2026-12-05T19:19:03.430Z",
    "page_hash": "ce03d99fcb96308a",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2369,7 +2369,7 @@
     "https://mcleandatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:37.333Z",
+   "verified_at": "2026-12-05T19:22:12.571Z",
    "page_hash": "81dd68c0a96a1b5a",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2481,7 +2481,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Kimco Staffing Services",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "bnhdatasettlement.com",
@@ -2569,7 +2569,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Brockton Neighborhood Health Center",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "brandtequitiessettlement.com",
@@ -2654,7 +2654,7 @@
     "https://brandtequitiessettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:42.008Z",
+   "verified_at": "2026-12-05T19:19:15.621Z",
    "page_hash": "4336c536e2bf522d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2759,7 +2759,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Fairmont Federal Credit Union",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "asurebipasettlement.com",
@@ -2826,7 +2826,7 @@
     "https://asurebipasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:16.266Z",
+   "verified_at": "2026-12-05T19:18:50.292Z",
    "page_hash": "7f105d4552b47171",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2916,7 +2916,7 @@
     "https://benworthdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:27.140Z",
+   "verified_at": "2026-12-05T19:19:00.690Z",
    "page_hash": "60c7d83af999897a",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2992,7 +2992,7 @@
     "https://datasettlementecsi.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:33.559Z",
+   "verified_at": "2026-12-05T19:20:06.348Z",
    "page_hash": "f93f159409bc247d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3092,7 +3092,7 @@
     "https://etairoshealthsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:55.796Z",
+   "verified_at": "2026-12-05T19:20:29.236Z",
    "page_hash": "14b10737d155c66e",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3194,7 +3194,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Auxilio Mutuo",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "ircsettlement.com",
@@ -3303,7 +3303,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "American Renal Management",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "telmatedatabreachsettlement.com",
@@ -3397,7 +3397,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Telmate",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "efidatasettlement.com",
@@ -3498,7 +3498,7 @@
     "https://efidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:49.331Z",
+   "verified_at": "2026-12-05T19:20:22.815Z",
    "page_hash": "d20750a0a92768de",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3590,7 +3590,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "TRC Staffing Services",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "jbssettlement.com",
@@ -3667,7 +3667,7 @@
     "https://www.jbssettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:00.129Z",
+   "verified_at": "2026-12-05T19:21:34.360Z",
    "page_hash": "f0def5b23d9e9cfd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3772,7 +3772,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Antigo Construction",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "cbizdatabreachsettlement.com",
@@ -3848,7 +3848,7 @@
     "https://cbizdatabreachsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:54.514Z",
+   "verified_at": "2026-12-05T19:19:27.903Z",
    "page_hash": "34d114974b9d6bf3",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3923,7 +3923,7 @@
     "https://azlaborforcesettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:19.169Z",
+   "verified_at": "2026-12-05T19:18:53.270Z",
    "page_hash": "5e20e9a8b3bd46eb",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4014,7 +4014,7 @@
     "https://chimientidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:07.048Z",
+   "verified_at": "2026-12-05T19:19:40.124Z",
    "page_hash": "03c54253f3361ebb",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4108,7 +4108,7 @@
     "https://graybackforestrydatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:18.564Z",
+   "verified_at": "2026-12-05T19:20:51.978Z",
    "page_hash": "7fca6f49c05f67bc",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4190,7 +4190,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Missouri Delta Medical Center",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "phsettlement.com",
@@ -4283,7 +4283,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Prime Healthcare Services",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "spaldataincident.com",
@@ -4384,7 +4384,7 @@
     "https://spaldataincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:44.219Z",
+   "verified_at": "2026-12-05T19:23:21.418Z",
    "page_hash": "2a443d6c57fa0c96",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4486,7 +4486,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Cardiology Associates of Mobile",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "sirvadatasettlement.com",
@@ -4603,7 +4603,7 @@
     "https://sirvadatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:39.202Z",
+   "verified_at": "2026-12-05T19:23:16.540Z",
    "page_hash": "58134b94726a25b6",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4709,7 +4709,7 @@
     "https://bauersecurityincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:21.871Z",
+   "verified_at": "2026-12-05T19:18:55.987Z",
    "page_hash": "18e3b100d9cb680a",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4805,7 +4805,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Roseland Community Hospital Association",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "amcadatabreachsettlement-saca.com",
@@ -4905,7 +4905,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Sonic Healthcare U.S.A.",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "riversidedatasettlement.com",
@@ -5001,7 +5001,7 @@
     "https://riversidedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:26.268Z",
+   "verified_at": "2026-12-05T19:23:03.157Z",
    "page_hash": "49508816cbee2129",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5095,7 +5095,7 @@
     "https://redcoatssettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:20.781Z",
+   "verified_at": "2026-12-05T19:22:57.738Z",
    "page_hash": "6a0faa167885e387",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5186,7 +5186,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Washington Gastroenterology",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "compumedicssettlement.com",
@@ -5267,7 +5267,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Compumedics USA",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "nysiddatasettlement.com",
@@ -5372,7 +5372,7 @@
     "https://nysiddatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:01.256Z",
+   "verified_at": "2026-12-05T19:22:37.022Z",
    "page_hash": "2e53ba592e8ad30f",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5478,7 +5478,7 @@
     "https://lowedataincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:28.533Z",
+   "verified_at": "2026-12-05T19:22:03.817Z",
    "page_hash": "6486f50c92c2ea54",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5575,7 +5575,7 @@
     "https://renkimdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:23.497Z",
+   "verified_at": "2026-12-05T19:23:00.452Z",
    "page_hash": "8b3ef5054b162e46",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5674,7 +5674,7 @@
     "https://woodlochsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:26.391Z",
+   "verified_at": "2026-12-05T19:24:04.524Z",
    "page_hash": "dbe3f8b7b598922d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5769,7 +5769,7 @@
     "https://blueridgedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:46:35.518Z",
+   "verified_at": "2026-12-05T19:19:08.895Z",
    "page_hash": "162701d49bfa96a1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5856,7 +5856,7 @@
     "https://cfisettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:04.259Z",
+   "verified_at": "2026-12-05T19:19:37.020Z",
    "page_hash": "e4c36a52fac6fcb7",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5953,7 +5953,7 @@
     "https://vsidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:15.610Z",
+   "verified_at": "2026-12-05T19:23:53.100Z",
    "page_hash": "8585f746d692b3bc",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6050,7 +6050,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "DaVita",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "hrmcdatasettlement.com",
@@ -6138,7 +6138,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Hampton Regional Medical Center",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "kiscosettlement.com",
@@ -6236,7 +6236,7 @@
     "https://www.kiscosettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:49:09.760Z",
+   "verified_at": "2026-12-05T19:21:44.718Z",
    "page_hash": "e82ffecdc969c021",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6338,7 +6338,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Warrior Met Coal",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "columbiauniversitydatasettlement.com",
@@ -6424,7 +6424,7 @@
     "https://columbiauniversitydatasettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:18.266Z",
+   "verified_at": "2026-12-05T19:19:51.324Z",
    "page_hash": "320248f805fc5244",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6508,7 +6508,7 @@
     "https://www.wmgdatasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:21.575Z",
+   "verified_at": "2026-12-05T19:23:58.837Z",
    "page_hash": "2a9e0baaeb248c09",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6606,7 +6606,7 @@
     "https://cqtcybersettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:31.228Z",
+   "verified_at": "2026-12-05T19:20:04.238Z",
    "page_hash": "5a74430cd8803531",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6684,7 +6684,7 @@
     "https://disettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:40.029Z",
+   "verified_at": "2026-12-05T19:20:12.804Z",
    "page_hash": "aa7abe957b364dc3",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6775,7 +6775,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Doctors Imaging Group",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "academymortgagesettlement.com",
@@ -6869,7 +6869,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Academy Mortgage Corporation",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "usmsettlement.com",
@@ -6962,7 +6962,7 @@
     "https://usmsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:06.157Z",
+   "verified_at": "2026-12-05T19:23:43.523Z",
    "page_hash": "c0ebc85b5210b4de",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7051,7 +7051,7 @@
     "https://dothousedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:47:42.735Z",
+   "verified_at": "2026-12-05T19:20:16.091Z",
    "page_hash": "a2ea8de19d37dd60",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7145,7 +7145,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Johnson Controls",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "yumasettlement.com",
@@ -7236,7 +7236,7 @@
     "https://www.yumasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:28.722Z",
+   "verified_at": "2026-12-05T19:24:06.576Z",
    "page_hash": "ec2879d72c39b752",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7353,7 +7353,7 @@
     "https://internationalcoffeesettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:48.590Z",
+   "verified_at": "2026-12-05T19:21:22.177Z",
    "page_hash": "40186ed45eb895b1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7458,7 +7458,7 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Covenant Health",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "tenetpixelsettlement.com",
@@ -7533,7 +7533,7 @@
     "https://tenetpixelsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:55.859Z",
+   "verified_at": "2026-12-05T19:23:32.793Z",
    "page_hash": "faf5a9d67850b984",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7581,7 +7581,7 @@
     "https://goodrxprivacysettlement.com/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:48:15.856Z",
+   "verified_at": "2026-12-05T19:20:49.272Z",
    "page_hash": "6fb376a2335ab84c",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7652,7 +7652,7 @@
     "https://phaseiidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:50:08.985Z",
+   "verified_at": "2026-12-05T19:22:44.954Z",
    "page_hash": "eac6bb4b0673fa9b",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7735,7 +7735,7 @@
     "https://zumbavppasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-04T19:51:31.475Z",
+   "verified_at": "2026-12-05T19:24:09.328Z",
    "page_hash": "525127f9ec162a49",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7748,14 +7748,14 @@
    "url": "https://arcaredatasettlement.com/",
    "name_hint": "Arcare",
    "skip_reason": "site walls automated reading",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "assets-us-01.kc-usercontent.com",
    "url": "https://assets-us-01.kc-usercontent.com/",
    "name_hint": "gofo biometric privacy lawsuit",
    "skip_reason": "site did not load",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "bigforkvalleydatasettlement.com",
@@ -7768,7 +7768,7 @@
    "url": "https://brprivacysettlement.com/",
    "name_hint": "Blank Rome",
    "skip_reason": "site walls automated reading",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "ccphcclassaction.com",
@@ -7783,7 +7783,7 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "9b8ad6e90715abb0",
-   "verified_at": "2026-12-04T19:47:01.477Z"
+   "verified_at": "2026-12-05T19:19:34.055Z"
   },
   {
    "official_site_key": "claim.brprivacysettlement.com",
@@ -7792,7 +7792,7 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "50c33265c9084459",
-   "verified_at": "2026-12-04T19:47:12.178Z"
+   "verified_at": "2026-12-05T19:19:45.680Z"
   },
   {
    "official_site_key": "gatewaydataincidentsettlement.com",
@@ -7825,7 +7825,7 @@
    "kind": "privacy_tracking",
    "skip_reason": "not a settlement taking claims",
    "page_hash": "ad3169907d7c728a",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "lacountymcjmasssearchsettlement.com",
@@ -7834,14 +7834,14 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "1031241cceeb4745",
-   "verified_at": "2026-12-04T19:49:16.179Z"
+   "verified_at": "2026-12-05T19:21:51.172Z"
   },
   {
    "official_site_key": "lakeregionalsettlement.com",
    "url": "https://lakeregionalsettlement.com/",
    "name_hint": "Lake Regional Health System",
    "skip_reason": "site walls automated reading",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "lakesidesettlement.com",
@@ -7854,7 +7854,7 @@
    "url": "https://lpdataincident.com/",
    "name_hint": "lp data incident",
    "skip_reason": "site walls automated reading",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "midmichiganmedicaldatasettlement.com",
@@ -7873,7 +7873,7 @@
    "url": "https://nbssettlement.com/",
    "name_hint": "nbs data settlement",
    "skip_reason": "site walls automated reading",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "nevrocorpdataincidentsettlement.com",
@@ -7886,14 +7886,14 @@
    "url": "https://parkdentaldatasecuritysettlement.com/",
    "name_hint": "Park Dental",
    "skip_reason": "site walls automated reading",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "pcsdatasettlement.com",
    "url": "https://pcsdatasettlement.com/",
    "name_hint": "pcs data settlement",
    "skip_reason": "site did not load",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "pohnssettlement.com",
@@ -7912,7 +7912,7 @@
    "url": "https://simplilearnprivacysettlement.com/",
    "name_hint": "Simplilearn",
    "skip_reason": "site walls automated reading",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "svdpdatasettlement.com",
@@ -7925,7 +7925,7 @@
    "url": "https://ufcw7datasettlement.com/",
    "name_hint": "United Food and Commercial Workers Union",
    "skip_reason": "site did not load",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   },
   {
    "official_site_key": "venetianlasvegassettlement.com",
@@ -7934,7 +7934,7 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "7ce37ea3b209bceb",
-   "last_read_failed": "2026-12-04"
+   "last_read_failed": "2026-12-05"
   }
  ]
 }
