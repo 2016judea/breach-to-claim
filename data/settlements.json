@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:39:38.900Z",
+ "generated_at": "2026-12-08T22:33:20.267Z",
  "model": "claude-opus-5-5",
  "settlements": [
   {
@@ -89,7 +89,7 @@
     "https://ccudatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:56.569Z",
+   "verified_at": "2026-12-08T22:28:09.203Z",
    "page_hash": "e46083c63f9353d2",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -187,7 +187,7 @@
     "https://mhadatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:37:44.802Z",
+   "verified_at": "2026-12-08T22:31:17.246Z",
    "page_hash": "2de2e46301400dc9",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -274,7 +274,7 @@
     "https://migdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:37:50.719Z",
+   "verified_at": "2026-12-08T22:31:23.490Z",
    "page_hash": "fb25682d940413dd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -363,7 +363,7 @@
     "https://ljgdatasettlement.com/important-deadlines/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:37:26.355Z",
+   "verified_at": "2026-12-08T22:30:57.396Z",
    "page_hash": "eee795d75f69d38d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -452,7 +452,7 @@
     "https://vasindasdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:12.986Z",
+   "verified_at": "2026-12-08T22:32:53.045Z",
    "page_hash": "462e8448e9a2e1d1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -538,7 +538,7 @@
     "https://lscdatasettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:37:35.389Z",
+   "verified_at": "2026-12-08T22:31:06.725Z",
    "page_hash": "7fbe19a35f14b5a4",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -637,8 +637,8 @@
     "https://flbdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:06.312Z",
-   "page_hash": "6f92758b7acd0c3c",
+   "verified_at": "2026-12-08T22:29:21.747Z",
+   "page_hash": "b89a6102d0b95d19",
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Fujifilm Diosynth Biotechnologies U.S.A."
@@ -719,7 +719,7 @@
     "https://www.skin360bipasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:44.650Z",
+   "verified_at": "2026-12-08T22:32:23.126Z",
    "page_hash": "fdb53352dffd1d37",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -793,7 +793,7 @@
     "https://bekdataincidentsettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:19.569Z",
+   "verified_at": "2026-12-08T22:27:32.760Z",
    "page_hash": "41596a00aab30cab",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -881,7 +881,7 @@
     "https://cpapdataincidentsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:24.787Z",
+   "verified_at": "2026-12-08T22:28:38.106Z",
    "page_hash": "a4f623330b61c29e",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -974,7 +974,8 @@
    "page_hash": "e34b8cf4f005cda5",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Finastra Technology"
+   "name": "Finastra Technology",
+   "stale": "The official site changed since it was read; check its dates there."
   },
   {
    "official_site_key": "hirevelocitysettlement.com",
@@ -1054,8 +1055,8 @@
     "https://hirevelocitysettlement.com/faq"
    ],
    "read_via": "browser",
-   "verified_at": "2026-11-19T22:02:59.877Z",
-   "page_hash": "aa522c5e78648b70",
+   "verified_at": "2026-12-08T22:29:42.969Z",
+   "page_hash": "43ca721ad6518eb5",
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Hire Velocity",
@@ -1153,7 +1154,7 @@
     "https://jacksdatabreachsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:56.982Z",
+   "verified_at": "2026-12-08T22:30:17.973Z",
    "page_hash": "87828499e2f939f3",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1312,7 +1313,7 @@
     "https://geotekcyberincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:12.204Z",
+   "verified_at": "2026-12-08T22:29:28.101Z",
    "page_hash": "6d1b14d37ea432c2",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1408,7 +1409,7 @@
     "https://holtgroupdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:25.764Z",
+   "verified_at": "2026-12-08T22:29:45.987Z",
    "page_hash": "830f0170c3d7d3fe",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1507,7 +1508,7 @@
     "https://steelwarehousedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:50.422Z",
+   "verified_at": "2026-12-08T22:32:29.665Z",
    "page_hash": "1399db8fb1b5be35",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1571,7 +1572,7 @@
     "https://carruthsettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:47.989Z",
+   "verified_at": "2026-12-08T22:28:00.932Z",
    "page_hash": "b1763d8092024757",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1671,7 +1672,7 @@
     "https://inotivdatabreachsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:41.434Z",
+   "verified_at": "2026-12-08T22:30:02.370Z",
    "page_hash": "fb803bb10696e6ed",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1762,7 +1763,7 @@
     "https://institutehrdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:44.415Z",
+   "verified_at": "2026-12-08T22:30:05.382Z",
    "page_hash": "d14b24661ae245eb",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1862,7 +1863,7 @@
     "https://safefleetdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:35.680Z",
+   "verified_at": "2026-12-08T22:32:13.497Z",
    "page_hash": "4c5dcdc8724493e1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2009,7 +2010,7 @@
     "https://itsbipasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:53.985Z",
+   "verified_at": "2026-12-08T22:30:15.116Z",
    "page_hash": "023e282eead172dd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2084,7 +2085,7 @@
     "https://uscarcadiahospitalsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:07.230Z",
+   "verified_at": "2026-12-08T22:32:46.711Z",
    "page_hash": "c72388ed8c65325b",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2167,8 +2168,8 @@
     "https://www.wmhdatasettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:29.898Z",
-   "page_hash": "b30aefcab055fc7d",
+   "verified_at": "2026-12-08T22:33:10.845Z",
+   "page_hash": "0722e0b0c6ecbdec",
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Wayne Memorial Hospital Auxiliary"
@@ -2264,8 +2265,8 @@
     "https://bhsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:25.462Z",
-   "page_hash": "ce03d99fcb96308a",
+   "verified_at": "2026-12-08T22:27:38.356Z",
+   "page_hash": "82fba886a065f80e",
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Baptist Health"
@@ -2369,7 +2370,7 @@
     "https://mcleandatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:37:38.221Z",
+   "verified_at": "2026-12-08T22:31:09.527Z",
    "page_hash": "81dd68c0a96a1b5a",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2654,7 +2655,7 @@
     "https://brandtequitiessettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:38.109Z",
+   "verified_at": "2026-12-08T22:27:51.020Z",
    "page_hash": "4336c536e2bf522d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2827,7 +2828,7 @@
     "https://asurebipasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:11.445Z",
+   "verified_at": "2026-12-08T22:27:24.633Z",
    "page_hash": "7f105d4552b47171",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2917,7 +2918,7 @@
     "https://benworthdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:22.550Z",
+   "verified_at": "2026-12-08T22:27:35.569Z",
    "page_hash": "60c7d83af999897a",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2993,7 +2994,7 @@
     "https://datasettlementecsi.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:30.026Z",
+   "verified_at": "2026-12-08T22:28:43.349Z",
    "page_hash": "f93f159409bc247d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3093,7 +3094,7 @@
     "https://etairoshealthsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:52.933Z",
+   "verified_at": "2026-12-08T22:29:06.995Z",
    "page_hash": "14b10737d155c66e",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3499,7 +3500,7 @@
     "https://efidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:46.386Z",
+   "verified_at": "2026-12-08T22:29:00.218Z",
    "page_hash": "d20750a0a92768de",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3668,7 +3669,7 @@
     "https://www.jbssettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:59.385Z",
+   "verified_at": "2026-12-08T22:30:20.137Z",
    "page_hash": "f0def5b23d9e9cfd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3849,7 +3850,7 @@
     "https://cbizdatabreachsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:50.783Z",
+   "verified_at": "2026-12-08T22:28:03.954Z",
    "page_hash": "34d114974b9d6bf3",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3924,7 +3925,7 @@
     "https://azlaborforcesettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:14.210Z",
+   "verified_at": "2026-12-08T22:27:27.519Z",
    "page_hash": "5e20e9a8b3bd46eb",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4015,7 +4016,7 @@
     "https://chimientidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:03.708Z",
+   "verified_at": "2026-12-08T22:28:16.578Z",
    "page_hash": "03c54253f3361ebb",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4109,7 +4110,7 @@
     "https://graybackforestrydatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:16.275Z",
+   "verified_at": "2026-12-08T22:29:32.235Z",
    "page_hash": "7fca6f49c05f67bc",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4385,7 +4386,7 @@
     "https://spaldataincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:47.588Z",
+   "verified_at": "2026-12-08T22:32:26.208Z",
    "page_hash": "2a443d6c57fa0c96",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4604,7 +4605,7 @@
     "https://sirvadatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:42.338Z",
+   "verified_at": "2026-12-08T22:32:20.576Z",
    "page_hash": "58134b94726a25b6",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4710,7 +4711,7 @@
     "https://bauersecurityincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:17.141Z",
+   "verified_at": "2026-12-08T22:27:30.597Z",
    "page_hash": "18e3b100d9cb680a",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -4801,8 +4802,8 @@
     "https://roselandsettlement.com/faq"
    ],
    "read_via": "browser",
-   "verified_at": "2026-12-06T19:24:27.262Z",
-   "page_hash": "899e303381619172",
+   "verified_at": "2026-12-08T22:32:10.291Z",
+   "page_hash": "2cb3913c43e7b286",
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Roseland Community Hospital Association",
@@ -5002,7 +5003,7 @@
     "https://riversidedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:28.880Z",
+   "verified_at": "2026-12-08T22:32:02.377Z",
    "page_hash": "49508816cbee2129",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5096,7 +5097,7 @@
     "https://redcoatssettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:23.154Z",
+   "verified_at": "2026-12-08T22:31:56.492Z",
    "page_hash": "6a0faa167885e387",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5373,7 +5374,7 @@
     "https://nysiddatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:02.710Z",
+   "verified_at": "2026-12-08T22:31:35.342Z",
    "page_hash": "2e53ba592e8ad30f",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5479,7 +5480,7 @@
     "https://lowedataincident.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:37:29.240Z",
+   "verified_at": "2026-12-08T22:31:00.722Z",
    "page_hash": "6486f50c92c2ea54",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5576,7 +5577,7 @@
     "https://renkimdatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:25.933Z",
+   "verified_at": "2026-12-08T22:31:59.319Z",
    "page_hash": "8b3ef5054b162e46",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5675,7 +5676,7 @@
     "https://woodlochsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:32.761Z",
+   "verified_at": "2026-12-08T22:33:14.079Z",
    "page_hash": "dbe3f8b7b598922d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5770,7 +5771,7 @@
     "https://blueridgedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:34:31.250Z",
+   "verified_at": "2026-12-08T22:27:44.048Z",
    "page_hash": "162701d49bfa96a1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5857,7 +5858,7 @@
     "https://cfisettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:00.878Z",
+   "verified_at": "2026-12-08T22:28:13.496Z",
    "page_hash": "e4c36a52fac6fcb7",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5954,7 +5955,7 @@
     "https://vsidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:21.899Z",
+   "verified_at": "2026-12-08T22:33:02.342Z",
    "page_hash": "8585f746d692b3bc",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6237,7 +6238,7 @@
     "https://www.kiscosettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:37:09.146Z",
+   "verified_at": "2026-12-08T22:30:30.619Z",
    "page_hash": "e82ffecdc969c021",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6425,7 +6426,7 @@
     "https://columbiauniversitydatasettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:14.362Z",
+   "verified_at": "2026-12-08T22:28:27.137Z",
    "page_hash": "320248f805fc5244",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6509,7 +6510,7 @@
     "https://www.wmgdatasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:27.895Z",
+   "verified_at": "2026-12-08T22:33:08.698Z",
    "page_hash": "2a9e0baaeb248c09",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6607,7 +6608,7 @@
     "https://cqtcybersettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:27.608Z",
+   "verified_at": "2026-12-08T22:28:41.178Z",
    "page_hash": "5a74430cd8803531",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6685,7 +6686,7 @@
     "https://disettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:36.633Z",
+   "verified_at": "2026-12-08T22:28:50.270Z",
    "page_hash": "aa7abe957b364dc3",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6963,7 +6964,7 @@
     "https://usmsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:10.118Z",
+   "verified_at": "2026-12-08T22:32:49.838Z",
    "page_hash": "c0ebc85b5210b4de",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7052,7 +7053,7 @@
     "https://dothousedatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:35:39.653Z",
+   "verified_at": "2026-12-08T22:28:53.280Z",
    "page_hash": "a2ea8de19d37dd60",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7237,7 +7238,7 @@
     "https://www.yumasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:35.118Z",
+   "verified_at": "2026-12-08T22:33:16.414Z",
    "page_hash": "ec2879d72c39b752",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7354,7 +7355,7 @@
     "https://internationalcoffeesettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:47.346Z",
+   "verified_at": "2026-12-08T22:30:08.203Z",
    "page_hash": "40186ed45eb895b1",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7534,7 +7535,7 @@
     "https://tenetpixelsettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:59.377Z",
+   "verified_at": "2026-12-08T22:32:38.813Z",
    "page_hash": "faf5a9d67850b984",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7582,7 +7583,7 @@
     "https://goodrxprivacysettlement.com/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:36:13.366Z",
+   "verified_at": "2026-12-08T22:29:29.199Z",
    "page_hash": "6fb376a2335ab84c",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7653,7 +7654,7 @@
     "https://phaseiidatasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:38:10.648Z",
+   "verified_at": "2026-12-08T22:31:43.938Z",
    "page_hash": "eac6bb4b0673fa9b",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7736,7 +7737,7 @@
     "https://zumbavppasettlement.com/dates/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-08T00:39:37.867Z",
+   "verified_at": "2026-12-08T22:33:19.227Z",
    "page_hash": "525127f9ec162a49",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7784,7 +7785,7 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "9b8ad6e90715abb0",
-   "verified_at": "2026-12-08T00:34:57.880Z"
+   "verified_at": "2026-12-08T22:28:10.443Z"
   },
   {
    "official_site_key": "claim.brprivacysettlement.com",
@@ -7793,7 +7794,7 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "50c33265c9084459",
-   "verified_at": "2026-12-08T00:35:08.231Z"
+   "verified_at": "2026-12-08T22:28:21.144Z"
   },
   {
    "official_site_key": "gatewaydataincidentsettlement.com",
@@ -7835,7 +7836,7 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "1031241cceeb4745",
-   "verified_at": "2026-12-08T00:37:15.806Z"
+   "verified_at": "2026-12-08T22:30:37.479Z"
   },
   {
    "official_site_key": "lakeregionalsettlement.com",
