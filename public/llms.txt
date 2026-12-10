@@ -1,15 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-08T22:33:20.267Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-10T01:39:44.034Z.
 
-- 57 settlements open for claims; 31 close within 30 days, 3 within 7.
+- 56 settlements open for claims; 30 close within 30 days, 4 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Baptist Health](https://breach-to-claim.vercel.app/s/baptist-health/): claim by 2026-12-08, up to $4,000
 - [McLean Mortgage Corporation](https://breach-to-claim.vercel.app/s/mclean-mortgage-corporation/): claim by 2026-12-10, up to $4,000
 - [Kimco Staffing Services](https://breach-to-claim.vercel.app/s/kimco-staffing-services/): claim by 2026-12-15, up to $5,000
 - [Brockton Neighborhood Health Center](https://breach-to-claim.vercel.app/s/brockton-neighborhood-health-center/): claim by 2026-12-16, up to $2,500

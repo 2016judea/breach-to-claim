@@ -1,100 +1,7 @@
 {
- "generated_at": "2026-12-08T22:33:20.267Z",
+ "generated_at": "2026-12-10T01:39:44.034Z",
  "method": "https://breach-to-claim.vercel.app/llms.txt",
  "settlements": [
-  {
-   "slug": "baptist-health",
-   "kind": "data_breach",
-   "defendant": "Baptist Health",
-   "aliases": [
-    "Baptist Health Medical Center – Drew County"
-   ],
-   "case_name": "Latanya Frazier & Chanta Ringo v. Baptist Health",
-   "case_number": "40CV-25-62",
-   "court": "Circuit Court of Lincoln County, Arkansas, Civil Division",
-   "administrator": "Simpluris",
-   "official_site": "https://bhsettlement.com/",
-   "claim_url": "https://bhsettlement.com/form/claim",
-   "incident": {
-    "quote": "A Settlement has been reached with Baptist Health d/b/a Baptist Health Medical Center – Drew County (“Defendant”) in a class action lawsuit relating to a criminal third party’s unauthorized access to Defendant’s network between approximately April – July 2024 (the “Data Incident”).",
-    "period": "between approximately April – July 2024",
-    "data_exposed": [
-     "names",
-     "addresses",
-     "dates of birth",
-     "diagnoses and treatment information",
-     "provider names"
-    ]
-   },
-   "class_definition": "The Court has defined the Class this way: “All individuals whose Private Information was potentially impacted in the Data Incident, including all those who received notice of the Data Incident.”",
-   "subclasses": [],
-   "notice_id_required": null,
-   "notice_id_quote": null,
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-08",
-     "quote": "Submit or Mail a Claim, Postmarked by December 8, 2026"
-    },
-    "opt_out": {
-     "date": "2026-11-09",
-     "quote": "Opt Out of the Settlement by November 9, 2026"
-    },
-    "objection": {
-     "date": "2026-11-09",
-     "quote": "Object to the Settlement by November 9, 2026"
-    },
-    "final_approval_hearing": {
-     "date": "2027-02-04",
-     "quote": "The Court will hold a Final Approval Hearing on February 4, 2027, at 10:00 a.m. Central Time"
-    }
-   },
-   "fund_total_usd": null,
-   "fund_total_quote": null,
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 4000,
-   "benefits": [
-    {
-     "type": "credit_monitoring",
-     "summary": "Two years of one-bureau credit monitoring with $1 million identity theft insurance.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "All Settlement Class Members are eligible to submit a claim for two years of one-bureau Credit Monitoring Services. This benefit comes with $1 million in identity theft insurance"
-    },
-    {
-     "type": "lost_time",
-     "summary": "Up to 4 hours at $20/hour for time spent on the incident; describe and attest.",
-     "max_usd": 80,
-     "needs_documents": false,
-     "quote": "Settlement Class Members who spent time responding to the Data Incident may claim up to four hours, at $20.00 per hour, for a maximum of $80.00."
-    },
-    {
-     "type": "documented_losses",
-     "summary": "Reimbursement of documented out-of-pocket expenses caused by the incident, with receipts.",
-     "max_usd": 400,
-     "needs_documents": true,
-     "quote": "If you incurred actual, documented out-of-pocket expenses due to the Data Incident, you can seek reimbursement for up to $400.00."
-    },
-    {
-     "type": "documented_losses",
-     "summary": "Reimbursement for identity theft or fraud losses likely caused by the incident, with proof.",
-     "max_usd": 4000,
-     "needs_documents": true,
-     "quote": "If you lost money because of identity theft or fraud, you submit a claim for reimbursement of up to $4,000.00."
-    }
-   ],
-   "losses_from": "2024-04-22",
-   "loss_window_quote": "The losses must have occurred between April 22, 2024, and December 8, 2026.",
-   "contact": "Questions? Contact the Settlement Administrator at info@BHSettlement.com or (866) 606-0682 .",
-   "sources": [
-    "https://bhsettlement.com/",
-    "https://bhsettlement.com/faq/",
-    "https://bhsettlement.com/dates/"
-   ],
-   "verified_at": "2026-12-08T22:27:38.356Z",
-   "first_seen": "2026-11-19",
-   "name": "Baptist Health"
-  },
   {
    "slug": "mclean-mortgage-corporation",
    "kind": "data_breach",
@@ -192,7 +99,7 @@
     "https://mcleandatasettlement.com/faq/",
     "https://mcleandatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:31:09.527Z",
+   "verified_at": "2026-12-10T01:37:39.716Z",
    "first_seen": "2026-11-19",
    "name": "McLean Mortgage Corporation"
   },
@@ -298,7 +205,7 @@
    "verified_at": "2026-11-19T22:03:58.307Z",
    "first_seen": "2026-11-19",
    "name": "Kimco Staffing Services",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "brockton-neighborhood-health-center",
@@ -382,7 +289,7 @@
    "verified_at": "2026-11-19T22:00:45.159Z",
    "first_seen": "2026-11-19",
    "name": "Brockton Neighborhood Health Center",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "brandt-equities-lp",
@@ -465,7 +372,7 @@
     "https://brandtequitiessettlement.com/faq/",
     "https://brandtequitiessettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:27:51.020Z",
+   "verified_at": "2026-12-10T01:34:33.047Z",
    "first_seen": "2026-11-19",
    "name": "Brandt Equities, LP"
   },
@@ -564,7 +471,7 @@
    "verified_at": "2026-11-19T22:02:39.186Z",
    "first_seen": "2026-11-19",
    "name": "Fairmont Federal Credit Union",
-   "last_read_failed": "2026-12-08",
+   "last_read_failed": "2026-12-10",
    "stale": "The official site changed since it was read; check its dates there."
   },
   {
@@ -630,7 +537,7 @@
     "https://asurebipasettlement.com/faq/",
     "https://asurebipasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:27:24.633Z",
+   "verified_at": "2026-12-10T01:34:06.786Z",
    "first_seen": "2026-11-19",
    "name": "Asure Software"
   },
@@ -716,7 +623,7 @@
     "https://benworthdatasettlement.com/faq/",
     "https://benworthdatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:27:35.569Z",
+   "verified_at": "2026-12-10T01:34:17.855Z",
    "first_seen": "2026-11-19",
    "name": "Benworth Capital Partners"
   },
@@ -788,7 +695,7 @@
     "https://datasettlementecsi.com/",
     "https://datasettlementecsi.com/faqs"
    ],
-   "verified_at": "2026-12-08T22:28:43.349Z",
+   "verified_at": "2026-12-10T01:35:27.506Z",
    "first_seen": "2026-11-19",
    "name": "Educational Computer Systems"
   },
@@ -884,7 +791,7 @@
     "https://etairoshealthsettlement.com/faq/",
     "https://etairoshealthsettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:29:06.995Z",
+   "verified_at": "2026-12-10T01:35:49.989Z",
    "first_seen": "2026-11-19",
    "name": "Etairos Health"
   },
@@ -980,7 +887,7 @@
    "verified_at": "2026-11-19T22:03:10.420Z",
    "first_seen": "2026-11-19",
    "name": "Auxilio Mutuo",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "american-renal-management",
@@ -1085,7 +992,7 @@
    "verified_at": "2026-11-19T22:03:34.134Z",
    "first_seen": "2026-11-19",
    "name": "American Renal Management",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "telmate",
@@ -1175,7 +1082,7 @@
    "verified_at": "2026-12-06T19:24:54.557Z",
    "first_seen": "2026-11-19",
    "name": "Telmate",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "electronics-for-imaging",
@@ -1274,7 +1181,7 @@
     "https://efidatasettlement.com/faq/",
     "https://efidatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:29:00.218Z",
+   "verified_at": "2026-12-10T01:35:43.472Z",
    "first_seen": "2026-11-19",
    "name": "Electronics for Imaging"
   },
@@ -1360,7 +1267,7 @@
    "verified_at": "2026-11-19T22:05:52.912Z",
    "first_seen": "2026-11-19",
    "name": "TRC Staffing Services",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "jefferson-blount-st-clair-mental-health-authority",
@@ -1435,7 +1342,7 @@
     "https://www.jbssettlement.com/",
     "https://www.jbssettlement.com/Dates"
    ],
-   "verified_at": "2026-12-08T22:30:20.137Z",
+   "verified_at": "2026-12-10T01:36:57.710Z",
    "first_seen": "2026-11-19",
    "name": "Jefferson-Blount-St. Clair Mental Health Authority"
   },
@@ -1534,7 +1441,7 @@
    "verified_at": "2026-12-06T19:19:37.355Z",
    "first_seen": "2026-11-19",
    "name": "Antigo Construction",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "cbiz-benefits-and-insurance-services",
@@ -1608,7 +1515,7 @@
     "https://cbizdatabreachsettlement.com/faq/",
     "https://cbizdatabreachsettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:28:03.954Z",
+   "verified_at": "2026-12-10T01:34:45.761Z",
    "first_seen": "2026-11-19",
    "name": "CBIZ Benefits & Insurance Services"
   },
@@ -1679,7 +1586,7 @@
     "https://azlaborforcesettlement.com/faq/",
     "https://azlaborforcesettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:27:27.519Z",
+   "verified_at": "2026-12-10T01:34:09.765Z",
    "first_seen": "2026-11-19",
    "name": "Arizona Labor Force"
   },
@@ -1766,7 +1673,7 @@
     "https://chimientidatasettlement.com/faq/",
     "https://chimientidatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:28:16.578Z",
+   "verified_at": "2026-12-10T01:35:01.512Z",
    "first_seen": "2026-11-19",
    "name": "Chimienti & Associates"
   },
@@ -1856,7 +1763,7 @@
     "https://graybackforestrydatasettlement.com/faq/",
     "https://graybackforestrydatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:29:32.235Z",
+   "verified_at": "2026-12-10T01:36:15.030Z",
    "first_seen": "2026-11-19",
    "name": "Grayback Forestry"
   },
@@ -1932,7 +1839,7 @@
    "verified_at": "2026-11-19T22:04:35.706Z",
    "first_seen": "2026-11-19",
    "name": "Missouri Delta Medical Center",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "prime-healthcare-services-privacy",
@@ -2021,7 +1928,7 @@
    "verified_at": "2026-11-19T22:04:59.861Z",
    "first_seen": "2026-11-19",
    "name": "Prime Healthcare Services",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "sherr-puttmann-akins-lamb-pc",
@@ -2120,7 +2027,7 @@
     "https://spaldataincident.com/faq/",
     "https://spaldataincident.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:32:26.208Z",
+   "verified_at": "2026-12-10T01:38:48.483Z",
    "first_seen": "2026-11-19",
    "name": "Sherr Puttmann Akins Lamb PC"
   },
@@ -2216,7 +2123,7 @@
    "verified_at": "2026-11-19T22:00:56.359Z",
    "first_seen": "2026-11-19",
    "name": "Cardiology Associates of Mobile",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "sirva-relocation",
@@ -2331,7 +2238,7 @@
     "https://sirvadatasettlement.com/faq/",
     "https://sirvadatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:32:20.576Z",
+   "verified_at": "2026-12-10T01:38:43.417Z",
    "first_seen": "2026-11-19",
    "name": "Sirva Relocation"
   },
@@ -2433,7 +2340,7 @@
     "https://bauersecurityincident.com/faq/",
     "https://bauersecurityincident.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:27:30.597Z",
+   "verified_at": "2026-12-10T01:34:12.605Z",
    "first_seen": "2026-11-19",
    "name": "Bauer Built"
   },
@@ -2523,7 +2430,7 @@
    "verified_at": "2026-12-08T22:32:10.291Z",
    "first_seen": "2026-11-19",
    "name": "Roseland Community Hospital Association",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "sonic-healthcare-u-s-a",
@@ -2619,7 +2526,7 @@
    "verified_at": "2026-11-19T21:59:59.573Z",
    "first_seen": "2026-11-19",
    "name": "Sonic Healthcare U.S.A.",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "riverside-resort-and-casino",
@@ -2713,7 +2620,7 @@
     "https://riversidedatasettlement.com/faq/",
     "https://riversidedatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:32:02.377Z",
+   "verified_at": "2026-12-10T01:38:30.147Z",
    "first_seen": "2026-11-19",
    "name": "Riverside Resort & Casino"
   },
@@ -2803,7 +2710,7 @@
     "https://redcoatssettlement.com/faq/",
     "https://redcoatssettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:31:56.492Z",
+   "verified_at": "2026-12-10T01:38:24.410Z",
    "first_seen": "2026-11-19",
    "name": "Red Coats"
   },
@@ -2885,7 +2792,7 @@
    "sources": [
     "https://wagastrodataincidentsettlement.com/"
    ],
-   "verified_at": "2026-11-19T22:06:17.454Z",
+   "verified_at": "2026-12-10T01:39:30.782Z",
    "first_seen": "2026-11-19",
    "name": "Washington Gastroenterology",
    "last_read_failed": "2026-12-08"
@@ -2965,7 +2872,7 @@
    "verified_at": "2026-11-19T22:01:34.823Z",
    "first_seen": "2026-11-19",
    "name": "Compumedics USA",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "new-york-school-of-interior-design",
@@ -3068,7 +2975,7 @@
     "https://nysiddatasettlement.com/faq/",
     "https://nysiddatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:31:35.342Z",
+   "verified_at": "2026-12-10T01:38:04.069Z",
    "first_seen": "2026-11-19",
    "name": "New York School of Interior Design"
   },
@@ -3170,7 +3077,7 @@
     "https://lowedataincident.com/faq/",
     "https://lowedataincident.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:31:00.722Z",
+   "verified_at": "2026-12-10T01:37:30.795Z",
    "first_seen": "2026-11-19",
    "name": "Lowe Engineers"
   },
@@ -3263,7 +3170,7 @@
     "https://renkimdatasettlement.com/faq/",
     "https://renkimdatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:31:59.319Z",
+   "verified_at": "2026-12-10T01:38:27.304Z",
    "first_seen": "2026-11-19",
    "name": "Renkim Corporation"
   },
@@ -3358,7 +3265,7 @@
     "https://woodlochsettlement.com/faq/",
     "https://woodlochsettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:33:14.079Z",
+   "verified_at": "2026-12-10T01:39:38.034Z",
    "first_seen": "2026-11-19",
    "name": "Woodloch Pines"
   },
@@ -3449,7 +3356,7 @@
     "https://blueridgedatasettlement.com/faq/",
     "https://blueridgedatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:27:44.048Z",
+   "verified_at": "2026-12-10T01:34:26.475Z",
    "first_seen": "2026-11-19",
    "name": "Blue Ridge Rural Water Company"
   },
@@ -3532,7 +3439,7 @@
     "https://cfisettlement.com/faq/",
     "https://cfisettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:28:13.496Z",
+   "verified_at": "2026-12-10T01:34:55.724Z",
    "first_seen": "2026-11-19",
    "name": "Case Foods"
   },
@@ -3625,7 +3532,7 @@
     "https://vsidatasettlement.com/faq/",
     "https://vsidatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:33:02.342Z",
+   "verified_at": "2026-12-10T01:39:22.678Z",
    "first_seen": "2026-11-19",
    "name": "Vida Y Salud-Health Systems"
   },
@@ -3716,7 +3623,7 @@
    "verified_at": "2026-11-19T22:02:10.657Z",
    "first_seen": "2026-11-19",
    "name": "DaVita",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "hampton-regional-medical-center",
@@ -3800,7 +3707,7 @@
    "verified_at": "2026-12-06T19:22:23.074Z",
    "first_seen": "2026-11-19",
    "name": "Hampton Regional Medical Center",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "kisco-senior-living",
@@ -3896,7 +3803,7 @@
     "https://www.kiscosettlement.com/",
     "https://www.kiscosettlement.com/Dates"
    ],
-   "verified_at": "2026-12-08T22:30:30.619Z",
+   "verified_at": "2026-12-10T01:37:07.227Z",
    "first_seen": "2026-11-19",
    "name": "Kisco Senior Living"
   },
@@ -3992,7 +3899,7 @@
    "verified_at": "2026-11-19T22:01:25.166Z",
    "first_seen": "2026-11-19",
    "name": "Warrior Met Coal",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "columbia-university",
@@ -4076,7 +3983,7 @@
     "https://columbiauniversitydatasettlement.com/",
     "https://columbiauniversitydatasettlement.com/faqs"
    ],
-   "verified_at": "2026-12-08T22:28:27.137Z",
+   "verified_at": "2026-12-10T01:35:11.949Z",
    "first_seen": "2026-11-19",
    "name": "Columbia University"
   },
@@ -4156,7 +4063,7 @@
     "https://www.wmgdatasettlement.com/",
     "https://www.wmgdatasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-08T22:33:08.698Z",
+   "verified_at": "2026-12-10T01:39:33.144Z",
    "first_seen": "2026-11-19",
    "name": "Warner Music Group Corp."
   },
@@ -4250,7 +4157,7 @@
     "https://cqtcybersettlement.com/faq/",
     "https://cqtcybersettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:28:41.178Z",
+   "verified_at": "2026-12-10T01:35:25.150Z",
    "first_seen": "2026-11-19",
    "name": "The Cornwell Quality Tools Company"
   },
@@ -4324,7 +4231,7 @@
     "https://disettlement.com/faq/",
     "https://disettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:28:50.270Z",
+   "verified_at": "2026-12-10T01:35:34.097Z",
    "first_seen": "2026-11-19",
    "name": "Dental Intelligence"
   },
@@ -4409,7 +4316,7 @@
    "verified_at": "2026-11-20T19:10:25.608Z",
    "first_seen": "2026-11-19",
    "name": "Doctors Imaging Group",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "academy-mortgage-corporation",
@@ -4499,7 +4406,7 @@
    "verified_at": "2026-11-19T21:59:51.758Z",
    "first_seen": "2026-11-19",
    "name": "Academy Mortgage Corporation",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "the-merchant-of-tennis",
@@ -4590,7 +4497,7 @@
     "https://usmsettlement.com/faq/",
     "https://usmsettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:32:49.838Z",
+   "verified_at": "2026-12-10T01:39:10.808Z",
    "first_seen": "2026-11-19",
    "name": "The Merchant of Tennis"
   },
@@ -4675,7 +4582,7 @@
     "https://dothousedatasettlement.com/faq/",
     "https://dothousedatasettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:28:53.280Z",
+   "verified_at": "2026-12-10T01:35:36.924Z",
    "first_seen": "2026-11-19",
    "name": "DotHouse Health"
   },
@@ -4763,7 +4670,7 @@
    "verified_at": "2026-11-19T22:03:50.049Z",
    "first_seen": "2026-11-19",
    "name": "Johnson Controls",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "yuma-regional-medical-center",
@@ -4852,7 +4759,7 @@
     "https://www.yumasettlement.com/",
     "https://www.yumasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-08T22:33:16.414Z",
+   "verified_at": "2026-12-10T01:39:40.241Z",
    "first_seen": "2026-11-19",
    "name": "Yuma Regional Medical Center"
   },
@@ -4965,7 +4872,7 @@
     "https://internationalcoffeesettlement.com/faq/",
     "https://internationalcoffeesettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:30:08.203Z",
+   "verified_at": "2026-12-10T01:36:45.936Z",
    "first_seen": "2026-11-19",
    "name": "International Coffee & Tea"
   },
@@ -5064,7 +4971,7 @@
    "verified_at": "2026-12-06T19:20:58.231Z",
    "first_seen": "2026-11-19",
    "name": "Covenant Health",
-   "last_read_failed": "2026-12-08"
+   "last_read_failed": "2026-12-10"
   },
   {
    "slug": "amisub-sfh-privacy",
@@ -5137,7 +5044,7 @@
     "https://tenetpixelsettlement.com/faq/",
     "https://tenetpixelsettlement.com/dates/"
    ],
-   "verified_at": "2026-12-08T22:32:38.813Z",
+   "verified_at": "2026-12-10T01:39:00.217Z",
    "first_seen": "2026-11-19",
    "name": "AMISUB (SFH)"
   }
