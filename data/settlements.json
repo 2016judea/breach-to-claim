@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:10:16.939Z",
+ "generated_at": "2026-12-16T20:27:00.813Z",
  "model": "claude-opus-5-5",
  "settlements": [
   {
@@ -93,7 +93,8 @@
    "page_hash": "e46083c63f9353d2",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Carter Credit Union"
+   "name": "Carter Credit Union",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "mhadatasettlement.com",
@@ -191,7 +192,8 @@
    "page_hash": "2de2e46301400dc9",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Mental Health Association"
+   "name": "Mental Health Association",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "migdatasettlement.com",
@@ -278,7 +280,8 @@
    "page_hash": "fb25682d940413dd",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Mortgage Investors Group"
+   "name": "Mortgage Investors Group",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "ljgdatasettlement.com",
@@ -363,7 +366,7 @@
     "https://ljgdatasettlement.com/important-deadlines/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:07:49.146Z",
+   "verified_at": "2026-12-16T20:24:13.463Z",
    "page_hash": "eee795d75f69d38d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -456,7 +459,8 @@
    "page_hash": "462e8448e9a2e1d1",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Vasindas’ Around the Clock Care"
+   "name": "Vasindas’ Around the Clock Care",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "lscdatasettlement.com",
@@ -538,7 +542,7 @@
     "https://lscdatasettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:07:58.099Z",
+   "verified_at": "2026-12-16T20:24:23.172Z",
    "page_hash": "7fbe19a35f14b5a4",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -641,7 +645,8 @@
    "page_hash": "b89a6102d0b95d19",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Fujifilm Diosynth Biotechnologies U.S.A."
+   "name": "Fujifilm Diosynth Biotechnologies U.S.A.",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "skin360bipasettlement.com",
@@ -719,7 +724,7 @@
     "https://www.skin360bipasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:09:13.555Z",
+   "verified_at": "2026-12-16T20:25:53.936Z",
    "page_hash": "8be8e0a3bc3e02fd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -793,7 +798,7 @@
     "https://bekdataincidentsettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:04:01.314Z",
+   "verified_at": "2026-12-16T20:20:04.533Z",
    "page_hash": "47c0498bc7857eba",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -885,7 +890,8 @@
    "page_hash": "a4f623330b61c29e",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "CPAP Medical Supplies and Services"
+   "name": "CPAP Medical Supplies and Services",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "finastradatasettlement.com",
@@ -975,7 +981,8 @@
    "unverified": [],
    "first_seen": "2026-11-19",
    "name": "Finastra Technology",
-   "stale": "The official site changed since it was read; check its dates there."
+   "stale": "The official site changed since it was read; check its dates there.",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "hirevelocitysettlement.com",
@@ -1158,7 +1165,8 @@
    "page_hash": "17cd2276066b9669",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Jack’s Family Restaurants, LP"
+   "name": "Jack’s Family Restaurants, LP",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "ehisettlement.com",
@@ -1317,7 +1325,8 @@
    "page_hash": "6d1b14d37ea432c2",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "GeoTek"
+   "name": "GeoTek",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "holtgroupdatasettlement.com",
@@ -1413,7 +1422,8 @@
    "page_hash": "e0a38114b16d68ed",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "B.D. Holt Co."
+   "name": "B.D. Holt Co.",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "steelwarehousedatasettlement.com",
@@ -1512,7 +1522,8 @@
    "page_hash": "1399db8fb1b5be35",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Steel Warehouse Company"
+   "name": "Steel Warehouse Company",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "carruthsettlement.com",
@@ -1572,7 +1583,7 @@
     "https://carruthsettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:04:32.651Z",
+   "verified_at": "2026-12-16T20:20:38.989Z",
    "page_hash": "b1763d8092024757",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -1676,7 +1687,8 @@
    "page_hash": "fb803bb10696e6ed",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Inotiv"
+   "name": "Inotiv",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "institutehrdatasettlement.com",
@@ -1767,7 +1779,8 @@
    "page_hash": "d14b24661ae245eb",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Institute for Human Resources and Services"
+   "name": "Institute for Human Resources and Services",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "safefleetdatasettlement.com",
@@ -1867,7 +1880,8 @@
    "page_hash": "2320b8007da82cc0",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Safe Fleet Holdings"
+   "name": "Safe Fleet Holdings",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "fcionlinesettlement.com",
@@ -2014,7 +2028,8 @@
    "page_hash": "023e282eead172dd",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "ITS Technologies & Logistics"
+   "name": "ITS Technologies & Logistics",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "uscarcadiahospitalsettlement.com",
@@ -2089,7 +2104,8 @@
    "page_hash": "c72388ed8c65325b",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "USC Arcadia Hospital"
+   "name": "USC Arcadia Hospital",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "wmhdatasettlement.com",
@@ -2168,7 +2184,7 @@
     "https://www.wmhdatasettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:10:07.076Z",
+   "verified_at": "2026-12-16T20:26:50.097Z",
    "page_hash": "0722e0b0c6ecbdec",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -2269,7 +2285,8 @@
    "page_hash": "82fba886a065f80e",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Baptist Health"
+   "name": "Baptist Health",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "mcleandatasettlement.com",
@@ -2374,7 +2391,8 @@
    "page_hash": "2afcb9015b1542c1",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "McLean Mortgage Corporation"
+   "name": "McLean Mortgage Corporation",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "kimcodatasettlement.com",
@@ -2659,7 +2677,8 @@
    "page_hash": "4336c536e2bf522d",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Brandt Equities, LP"
+   "name": "Brandt Equities, LP",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "ffcudatasettlement.com",
@@ -2832,7 +2851,8 @@
    "page_hash": "7f105d4552b47171",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Asure Software"
+   "name": "Asure Software",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "benworthdatasettlement.com",
@@ -2922,7 +2942,8 @@
    "page_hash": "60c7d83af999897a",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Benworth Capital Partners"
+   "name": "Benworth Capital Partners",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "datasettlementecsi.com",
@@ -2994,7 +3015,7 @@
     "https://datasettlementecsi.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:05:20.816Z",
+   "verified_at": "2026-12-16T20:21:32.768Z",
    "page_hash": "f93f159409bc247d",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3098,7 +3119,8 @@
    "page_hash": "14b10737d155c66e",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Etairos Health"
+   "name": "Etairos Health",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "hospitalespanolauxiliosettlement.com",
@@ -3504,7 +3526,8 @@
    "page_hash": "d20750a0a92768de",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Electronics for Imaging"
+   "name": "Electronics for Imaging",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "trcdatasettlement.com",
@@ -3669,7 +3692,7 @@
     "https://www.jbssettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:07:16.193Z",
+   "verified_at": "2026-12-16T20:23:39.530Z",
    "page_hash": "f0def5b23d9e9cfd",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -3854,7 +3877,8 @@
    "page_hash": "34d114974b9d6bf3",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "CBIZ Benefits & Insurance Services"
+   "name": "CBIZ Benefits & Insurance Services",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "azlaborforcesettlement.com",
@@ -3929,7 +3953,8 @@
    "page_hash": "5e20e9a8b3bd46eb",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Arizona Labor Force"
+   "name": "Arizona Labor Force",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "chimientidatasettlement.com",
@@ -4020,7 +4045,8 @@
    "page_hash": "03c54253f3361ebb",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Chimienti & Associates"
+   "name": "Chimienti & Associates",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "graybackforestrydatasettlement.com",
@@ -4114,7 +4140,8 @@
    "page_hash": "7fca6f49c05f67bc",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Grayback Forestry"
+   "name": "Grayback Forestry",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "mdmcpixelsettlement.com",
@@ -4390,7 +4417,8 @@
    "page_hash": "2a443d6c57fa0c96",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Sherr Puttmann Akins Lamb PC"
+   "name": "Sherr Puttmann Akins Lamb PC",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "cardiologydataincident.com",
@@ -4609,7 +4637,8 @@
    "page_hash": "58134b94726a25b6",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Sirva Relocation"
+   "name": "Sirva Relocation",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "bauersecurityincident.com",
@@ -4715,7 +4744,8 @@
    "page_hash": "18e3b100d9cb680a",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Bauer Built"
+   "name": "Bauer Built",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "roselandsettlement.com",
@@ -5007,7 +5037,8 @@
    "page_hash": "49508816cbee2129",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Riverside Resort & Casino"
+   "name": "Riverside Resort & Casino",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "redcoatssettlement.com",
@@ -5101,7 +5132,8 @@
    "page_hash": "6a0faa167885e387",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Red Coats"
+   "name": "Red Coats",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "wagastrodataincidentsettlement.com",
@@ -5183,7 +5215,7 @@
     "https://wagastrodataincidentsettlement.com/"
    ],
    "read_via": "browser",
-   "verified_at": "2026-12-16T05:10:02.042Z",
+   "verified_at": "2026-12-16T20:26:45.321Z",
    "page_hash": "b8850bb4a86e9107",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -5377,7 +5409,8 @@
    "page_hash": "2e53ba592e8ad30f",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "New York School of Interior Design"
+   "name": "New York School of Interior Design",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "lowedataincident.com",
@@ -5483,7 +5516,8 @@
    "page_hash": "6486f50c92c2ea54",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Lowe Engineers"
+   "name": "Lowe Engineers",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "renkimdatasettlement.com",
@@ -5580,7 +5614,8 @@
    "page_hash": "8b3ef5054b162e46",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Renkim Corporation"
+   "name": "Renkim Corporation",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "woodlochsettlement.com",
@@ -5679,7 +5714,8 @@
    "page_hash": "dbe3f8b7b598922d",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Woodloch Pines"
+   "name": "Woodloch Pines",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "blueridgedatasettlement.com",
@@ -5774,7 +5810,8 @@
    "page_hash": "162701d49bfa96a1",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Blue Ridge Rural Water Company"
+   "name": "Blue Ridge Rural Water Company",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "cfisettlement.com",
@@ -5861,7 +5898,8 @@
    "page_hash": "e4c36a52fac6fcb7",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Case Foods"
+   "name": "Case Foods",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "vsidatasettlement.com",
@@ -5958,7 +5996,8 @@
    "page_hash": "8585f746d692b3bc",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Vida Y Salud-Health Systems"
+   "name": "Vida Y Salud-Health Systems",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "dvacyberattacksettlement.com",
@@ -6237,7 +6276,7 @@
     "https://www.kiscosettlement.com/Dates"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:07:26.887Z",
+   "verified_at": "2026-12-16T20:23:50.445Z",
    "page_hash": "e82ffecdc969c021",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6425,7 +6464,7 @@
     "https://columbiauniversitydatasettlement.com/faqs"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:05:04.586Z",
+   "verified_at": "2026-12-16T20:21:15.741Z",
    "page_hash": "320248f805fc5244",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6509,7 +6548,7 @@
     "https://www.wmgdatasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:10:04.363Z",
+   "verified_at": "2026-12-16T20:26:47.765Z",
    "page_hash": "2a9e0baaeb248c09",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -6611,7 +6650,8 @@
    "page_hash": "5a74430cd8803531",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "The Cornwell Quality Tools Company"
+   "name": "The Cornwell Quality Tools Company",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "disettlement.com",
@@ -6689,7 +6729,8 @@
    "page_hash": "aa7abe957b364dc3",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Dental Intelligence"
+   "name": "Dental Intelligence",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "digdatasettlement.com",
@@ -6967,7 +7008,8 @@
    "page_hash": "c0ebc85b5210b4de",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "The Merchant of Tennis"
+   "name": "The Merchant of Tennis",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "dothousedatasettlement.com",
@@ -7056,7 +7098,8 @@
    "page_hash": "a2ea8de19d37dd60",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "DotHouse Health"
+   "name": "DotHouse Health",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "johnsoncontrolsdatasettlement.com",
@@ -7237,7 +7280,7 @@
     "https://www.yumasettlement.com/faqs/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:10:12.446Z",
+   "verified_at": "2026-12-16T20:26:56.076Z",
    "page_hash": "ec2879d72c39b752",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7358,7 +7401,8 @@
    "page_hash": "40186ed45eb895b1",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "International Coffee & Tea"
+   "name": "International Coffee & Tea",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "covenanthealthdatasettlement.com",
@@ -7538,7 +7582,8 @@
    "page_hash": "faf5a9d67850b984",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "AMISUB (SFH)"
+   "name": "AMISUB (SFH)",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "goodrxprivacysettlement.com",
@@ -7582,7 +7627,7 @@
     "https://goodrxprivacysettlement.com/"
    ],
    "read_via": "http",
-   "verified_at": "2026-12-16T05:06:21.239Z",
+   "verified_at": "2026-12-16T20:22:38.997Z",
    "page_hash": "6fb376a2335ab84c",
    "unverified": [],
    "first_seen": "2026-11-19",
@@ -7657,7 +7702,8 @@
    "page_hash": "eac6bb4b0673fa9b",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Phase II Systems"
+   "name": "Phase II Systems",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "zumbavppasettlement.com",
@@ -7740,10 +7786,17 @@
    "page_hash": "525127f9ec162a49",
    "unverified": [],
    "first_seen": "2026-11-19",
-   "name": "Zumba Fitness"
+   "name": "Zumba Fitness",
+   "last_read_failed": "2026-12-16"
   }
  ],
  "skipped": [
+  {
+   "official_site_key": "abprivacysettlement.com",
+   "url": "https://abprivacysettlement.com/",
+   "name_hint": "ab privacy settlement",
+   "skip_reason": "new, not read yet"
+  },
   {
    "official_site_key": "arcaredatasettlement.com",
    "url": "https://arcaredatasettlement.com/",
@@ -7762,7 +7815,8 @@
    "official_site_key": "bigforkvalleydatasettlement.com",
    "url": "https://bigforkvalleydatasettlement.com/",
    "name_hint": "big fork valley data settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "bmsdataincidentsettlement.com",
@@ -7781,7 +7835,8 @@
    "official_site_key": "cavalierdatechsettlement.com",
    "url": "https://cavalierdatechsettlement.com/",
    "name_hint": "Surge Labs - Employee Wages",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "ccphcclassaction.com",
@@ -7796,13 +7851,14 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "9b8ad6e90715abb0",
-   "verified_at": "2026-12-16T05:04:45.322Z"
+   "verified_at": "2026-12-16T20:20:53.630Z"
   },
   {
    "official_site_key": "cgvppaclassactionsettlement.com",
    "url": "https://cgvppaclassactionsettlement.com/",
    "name_hint": "Colibri Group",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "claim.brprivacysettlement.com",
@@ -7811,7 +7867,7 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "50c33265c9084459",
-   "verified_at": "2026-12-16T05:04:58.676Z"
+   "verified_at": "2026-12-16T20:21:09.610Z"
   },
   {
    "official_site_key": "designedreceivablesettlement.com",
@@ -7823,7 +7879,8 @@
    "official_site_key": "detentionfacilitysettlement.com",
    "url": "https://detentionfacilitysettlement.com/",
    "name_hint": "Central Falls Detention Facility Corporation",
-   "skip_reason": "site walls automated reading"
+   "skip_reason": "site walls automated reading",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "disasettlement.com",
@@ -7835,7 +7892,8 @@
    "official_site_key": "gatewaydataincidentsettlement.com",
    "url": "https://gatewaydataincidentsettlement.com/",
    "name_hint": "gateway data incident settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "gofobiometricprivacylawsuit.com",
@@ -7847,7 +7905,8 @@
    "official_site_key": "hhdatasettlement.com",
    "url": "https://hhdatasettlement.com/",
    "name_hint": "hh data settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "homecaredataincident.com",
@@ -7859,19 +7918,22 @@
    "official_site_key": "howardandcodataincident.com",
    "url": "https://howardandcodataincident.com/",
    "name_hint": "howard and co data incident",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "ihmdatasettlement.com",
    "url": "https://ihmdatasettlement.com/",
    "name_hint": "ihm data settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "intelliloandataincident.com",
    "url": "https://intelliloandataincident.com/",
    "name_hint": "intelliloan data incident",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "laboratorycorporationwebsitesettlement.com",
@@ -7889,7 +7951,8 @@
    "kind": "other",
    "skip_reason": "not a data-breach or privacy settlement",
    "page_hash": "1031241cceeb4745",
-   "verified_at": "2026-12-16T05:07:39.126Z"
+   "verified_at": "2026-12-16T05:07:39.126Z",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "lakeregionalsettlement.com",
@@ -7902,7 +7965,8 @@
    "official_site_key": "lakesidesettlement.com",
    "url": "https://lakesidesettlement.com/",
    "name_hint": "Lakeside Pediatric",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "lpdataincident.com",
@@ -7912,16 +7976,24 @@
    "last_read_failed": "2026-12-16"
   },
   {
+   "official_site_key": "methodistdatasettlement.com",
+   "url": "https://methodistdatasettlement.com/",
+   "name_hint": "methodist data settlement",
+   "skip_reason": "new, not read yet"
+  },
+  {
    "official_site_key": "midmichiganmedicaldatasettlement.com",
    "url": "https://midmichiganmedicaldatasettlement.com/",
    "name_hint": "mid michigan medical data settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "millcreekdatasettlement.com",
    "url": "https://millcreekdatasettlement.com/",
    "name_hint": "millcreek data settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "mullinaxcardealershipsettlement.com",
@@ -7940,13 +8012,15 @@
    "official_site_key": "nevrocorpdataincidentsettlement.com",
    "url": "https://nevrocorpdataincidentsettlement.com/",
    "name_hint": "nevro corp data incident settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "northmemorialsettlement.com",
    "url": "https://northmemorialsettlement.com/",
    "name_hint": "North Memorial Health",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "parkdentaldatasecuritysettlement.com",
@@ -7966,13 +8040,15 @@
    "official_site_key": "pohnssettlement.com",
    "url": "https://pohnssettlement.com/",
    "name_hint": "Pediatric Otolaryngology Head & Neck Surgery Associates",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "quatrrodatasettlement.com",
    "url": "https://quatrrodatasettlement.com/",
    "name_hint": "quatrro data settlement",
-   "skip_reason": "new, not read yet"
+   "skip_reason": "new, not read yet",
+   "last_read_failed": "2026-12-16"
   },
   {
    "official_site_key": "simplilearnprivacysettlement.com",
