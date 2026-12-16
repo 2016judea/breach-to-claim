@@ -1,15 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-15T08:48:45.748Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-16T05:10:16.939Z.
 
-- 55 settlements open for claims; 36 close within 30 days, 13 within 7.
+- 54 settlements open for claims; 35 close within 30 days, 13 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Kimco Staffing Services](https://breach-to-claim.vercel.app/s/kimco-staffing-services/): claim by 2026-12-15, up to $5,000
 - [Brockton Neighborhood Health Center](https://breach-to-claim.vercel.app/s/brockton-neighborhood-health-center/): claim by 2026-12-16, up to $2,500
 - [Brandt Equities, LP](https://breach-to-claim.vercel.app/s/brandt-equities-lp/): claim by 2026-12-17, up to $3,500
 - [Fairmont Federal Credit Union](https://breach-to-claim.vercel.app/s/fairmont-federal-credit-union/): claim by 2026-12-18, up to $7,500
