@@ -1,15 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-17T17:22:19.589Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-18T16:56:29.099Z.
 
-- 53 settlements open for claims; 34 close within 30 days, 14 within 7.
+- 52 settlements open for claims; 34 close within 30 days, 13 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Brandt Equities, LP](https://breach-to-claim.vercel.app/s/brandt-equities-lp/): claim by 2026-12-17, up to $3,500
 - [Fairmont Federal Credit Union](https://breach-to-claim.vercel.app/s/fairmont-federal-credit-union/): claim by 2026-12-18, up to $7,500
 - [Asure Software](https://breach-to-claim.vercel.app/s/asure-software-privacy/): claim by 2026-12-21
 - [Benworth Capital Partners](https://breach-to-claim.vercel.app/s/benworth-capital-partners/): claim by 2026-12-21, up to $5,000
