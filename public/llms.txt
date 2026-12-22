@@ -1,21 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-21T20:24:41.966Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-22T18:08:22.933Z.
 
-- 51 settlements open for claims; 37 close within 30 days, 18 within 7.
+- 44 settlements open for claims; 32 close within 30 days, 13 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Asure Software](https://breach-to-claim.vercel.app/s/asure-software-privacy/): claim by 2026-12-21
-- [Benworth Capital Partners](https://breach-to-claim.vercel.app/s/benworth-capital-partners/): claim by 2026-12-21, up to $5,000
-- [Educational Computer Systems](https://breach-to-claim.vercel.app/s/educational-computer-systems/): claim by 2026-12-21, up to $5,000
-- [Etairos Health](https://breach-to-claim.vercel.app/s/etairos-health/): claim by 2026-12-21, up to $4,500
-- [Auxilio Mutuo](https://breach-to-claim.vercel.app/s/auxilio-mutuo/): claim by 2026-12-21, up to $2,500
-- [American Renal Management](https://breach-to-claim.vercel.app/s/american-renal-management/): claim by 2026-12-21, up to $5,000
-- [Telmate](https://breach-to-claim.vercel.app/s/telmate/): claim by 2026-12-21, up to $5,000
 - [Electronics for Imaging](https://breach-to-claim.vercel.app/s/electronics-for-imaging/): claim by 2026-12-22, up to $5,000
 - [TRC Staffing Services](https://breach-to-claim.vercel.app/s/trc-staffing-services/): claim by 2026-12-22, up to $5,000
 - [Jefferson-Blount-St. Clair Mental Health Authority](https://breach-to-claim.vercel.app/s/jefferson-blount-st-clair-mental-health-authority/): claim by 2026-12-23
