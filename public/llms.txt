@@ -1,16 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-22T18:08:22.933Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-23T18:03:26.300Z.
 
-- 44 settlements open for claims; 32 close within 30 days, 13 within 7.
+- 42 settlements open for claims; 31 close within 30 days, 11 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Electronics for Imaging](https://breach-to-claim.vercel.app/s/electronics-for-imaging/): claim by 2026-12-22, up to $5,000
-- [TRC Staffing Services](https://breach-to-claim.vercel.app/s/trc-staffing-services/): claim by 2026-12-22, up to $5,000
 - [Jefferson-Blount-St. Clair Mental Health Authority](https://breach-to-claim.vercel.app/s/jefferson-blount-st-clair-mental-health-authority/): claim by 2026-12-23
 - [Antigo Construction](https://breach-to-claim.vercel.app/s/antigo-construction/): claim by 2026-12-24, up to $3,000
 - [CBIZ Benefits & Insurance Services](https://breach-to-claim.vercel.app/s/cbiz-benefits-and-insurance-services/): claim by 2026-12-24, up to $5,000
