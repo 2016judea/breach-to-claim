@@ -3,6 +3,7 @@
 // event per tool call. Nothing identifying is asked for, logged or put in a URL: the person's
 // words are matched and dropped; only the tool, ok, duration and match count are logged.
 import crypto from "node:crypto";
+import { amountIs, fundIs, topCash, uncappedLosses } from "../lib/amounts.js";
 import { loadData, statusOf, openSettlements, matchSettlements, matchNotices, summary, money } from "../lib/data.js";
 import { checklist, noDocsOption } from "../lib/checklist.js";
 import { boardTools, boardInstructions, callBoardTool, isBoardTool } from "../lib/board.js";
@@ -115,15 +116,18 @@ export function pageLink(s, a = {}) {
 }
 
 function brief(s, today) {
-  const st = statusOf(s, today);
+  const st = statusOf(s, today), top = topCash(s);
   return {
     slug: s.slug, company: s.name, kind: s.kind,
     status: st.status, claim_deadline: s.deadlines.claim?.date || null, days_left: st.days_left,
-    most_cash: money(s.max_cash_usd), cash_option_without_receipts: noDocsOption(s),
+    most_cash: money(s.max_cash_usd), ...(top ? { most_cash_is: top.amount_is, most_cash_is_for: top.paid_for } : {}),
+    ...(uncappedLosses(s) ? { most_cash_note: "Documented losses are also paid, and we could not read a limit for them, so the most one person can get may be higher." } : {}),
+    cash_option_without_receipts: noDocsOption(s),
     needs_code_from_notice: !!s.notice_id_required,
     official_site: s.official_site, claim_form: s.claim_url || s.official_site,
     page: pageLink(s), last_read_official_site: (s.verified_at || "").slice(0, 10),
     ...(s.stale ? { warning: s.stale } : {}),
+    ...(s.status_note ? { status_note: s.status_note } : {}),
   };
 }
 
@@ -136,15 +140,18 @@ function detail(s, a, today) {
     what_happened: s.incident.quote, when: s.incident.period, data_exposed: s.incident.data_exposed,
     who_is_in_the_class: s.class_definition, subclasses: s.subclasses,
     notice_code_quote: s.notice_id_quote,
-    benefits: s.benefits.map((b) => ({ type: b.type, what: b.summary, up_to: money(b.max_usd), needs_documents: b.needs_documents, official_wording: b.quote })),
+    benefits: s.benefits.map((b) => ({ type: b.type, what: b.summary, amount: money(b.max_usd), amount_is: amountIs(b), needs_documents: b.needs_documents, official_wording: b.quote })),
     losses_must_be_from: s.losses_from || s.loss_window_quote,
     deadlines: Object.fromEntries(Object.entries(s.deadlines).map(([k, v]) => [k, v ? v.date : null])),
-    fund_total: money(s.fund_total_usd), class_size: s.class_size,
+    fund_total: money(s.fund_total_usd), fund_total_is: fundIs(s), class_size: s.class_size,
     administrator_contact: s.contact,
-    your_checklist: st.status !== "claim deadline passed" ? checklist(s, a) : [`The claim deadline (${s.deadlines.claim?.date}) has passed. The official site says what happens next: ${s.official_site}`],
+    your_checklist: st.status !== "claim deadline passed" ? checklist(s, a) : [`The claim deadline (${s.deadlines.claim?.date}) has passed, so no new claim can be filed. ${s.status_note ? s.status_note + " " : ""}The official site says what happens next: ${s.official_site}`],
     sources: s.sources, last_read_official_site: s.verified_at,
   };
 }
+
+// A settlement whose claim deadline is behind us: say so, with the date, the source and what has happened since.
+const closedLine = (s) => `The ${s.name} settlement is closed to new claims: its claim deadline was ${s.deadlines.claim.date}. ${s.status_note ? s.status_note + " " : ""}Source: ${s.official_site} (read ${(s.verified_at || "").slice(0, 10)}).`;
 
 // The company a search found no open settlement for, so we can see which breaches people ask about
 // that we don't track (audit 2026-11-24). Only the company name, lowercased; anything that looks like an
@@ -169,14 +176,16 @@ export function callTool(name, args = {}, today = new Date().toISOString().slice
       breach_notices_on_record: notices.map((n) => ({ organization: n.organization, reported_to: n.reported_to, reported_at: n.reported_at, breach_dates: n.breach_dates, residents_affected: n.residents_affected, data_exposed: n.data_exposed, source: n.source_url })),
       not_legal_advice: NOT_ADVICE,
     };
-    if (!open.length) {
+    if (!open.length && closed.length) {
+      out.answer = closed.slice(0, 3).map((s) => closedLine(s)).join(" ");
+    } else if (!open.length) {
       out.answer = notices.length
         ? `No open settlement for "${company}" among the ${out.open_settlements_tracked} we track (checked ${data.generated_at.slice(0, 10)}). The breach is on public record (below). Settlements usually come long after the notice: keep the letter, since a claim form will ask for the code on it, and keep receipts for any costs it causes. Every open settlement: ${tag(SITE + "/")}`
         : `No open settlement for "${company}" among the ${out.open_settlements_tracked} we track (checked ${data.generated_at.slice(0, 10)}), and no breach notice under that name in the California or Washington AG records since 2024. Check the exact name on the letter; a settlement can also be listed under a parent company. Every open settlement: ${tag(SITE + "/")}`;
       out.next = NEXT_REQUEST;
     } else out.answer = `${open.length} open settlement${open.length > 1 ? "s" : ""} match "${company}". Read the class definition back to the person; they decide if it fits. Give them the page link and the official claim site.`;
     if (args.state && open.some((s) => s.subclasses.length)) out.state_note = `They said ${String(args.state).toUpperCase()}: check each subclass definition, some pay residents of one state more.`;
-    return { out, log: { matches: open.length, closed: closed.length, notices: notices.length, ...(open.length ? {} : { miss: missOf(company) }) } };
+    return { out, log: { matches: open.length, closed: closed.length, notices: notices.length, ...(hits.length ? {} : { miss: missOf(company) }) } };
   }
   if (name === "list_open_breach_settlements") {
     let list = openSettlements(data, today);
@@ -234,8 +243,8 @@ const DOORS = {
     if (args.kind && args.kind !== "all") list = list.filter((s) => s.kind === args.kind);
     list.sort((a, b) => b.max_cash_usd - a.max_cash_usd);
     const lim = Math.min(100, args.limit || 10);
-    const rows = list.slice(0, lim).map((s) => ({ ...brief(s, today), fund_total: money(s.fund_total_usd), class_size: s.class_size || null }));
-    return { out: { as_of: data.generated_at, answer: rows.length ? `${rows[0].company} pays the most to one person: up to ${rows[0].most_cash}. Caps are per claimant maximums stated on the official site, not what everyone receives.` : "No open settlement states a cash cap.", ranked_by: "most cash one person can claim", total_with_a_stated_cap: list.length, settlements: rows, all_of_them: tag(SITE + "/"), not_legal_advice: NOT_ADVICE }, log: { matches: list.length } };
+    const rows = list.slice(0, lim).map((s) => ({ ...brief(s, today), fund_total: money(s.fund_total_usd), fund_total_is: fundIs(s), class_size: s.class_size || null }));
+    return { out: { as_of: data.generated_at, answer: rows.length ? `${rows[0].company} has the highest figure for one person: ${rows[0].most_cash} (${rows[0].most_cash_is}, for ${rows[0].most_cash_is_for}). A maximum for documented losses is paid only against proof of losses that large. Most people without losses get the smaller cash payment, where there is one.` : "No open settlement states a cash cap.", ranked_by: "most cash one person can claim", total_with_a_stated_cap: list.length, settlements: rows, all_of_them: tag(SITE + "/"), not_legal_advice: NOT_ADVICE }, log: { matches: list.length } };
   },
   is_this_settlement_letter_real(args, today, data) {
     const company = String(args.company || "").trim();
@@ -246,7 +255,7 @@ const DOORS = {
       r.out.answer = `Yes, a court-authorized settlement for ${m.company} is open (${m.case_name || "case named on the official site"}${m.court ? ", " + m.court : ""}). Its official website is ${m.official_site}${m.administrator ? ", run by the administrator " + m.administrator : ""}. Compare that address with the one on the letter or email: a real notice points there. Claims never ask for a bank password, and only the official site takes them.`;
       r.out.official_site = m.official_site;
     } else if (r.out.deadline_passed.length) {
-      r.out.answer = `A settlement for ${r.out.deadline_passed[0].company} existed, but its claim deadline has passed (${r.out.deadline_passed[0].claim_deadline}). Its official site was ${r.out.deadline_passed[0].official_site}. A letter asking for a claim now deserves a close look; check that address.`;
+      r.out.answer = `A settlement for ${r.out.deadline_passed[0].company} existed, but its claim deadline has passed (${r.out.deadline_passed[0].claim_deadline}). Its official site was ${r.out.deadline_passed[0].official_site}. ${r.out.deadline_passed[0].status_note ? r.out.deadline_passed[0].status_note + " " : ""}A letter asking for a new claim now deserves a close look; a payment or a notice about an earlier claim can still be real. Compare its address with the official site.`;
     } else {
       r.out.answer = `No court-authorized settlement for "${company}" among the ${r.out.open_settlements_tracked} open ones we track. That does not prove a letter is fake: we may not have read that settlement yet. ${r.out.breach_notices_on_record.length ? "The breach itself is on public record (below)." : "No breach notice under that name is on the California or Washington AG record since 2024."} Real settlement sites are named in the court's notice; search the case, never click a link to check it.`;
     }
@@ -258,8 +267,8 @@ const DOORS = {
     const s = bestFor(company, data, today);
     if (!s) return noMatch(company, data, today);
     const d = detail(s, {}, today);
-    const answer = d.status === "open" ? `The claim deadline for ${d.company} is ${d.claim_deadline}: ${d.days_left} day${d.days_left === 1 ? "" : "s"} left.` : d.status === "claim deadline passed" ? `The claim deadline for ${d.company} passed on ${d.claim_deadline}.` : `The official site for ${d.company} does not state a claim deadline we could read: ${d.official_site}`;
-    return { out: { as_of: data.generated_at, answer, company: d.company, status: d.status, claim_deadline: d.claim_deadline, days_left: d.days_left, deadlines: d.deadlines, official_site: d.official_site, claim_form: d.claim_form, page: d.page, not_legal_advice: NOT_ADVICE }, log: { matches: 1 } };
+    const answer = d.status === "open" ? `The claim deadline for ${d.company} is ${d.claim_deadline}: ${d.days_left} day${d.days_left === 1 ? "" : "s"} left.` : d.status === "claim deadline passed" ? `The claim deadline for ${d.company} passed on ${d.claim_deadline}.${d.status_note ? " " + d.status_note : ""} Source: ${d.official_site}` : `The official site for ${d.company} does not state a claim deadline we could read: ${d.official_site}`;
+    return { out: { as_of: data.generated_at, answer, company: d.company, status: d.status, claim_deadline: d.claim_deadline, days_left: d.days_left, deadlines: d.deadlines, last_read_official_site: d.last_read_official_site, official_site: d.official_site, claim_form: d.claim_form, page: d.page, not_legal_advice: NOT_ADVICE }, log: { matches: 1 } };
   },
   how_much_will_i_get_from_settlement(args, today, data) {
     const company = String(args.company || "").trim();
@@ -267,11 +276,13 @@ const DOORS = {
     const s = bestFor(company, data, today);
     if (!s) return noMatch(company, data, today);
     const d = detail(s, args, today);
-    const line = (b) => `${b.what || b.type}${b.up_to && !String(b.what || "").includes(b.up_to) ? " Up to " + b.up_to + "." : ""}${b.needs_documents ? " (documents needed)" : " (no documents needed)"}`;
+    const HOW = { maximum: "Up to ", estimate: "Estimated at ", "stated amount": "Amount: " };
+    const line = (b) => `${b.what || b.type}${b.amount && !String(b.what || "").includes(b.amount) ? " " + HOW[b.amount_is] + b.amount + "." : ""}${b.amount_is === "estimate" ? " (an estimate, the final amount can change)" : ""}${b.needs_documents ? " (documents needed)" : b.needs_documents === false ? " (no documents needed)" : ""}`;
+    const closedNote = d.status === "claim deadline passed" ? closedLine(s) + " What it paid: " : "";
     const money_ = d.benefits.filter((b) => !["credit_monitoring", "business_changes"].includes(b.type));
     const mon = d.benefits.find((b) => b.type === "credit_monitoring");
-    const answer = `${d.company}: ` + (money_.length ? money_.map(line).join(" Or: ") : "the official site lists no cash benefit we could read.") + (mon ? ` Credit monitoring: ${mon.what}` : "") + (d.fund_total ? ` Total fund: ${d.fund_total}${d.class_size ? " for about " + d.class_size + " people" : ""}.` : "") + " Caps are maximums; the official wording below says whether payments can be reduced.";
-    return { out: { as_of: data.generated_at, answer, company: d.company, status: d.status, claim_deadline: d.claim_deadline, most_cash: d.most_cash, benefits: d.benefits, fund_total: d.fund_total, class_size: d.class_size, who_is_in_the_class: d.who_is_in_the_class, official_site: d.official_site, page: d.page, not_legal_advice: NOT_ADVICE }, log: { matches: 1 } };
+    const answer = closedNote + `${d.company}: ` + (money_.length ? money_.map((b, i) => (money_.length > 1 ? `${i + 1}) ` : "") + line(b)).join(" ") + (money_.length > 1 ? " Not everyone qualifies for each, and the official wording says which can be combined." : "") : "the official site lists no cash benefit we could read.") + (mon ? ` Credit monitoring: ${mon.what}` : "") + (d.fund_total ? ` ${d.fund_total_is === "total fund" ? "Total fund, shared by everyone who claims" : "Most the company will pay to everyone together"}: ${d.fund_total}${d.class_size ? " for about " + d.class_size + " people" : ""}.` : "") + " The official wording below says whether payments can be reduced.";
+    return { out: { as_of: data.generated_at, answer, company: d.company, status: d.status, claim_deadline: d.claim_deadline, most_cash: d.most_cash, most_cash_is: d.most_cash_is, most_cash_is_for: d.most_cash_is_for, most_cash_note: d.most_cash_note, benefits: d.benefits, fund_total: d.fund_total, fund_total_is: d.fund_total_is, class_size: d.class_size, who_is_in_the_class: d.who_is_in_the_class, official_site: d.official_site, page: d.page, not_legal_advice: NOT_ADVICE }, log: { matches: 1 } };
   },
   how_to_file_breach_claim(args, today, data) {
     const company = String(args.company || "").trim();
@@ -279,14 +290,14 @@ const DOORS = {
     const s = bestFor(company, data, today);
     if (!s) return noMatch(company, data, today);
     const d = detail(s, args, today);
-    return { out: { as_of: data.generated_at, answer: `How to claim the ${d.company} settlement:`, steps: d.your_checklist, needs_code_from_notice: d.needs_code_from_notice, notice_code_quote: d.notice_code_quote, administrator_contact: d.administrator_contact, claim_deadline: d.claim_deadline, days_left: d.days_left, claim_form: d.claim_form, official_site: d.official_site, page: d.page, not_legal_advice: NOT_ADVICE }, log: { matches: 1 } };
+    return { out: { as_of: data.generated_at, answer: d.status === "claim deadline passed" ? closedLine(s) : `How to claim the ${d.company} settlement:`, steps: d.your_checklist, needs_code_from_notice: d.needs_code_from_notice, notice_code_quote: d.notice_code_quote, administrator_contact: d.administrator_contact, claim_deadline: d.claim_deadline, days_left: d.days_left, claim_form: d.claim_form, official_site: d.official_site, page: d.page, not_legal_advice: NOT_ADVICE }, log: { matches: 1 } };
   },
   did_company_have_data_breach(args, today, data) {
     const company = String(args.company || "").trim();
     if (!company) return needCompany;
     const r = callTool("find_breach_settlement", { company }, today);
     const n = r.out.breach_notices_on_record, m = r.out.matches, c = r.out.deadline_passed;
-    r.out.answer = (n.length ? `Yes: ${n.length} breach notice${n.length > 1 ? "s" : ""} from "${company}" on the California or Washington AG record, latest reported ${n.map((x) => x.reported_at).sort().slice(-1)[0]}.` : `No breach notice under "${company}" on the California or Washington AG record since 2024. Other states keep their own lists, and the exact legal name matters.`) + (m.length ? ` ${m.length} open settlement${m.length > 1 ? "s match" : " matches"}: see matches.` : c.length ? ` A settlement existed but its deadline passed.` : " No open settlement matches.");
+    r.out.answer = (n.length ? `Yes: ${n.length} breach notice${n.length > 1 ? "s" : ""} from "${company}" on the California or Washington AG record, latest reported ${n.map((x) => x.reported_at).sort().slice(-1)[0]}.` : `No breach notice under "${company}" on the California or Washington AG record since 2024. Other states keep their own lists, and the exact legal name matters.`) + (m.length ? ` ${m.length} open settlement${m.length > 1 ? "s match" : " matches"}: see matches.` : c.length ? " " + closedLine(matchSettlements(company, data).find((s) => statusOf(s, today).status === "claim deadline passed")) : " No open settlement matches.");
     return r;
   },
 };

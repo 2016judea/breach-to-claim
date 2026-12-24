@@ -1,0 +1,157 @@
+{
+ "about": "Read by hand from the official site or court notice and merged over data/settlements.json in lib/data.js. The daily refresh never writes this file. A correction replaces only the fields it names.",
+ "settlements": [
+  {
+   "official_site_key": "23andmedatasettlement.com",
+   "slug": "23andme",
+   "kind": "data_breach",
+   "name": "23andMe",
+   "defendant": "23andMe, Inc. (now known as Chrome Holding Co.)",
+   "aliases": [
+    "23andMe",
+    "23 and Me",
+    "23andMe Holding",
+    "Chrome Holding Co."
+   ],
+   "case_name": "In re: 23andMe, Inc. Customer Data Security Breach Litigation (now In re: Chrome Holding Co., et al.)",
+   "case_number": "24-md-03098-EMC (N.D. Cal.); 25-40976-357 (Bankr. E.D. Mo.)",
+   "court": "United States Bankruptcy Court, Eastern District of Missouri",
+   "administrator": "Kroll Settlement Administration LLC",
+   "official_site": "https://www.23andmedatasettlement.com/",
+   "claim_url": null,
+   "incident": {
+    "quote": "a cyberattack announced by 23andMe on October 6, 2023, which resulted in the theft of Personal Information in its databases concerning approximately 6.4 million United States residents.",
+    "period": "announced October 6, 2023",
+    "data_exposed": []
+   },
+   "class_definition": "You are a Settlement Class Member if you (a) were a 23andMe customer at any time between May 1, 2023 through October 1, 2023; (b) resided in the U.S. during this time; and (c) received notice from 23andMe that your personal information was compromised.",
+   "subclasses": [],
+   "notice_id_required": null,
+   "notice_id_quote": null,
+   "deadlines": {
+    "claim": {
+     "date": "2026-02-17",
+     "quote": "February 17, 2026 (this deadline has passed)"
+    },
+    "opt_out": {
+     "date": "2025-12-29",
+     "quote": "December 29, 2025"
+    },
+    "objection": {
+     "date": "2025-12-29",
+     "quote": "December 29, 2025"
+    },
+    "final_approval_hearing": {
+     "date": "2026-01-20",
+     "quote": "January 20, 2026"
+    }
+   },
+   "fund_total_usd": 46750000,
+   "fund_total_quote": "On July 7, 2026, the Court approved a final settlement amount of $46.75M.",
+   "class_size": 6400000,
+   "class_size_quote": "approximately 6.4 million United States residents",
+   "max_cash_usd": 10000,
+   "benefits": [
+    {
+     "type": "documented_losses",
+     "summary": "Up to $10,000 for Extraordinary Claims.",
+     "max_usd": 10000,
+     "needs_documents": true,
+     "quote": "Up to $10,000 for Extraordinary Claims"
+    },
+    {
+     "type": "other",
+     "summary": "Up to $165 for Health Information Claims.",
+     "max_usd": 165,
+     "needs_documents": null,
+     "quote": "Up to $165 for Health Information Claims"
+    },
+    {
+     "type": "statutory_subclass_payment",
+     "summary": "An estimated $100 for Statutory Cash Claims (residents of Alaska, California, Illinois and Oregon).",
+     "max_usd": 100,
+     "needs_documents": null,
+     "quote": "An estimated $100 for Statutory Cash Claims"
+    },
+    {
+     "type": "credit_monitoring",
+     "summary": "5 years of Privacy & Medical Shield + Genetic Monitoring.",
+     "max_usd": null,
+     "needs_documents": false,
+     "quote": "5 years of Privacy & Medical Shield + Genetic Monitoring"
+    }
+   ],
+   "losses_from": null,
+   "loss_window_quote": null,
+   "contact": "(833) 621-5792, info@23andMeDataSettlement.com",
+   "sources": [
+    "https://www.23andmedatasettlement.com/"
+   ],
+   "read_via": "by hand",
+   "verified_at": "2026-12-24T18:00:00.000Z",
+   "unverified": [],
+   "first_seen": "2026-12-24",
+   "status_note": "Final approval was granted January 30, 2026. Payments for approved claims were issued September 29 and 30, 2026, and unless the payment says otherwise, checks become void on December 28, 2026; a reissued check is requested from the settlement administrator. Enrollment in the Privacy & Medical Shield + Genetic Monitoring opened for people holding an enrollment code.",
+   "status_note_quote": "All submitted Claims have been reviewed, and payments for approved Claims were issued September 29th and 30th, 2026. Please cash your check as soon as possible. Unless otherwise indicated on your payment, all checks will become void on December 28, 2026."
+  }
+ ],
+ "corrections": {
+  "kisco-senior-living": {
+   "why": "The home page names the payments without their limits; the court notice states them. Read 2026-12-24.",
+   "set": {
+    "max_cash_usd": 10000,
+    "losses_from": "2023-06-01",
+    "loss_window_quote": "incurred between June 1, 2023 (or the earliest verifiable date the Data Incident occurred) and the Claims Deadline",
+    "sources": [
+     "https://www.kiscosettlement.com/",
+     "https://www.kiscosettlement.com/Dates",
+     "https://www.kiscosettlement.com/Content/Docs/Long%20Form%20Notice.pdf"
+    ],
+    "benefits": [
+     {
+      "type": "credit_monitoring",
+      "summary": "Three years of three bureau credit monitoring.",
+      "max_usd": null,
+      "needs_documents": false,
+      "quote": "Three years of three bureau credit monitoring (“Credit Monitoring Services”)"
+     },
+     {
+      "type": "documented_losses",
+      "summary": "Up to $10,000 for proven monetary losses more likely than not caused by the incident.",
+      "max_usd": 10000,
+      "needs_documents": true,
+      "quote": "Reimbursement of Extraordinary Losses up to $10,000 per individual for proven monetary losses incurred by a Settlement Class member that are more likely than not caused by the Data Incident"
+     },
+     {
+      "type": "documented_losses",
+      "summary": "Up to $1,000 for out-of-pocket costs of responding to the notice.",
+      "max_usd": 1000,
+      "needs_documents": true,
+      "quote": "Reimbursement of Ordinary Out-of-Pocket Losses up to $1,000 per individual for unreimbursed costs or expenditures incurred by a Class member in responding to notice of the Data Incident"
+     },
+     {
+      "type": "lost_time",
+      "summary": "$30 per hour, up to 5 hours, for time spent fixing issues from the incident (at least 1 full hour).",
+      "max_usd": 150,
+      "needs_documents": false,
+      "quote": "up to 5 hours of time spent remedying issues related to the Data Incident at a rate of $30 per hour, but only if at least 1 full hour was spent"
+     },
+     {
+      "type": "statutory_subclass_payment",
+      "summary": "$250 for people who lived in California at the time of the incident.",
+      "max_usd": 250,
+      "needs_documents": false,
+      "quote": "For California residents at the time of the Data Incident, a $250 California Statutory Payment"
+     },
+     {
+      "type": "cash_payment",
+      "summary": "A residual cash payment from what is left in the fund; no amount is stated.",
+      "max_usd": null,
+      "needs_documents": false,
+      "quote": "Settlement Class Members may elect to receive a residual cash payment"
+     }
+    ]
+   }
+  }
+ }
+}

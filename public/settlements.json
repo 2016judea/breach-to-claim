@@ -1423,7 +1423,7 @@
      "quote": "January 29, 2027, at 9:00 a.m. PT\nFinal Approval Hearing"
     }
    },
-   "fund_total_usd": 4,
+   "fund_total_usd": 4600000,
    "fund_total_quote": "A $4.6 million Settlement has been reached",
    "class_size": null,
    "class_size_quote": null,
@@ -2430,50 +2430,58 @@
    "fund_total_quote": "The proposed Settlement would create a Settlement Fund of $1,800,000.00",
    "class_size": null,
    "class_size_quote": null,
-   "max_cash_usd": 250,
+   "max_cash_usd": 10000,
    "benefits": [
     {
      "type": "credit_monitoring",
-     "summary": "Credit monitoring services for approved claims.",
+     "summary": "Three years of three bureau credit monitoring.",
      "max_usd": null,
      "needs_documents": false,
-     "quote": "(1) Approved Claims for Credit Monitoring Services"
+     "quote": "Three years of three bureau credit monitoring (“Credit Monitoring Services”)"
     },
     {
      "type": "documented_losses",
-     "summary": "Reimbursement of ordinary out-of-pocket losses.",
-     "max_usd": null,
+     "summary": "Up to $10,000 for proven monetary losses more likely than not caused by the incident.",
+     "max_usd": 10000,
      "needs_documents": true,
-     "quote": "(2) Approved Claims for Ordinary Out-of-Pocket Losses"
+     "quote": "Reimbursement of Extraordinary Losses up to $10,000 per individual for proven monetary losses incurred by a Settlement Class member that are more likely than not caused by the Data Incident"
     },
     {
      "type": "documented_losses",
-     "summary": "Reimbursement of extraordinary out-of-pocket losses and attested time.",
-     "max_usd": null,
+     "summary": "Up to $1,000 for out-of-pocket costs of responding to the notice.",
+     "max_usd": 1000,
      "needs_documents": true,
-     "quote": "(3) Approved Claims for Extraordinary Out-of-Pocket Losses and Attested Time"
+     "quote": "Reimbursement of Ordinary Out-of-Pocket Losses up to $1,000 per individual for unreimbursed costs or expenditures incurred by a Class member in responding to notice of the Data Incident"
+    },
+    {
+     "type": "lost_time",
+     "summary": "$30 per hour, up to 5 hours, for time spent fixing issues from the incident (at least 1 full hour).",
+     "max_usd": 150,
+     "needs_documents": false,
+     "quote": "up to 5 hours of time spent remedying issues related to the Data Incident at a rate of $30 per hour, but only if at least 1 full hour was spent"
     },
     {
      "type": "statutory_subclass_payment",
-     "summary": "$250 payment for California residents at time of the incident.",
+     "summary": "$250 for people who lived in California at the time of the incident.",
      "max_usd": 250,
      "needs_documents": false,
-     "quote": "(4) for California residents at the time of the Data Incident, Approved Claims for $250 California Statutory Payments"
+     "quote": "For California residents at the time of the Data Incident, a $250 California Statutory Payment"
     },
     {
      "type": "cash_payment",
-     "summary": "Residual cash payments from remaining fund.",
+     "summary": "A residual cash payment from what is left in the fund; no amount is stated.",
      "max_usd": null,
      "needs_documents": false,
-     "quote": "(5) Residual Cash Payments"
+     "quote": "Settlement Class Members may elect to receive a residual cash payment"
     }
    ],
-   "losses_from": null,
-   "loss_window_quote": null,
+   "losses_from": "2023-06-01",
+   "loss_window_quote": "incurred between June 1, 2023 (or the earliest verifiable date the Data Incident occurred) and the Claims Deadline",
    "contact": "Toll-Free Class Member Support:\n1-888-261-1545",
    "sources": [
     "https://www.kiscosettlement.com/",
-    "https://www.kiscosettlement.com/Dates"
+    "https://www.kiscosettlement.com/Dates",
+    "https://www.kiscosettlement.com/Content/Docs/Long%20Form%20Notice.pdf"
    ],
    "verified_at": "2026-12-24T17:51:44.725Z",
    "first_seen": "2026-11-19",

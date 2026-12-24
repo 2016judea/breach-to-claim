@@ -7,6 +7,8 @@ import { nameScore, loadData, openSettlements } from "../lib/data.js";
 import { parseDate, quoteOnPage, squash } from "../lib/text.js";
 import { checklist } from "../lib/checklist.js";
 import { buildRecord } from "../scripts/extract.mjs";
+import { amountIs, firstMoney, firstCount } from "../lib/amounts.js";
+import { withCurated } from "../lib/data.js";
 
 process.env.BTC_NO_ANALYTICS = "1";
 const data = loadData();
@@ -127,4 +129,39 @@ test("request board tools: listed, annotated, and fail soft with the board link"
   if (saved) process.env.MCP_FEEDBACK_TOKEN = saved;
   const miss = await call("find_breach_settlement", { company: "Zzyzx Nonexistent Holdings" });
   assert.match(miss.structuredContent.next, /request_a_feature/);
+});
+
+test("money and counts written in words keep their size", () => {
+  assert.equal(firstMoney("a $4.6 million settlement fund"), 4600000);
+  assert.equal(firstMoney("$1,800,000.00"), 1800000);
+  assert.equal(firstCount("approximately 6.4 million United States residents"), 6400000);
+  for (const s of data.settlements) if (s.fund_total_usd && s.fund_total_quote) assert.equal(firstMoney(s.fund_total_quote), s.fund_total_usd, s.slug);
+});
+
+test("a payout says whether it is a maximum, an estimate or a flat amount", () => {
+  for (const s of data.settlements) {
+    const d = callTool("breach_settlement_details", { slug: s.slug }).out;
+    assert.equal(d.fund_total === null, d.fund_total_is === null, s.slug);
+    d.benefits.forEach((b, i) => { assert.equal(b.amount === null, b.amount_is === null, s.slug); assert.equal(b.amount_is, amountIs(s.benefits[i])); });
+  }
+  const k = callTool("how_much_will_i_get_from_settlement", { company: "Kisco" }).out;
+  assert.equal(k.most_cash, "$10,000");
+  assert.equal(k.most_cash_is, "maximum");
+});
+
+test("a settlement past its deadline is answered with its date, status and source, not a miss", () => {
+  const today = "2026-12-24";
+  const f = callTool("find_breach_settlement", { company: "23andMe" }, today);
+  assert.equal(f.miss, undefined);
+  assert.equal(f.out.deadline_passed[0].cash_option_without_receipts, false);
+  assert.equal(f.out.next, undefined);
+  for (const re of [/2026-02-17/, /closed to new claims/, /23andmedatasettlement\.com/, /September 29 and 30, 2026/]) assert.match(f.out.answer, re);
+  for (const n of ["settlement_claim_deadline", "how_to_file_breach_claim", "how_much_will_i_get_from_settlement", "did_company_have_data_breach", "is_this_settlement_letter_real"])
+    assert.match(JSON.stringify(callTool(n, { company: "23andMe" }, today).out), /2026-02-17/, n);
+});
+
+test("a curated settlement gives way once the reader has the same site", () => {
+  const cur = { settlements: [{ slug: "a", official_site_key: "a.com" }], corrections: { b: { set: { max_cash_usd: 2 } } } };
+  assert.equal(withCurated([{ slug: "a-inc", official_site_key: "a.com" }], cur).length, 1);
+  assert.equal(withCurated([{ slug: "b", official_site_key: "b.com", max_cash_usd: 1 }], cur)[0].max_cash_usd, 2);
 });

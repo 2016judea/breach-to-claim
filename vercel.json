@@ -3,7 +3,7 @@
   "buildCommand": "echo build",
   "outputDirectory": "public",
   "functions": {
-    "api/*.js": { "includeFiles": "{data/settlements.json,data/notices.json,lib/**}", "maxDuration": 30 }
+    "api/*.js": { "includeFiles": "{data/settlements.json,data/notices.json,data/curated.json,lib/**}", "maxDuration": 30 }
   },
   "rewrites": [
     { "source": "/mcp", "destination": "/api/mcp" }

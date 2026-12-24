@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Doctors Imaging Group data breach settlement: claim by Jan 26, 2027, up to $2,500</title><meta name="description" content="Doctors Imaging Group settlement: file by Jan 26, 2027. Up to $2,500. Who qualifies, what you need, and the official claim site."><link rel="canonical" href="https://breach-to-claim.vercel.app/s/doctors-imaging-group/">
-<meta property="og:title" content="Doctors Imaging Group data breach settlement: claim by Jan 26, 2027, up to $2,500"><meta property="og:description" content="Doctors Imaging Group settlement: file by Jan 26, 2027. Up to $2,500. Who qualifies, what you need, and the official claim site."><meta property="og:url" content="https://breach-to-claim.vercel.app/s/doctors-imaging-group/"><meta property="og:type" content="website">
+<title>Doctors Imaging Group data breach settlement: claim by Jan 26, 2027, up to $2,500</title><meta name="description" content="Doctors Imaging Group settlement: file by Jan 26, 2027. Up to $2,500 for documented losses. Who qualifies, what you need, and the official claim site."><link rel="canonical" href="https://breach-to-claim.vercel.app/s/doctors-imaging-group/">
+<meta property="og:title" content="Doctors Imaging Group data breach settlement: claim by Jan 26, 2027, up to $2,500"><meta property="og:description" content="Doctors Imaging Group settlement: file by Jan 26, 2027. Up to $2,500 for documented losses. Who qualifies, what you need, and the official claim site."><meta property="og:url" content="https://breach-to-claim.vercel.app/s/doctors-imaging-group/"><meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"Doctors Imaging Group class action settlement claim deadline","startDate":"2027-01-26","endDate":"2027-01-26","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"VirtualLocation","url":"https://digdatasettlement.com/"},"description":"You are a member of the Settlement Class if you are a living individual residing in the United States whose Private Information may have been impacted in the Data Incident.","url":"https://breach-to-claim.vercel.app/s/doctors-imaging-group/"}</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script><script defer src="/_vercel/insights/script.js"></script>
@@ -26,13 +26,13 @@ if(me){posthog.opt_out_capturing();}else{if(p==="0")posthog.opt_in_capturing();p
 <main class="wrap"><p style="margin:14px 0 0"><a href="/">← All open settlements</a></p>
 <h1>Doctors Imaging Group data breach settlement</h1>
 <p class="big">File by Jan 26, 2027</p><p class="due" style="margin:0"><b class="left" data-deadline="2027-01-26">33 days left</b></p>
-<p class="pay" style="margin:8px 0 0">Up to <b>$2,500</b></p>
+<p class="pay" style="margin:8px 0 0">Up to <b>$2,500</b> for documented losses</p>
 <a class="btn" href="https://digdatasettlement.com/claim" data-claim="doctors-imaging-group" data-where="page" rel="nofollow noopener" target="_blank">File on the official site ↗</a>
 <p class="sub">digdatasettlement.com · the court-authorized settlement website</p>
 <h2>Your checklist</h2><div class="card">
 <div class="q"><span>Did you get a letter or email about this breach or settlement?</span><span class="seg" data-k="n"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span></div>
 <div class="q"><span>Did the breach cost you money or time (fraud, fees, hours)?</span><span class="seg" data-k="l"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span></div>
-<ol class="steps" id="steps"><li>Keep the notice letter or email if you have one: the official site may ask for the ID printed on it.</li><li>Pick one: Up to $2,500 for documented losses fairly traceable to the Data Incident; documentation required.</li><li>Credit monitoring: Two years of free medical data monitoring.</li><li>File by Jan 26, 2027 on the official site: https://digdatasettlement.com/claim. You sign the claim form yourself.</li></ol></div>
+<ol class="steps" id="steps"><li>Keep the notice letter or email if you have one: the official site may ask for the ID printed on it.</li><li>Up to $2,500 for documented losses fairly traceable to the Data Incident; documentation required.</li><li>Credit monitoring: Two years of free medical data monitoring.</li><li>File by Jan 26, 2027 on the official site: https://digdatasettlement.com/claim. You sign the claim form yourself.</li></ol></div>
 <h2>Who's in it</h2><blockquote>You are a member of the Settlement Class if you are a living individual residing in the United States whose Private Information may have been impacted in the Data Incident.</blockquote><p class="sub" style="text-align:left">From the official site. You decide whether it describes you.</p>
 
 
@@ -69,7 +69,7 @@ function checklist(s, a) {
   } else if (a.had_out_of_pocket_losses === false && cash.length) {
     steps.push("With no costs to show, take the cash payment. " + list(cash));
   } else if (losses.length || cash.length) {
-    steps.push("Pick one: " + losses.concat(cash).map(function (b) { return b.summary; }).join(" Or: "));
+    steps.push((losses.length + cash.length > 1 ? "Choose what fits you (the official wording says which can be combined): " : "") + list(losses.concat(cash)));
   }
   var mon = s.benefits.filter(function (b) { return b.type === "credit_monitoring"; })[0];
   if (mon) steps.push("Credit monitoring: " + mon.summary);
@@ -78,7 +78,7 @@ function checklist(s, a) {
 }
 
 var CASH = { documented_losses: 1, lost_time: 1, cash_payment: 1, statutory_subclass_payment: 1, other: 1 };
-function noDocsOption(s) { return s.benefits.some(function (b) { return CASH[b.type] && !b.needs_documents; }); }
+function noDocsOption(s) { return s.benefits.some(function (b) { return CASH[b.type] && b.needs_documents === false; }); }
 
 var u=new URLSearchParams(location.search),a={};function b(v){return v==="1"?true:v==="0"?false:undefined;}a.got_notice_letter=b(u.get("n"));a.had_out_of_pocket_losses=b(u.get("l"));
 var steps=document.getElementById("steps"),keys={n:"got_notice_letter",l:"had_out_of_pocket_losses"};

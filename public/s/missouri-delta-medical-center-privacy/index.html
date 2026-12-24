@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Missouri Delta Medical Center privacy settlement: claim by Dec 28, 2026, up to $20</title><meta name="description" content="Missouri Delta Medical Center settlement: file by Dec 28, 2026. Up to $20. Who qualifies, what you need, and the official claim site."><link rel="canonical" href="https://breach-to-claim.vercel.app/s/missouri-delta-medical-center-privacy/">
-<meta property="og:title" content="Missouri Delta Medical Center privacy settlement: claim by Dec 28, 2026, up to $20"><meta property="og:description" content="Missouri Delta Medical Center settlement: file by Dec 28, 2026. Up to $20. Who qualifies, what you need, and the official claim site."><meta property="og:url" content="https://breach-to-claim.vercel.app/s/missouri-delta-medical-center-privacy/"><meta property="og:type" content="website">
+<title>Missouri Delta Medical Center privacy settlement: claim by Dec 28, 2026, $20</title><meta name="description" content="Missouri Delta Medical Center settlement: file by Dec 28, 2026. $20. Who qualifies, what you need, and the official claim site."><link rel="canonical" href="https://breach-to-claim.vercel.app/s/missouri-delta-medical-center-privacy/">
+<meta property="og:title" content="Missouri Delta Medical Center privacy settlement: claim by Dec 28, 2026, $20"><meta property="og:description" content="Missouri Delta Medical Center settlement: file by Dec 28, 2026. $20. Who qualifies, what you need, and the official claim site."><meta property="og:url" content="https://breach-to-claim.vercel.app/s/missouri-delta-medical-center-privacy/"><meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"Missouri Delta Medical Center class action settlement claim deadline","startDate":"2026-12-28","endDate":"2026-12-28","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"VirtualLocation","url":"https://www.mdmcpixelsettlement.com/"},"description":"The Settlement Class is defined as: “[A]ll living Missouri patients of MDMC who logged into the Patient Portal between October 1, 2017, and December 31, 2022, who are included on the Settlement Class List.”","url":"https://breach-to-claim.vercel.app/s/missouri-delta-medical-center-privacy/"}</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script><script defer src="/_vercel/insights/script.js"></script>
@@ -26,13 +26,13 @@ if(me){posthog.opt_out_capturing();}else{if(p==="0")posthog.opt_in_capturing();p
 <main class="wrap"><p style="margin:14px 0 0"><a href="/">← All open settlements</a></p>
 <h1>Missouri Delta Medical Center privacy settlement</h1>
 <p class="big">File by Dec 28, 2026</p><p class="due" style="margin:0"><b class="left" data-deadline="2026-12-28">4 days left</b></p>
-<p class="pay" style="margin:8px 0 0">Up to <b>$20</b></p>
+<p class="pay" style="margin:8px 0 0"><b>$20</b></p>
 <a class="btn" href="https://www.mdmcpixelsettlement.com/doe-v-missouri-claim-form-login/" data-claim="missouri-delta-medical-center-privacy" data-where="page" rel="nofollow noopener" target="_blank">File on the official site ↗</a>
 <p class="sub">mdmcpixelsettlement.com · the court-authorized settlement website</p>
 <h2>Your checklist</h2><div class="card">
 <div class="q"><span>Did you get a letter or email about this breach or settlement?</span><span class="seg" data-k="n"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span></div>
 <div class="q"><span>Did the breach cost you money or time (fraud, fees, hours)?</span><span class="seg" data-k="l"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span></div>
-<ol class="steps" id="steps"><li>Have the notice letter or email in hand: the claim form asks for the code printed on it. Type it only on the official site.</li><li>Pick one: $20 cash payment for class members who file a valid claim.</li><li>Credit monitoring: Code to enroll in Privacy Shield Pro, provided automatically on the notice.</li><li>File by Dec 28, 2026 on the official site: https://www.mdmcpixelsettlement.com/doe-v-missouri-claim-form-login/. You sign the claim form yourself.</li></ol></div>
+<ol class="steps" id="steps"><li>Have the notice letter or email in hand: the claim form asks for the code printed on it. Type it only on the official site.</li><li>$20 cash payment for class members who file a valid claim.</li><li>Credit monitoring: Code to enroll in Privacy Shield Pro, provided automatically on the notice.</li><li>File by Dec 28, 2026 on the official site: https://www.mdmcpixelsettlement.com/doe-v-missouri-claim-form-login/. You sign the claim form yourself.</li></ol></div>
 <h2>Who's in it</h2><blockquote>The Settlement Class is defined as: “[A]ll living Missouri patients of MDMC who logged into the Patient Portal between October 1, 2017, and December 31, 2022, who are included on the Settlement Class List.”</blockquote><p class="sub" style="text-align:left">From the official site. You decide whether it describes you.</p>
 
 <p><b>Letter code:</b> “You must verify that you are a Settlement Class Member when filing a Claim by providing the Settlement Class Member Login ID and Settlement Class Member Password on the Notice you received by email or mail.”</p>
@@ -68,7 +68,7 @@ function checklist(s, a) {
   } else if (a.had_out_of_pocket_losses === false && cash.length) {
     steps.push("With no costs to show, take the cash payment. " + list(cash));
   } else if (losses.length || cash.length) {
-    steps.push("Pick one: " + losses.concat(cash).map(function (b) { return b.summary; }).join(" Or: "));
+    steps.push((losses.length + cash.length > 1 ? "Choose what fits you (the official wording says which can be combined): " : "") + list(losses.concat(cash)));
   }
   var mon = s.benefits.filter(function (b) { return b.type === "credit_monitoring"; })[0];
   if (mon) steps.push("Credit monitoring: " + mon.summary);
@@ -77,7 +77,7 @@ function checklist(s, a) {
 }
 
 var CASH = { documented_losses: 1, lost_time: 1, cash_payment: 1, statutory_subclass_payment: 1, other: 1 };
-function noDocsOption(s) { return s.benefits.some(function (b) { return CASH[b.type] && !b.needs_documents; }); }
+function noDocsOption(s) { return s.benefits.some(function (b) { return CASH[b.type] && b.needs_documents === false; }); }
 
 var u=new URLSearchParams(location.search),a={};function b(v){return v==="1"?true:v==="0"?false:undefined;}a.got_notice_letter=b(u.get("n"));a.had_out_of_pocket_losses=b(u.get("l"));
 var steps=document.getElementById("steps"),keys={n:"got_notice_letter",l:"had_out_of_pocket_losses"};

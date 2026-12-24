@@ -11,7 +11,7 @@
 
 - Claim deadline: 2026-12-24 (0 days left on 2026-12-24)
 - Pays: Reimbursement of documented out-of-pocket losses traceable to the breach, up to $3,000 combined with lost time. | Lost time at $25/hour up to 5 hours, with attestation. | Flat $100 cash instead of documented losses; no documentation. | Two years of three-bureau credit monitoring via activation code on the Notice; no claim needed.
-- Most cash: $3,000; option without receipts: yes
+- Most cash: Up to $3,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class includes all persons whose Private Information was potentially accessed in the Data Breach.
 - Case: Kubacki v. Antigo Construction, Inc., 2026CV000035, Wisconsin Circuit Court for Langlade County
@@ -24,7 +24,7 @@
 
 - Claim deadline: 2026-12-24 (0 days left on 2026-12-24)
 - Pays: Reimbursement of documented out-of-pocket losses traceable to the Data Incident; documentation required. | Pro rata cash payment, estimated about $100, adjusted based on remaining funds; no losses needed.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: yes
 - Who is in the class: Members of the Class are all individuals who were mailed a notice that their personal information may have been compromised in the Data Incident.
 - Case: In re CBIZ Data Breach Litigation, 1:24-cv-01722-DCN, United States District Court for the Northern District of Ohio
@@ -50,7 +50,7 @@
 
 - Claim deadline: 2026-12-28 (4 days left on 2026-12-24)
 - Pays: Two years of CyEx Financial Shield Complete credit monitoring with $1 million fraud insurance. | Reimbursement of documented out-of-pocket losses from the Data Incident, with receipts or proof. | Alternative pro rata cash payment, no proof needed.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Settlement Class this way: “All living individuals residing in the United States whose Private Information was impacted in the Data Incident.”
 - Case: David Fonseca v. Chimienti & Associates, VCU315048, Superior Court of Tulare County, California
@@ -63,7 +63,7 @@
 
 - Claim deadline: 2026-12-28 (4 days left on 2026-12-24)
 - Pays: Reimbursement of documented out-of-pocket losses caused by the breach, up to $5,000. | Up to five hours at $25/hour for time spent responding to the breach. | One-time $65 payment instead of losses or lost time; no documentation needed. | Three years of CyEx Financial Shield Complete with $1 million fraud insurance.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “All Persons who received direct notice that their Private Information may have been compromised as a result of the Data Breach.”
 - Case: Mull v. Grayback Forestry, Inc., 26CV37687, Josephine County Circuit Court, State of Oregon
@@ -76,7 +76,7 @@
 
 - Claim deadline: 2026-12-28 (4 days left on 2026-12-24)
 - Pays: $20 cash payment for class members who file a valid claim. | Code to enroll in Privacy Shield Pro, provided automatically on the notice.
-- Most cash: $20; option without receipts: yes
+- Most cash: $20 (cash payment); option without receipts: yes
 - Needs the code on the notice: yes
 - Who is in the class: The Settlement Class is defined as: “[A]ll living Missouri patients of MDMC who logged into the Patient Portal between October 1, 2017, and December 31, 2022, who are included on the Settlement Class List.”
 - Case: Jane Doe and Janet Doe v. Missouri Delta Medical Center, 23PE-CC00038, Circuit Court of Pemiscot County, State of Missouri
@@ -89,7 +89,7 @@
 
 - Claim deadline: 2026-12-28 (4 days left on 2026-12-24)
 - Pays: Patient Portal Subclass Members get a one-time $20 payment by submitting a valid claim form. | Patient Portal and Email Subclass Members automatically get one year of CyEx Medical Shield Pro; activate code from notice. | Prime will not use Google Analytics or Meta Pixel on its websites for five years, with annual audits.
-- Most cash: $20; option without receipts: yes
+- Most cash: $20 (cash payment); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: Settlement Class is defined to mean all patients of Prime Healthcare and the Relevant Hospitals that accessed and/or utilized any of the Prime Web Properties during the period from November 1, 2019, through the date all tracking pixels were definitively removed from the respective Prime Web Property for each such Relevant Hospital, as reflected in Appendix A.
 - Case: Doe, et al. v. Prime Healthcare Services, Inc., et al., 23STCV26800, Superior Court of California, Los Angeles County
@@ -102,7 +102,7 @@
 
 - Claim deadline: 2026-12-28 (4 days left on 2026-12-24)
 - Pays: Two years of CyEx Identity Defense Complete credit monitoring with $1 million identity theft insurance. | Reimbursement of documented out-of-pocket expenses from the incident, with receipts. | Reimbursement of documented identity theft or fraud losses likely caused by the incident. | Up to four hours at $15/hour for time spent responding; brief description required; counts toward $100 cap. | One-time cash payment instead of other benefits, no proof needed.
-- Most cash: $900; option without receipts: yes
+- Most cash: Up to $900 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “All persons whose Private Information was potentially compromised as a result of the Data Security Incident which occurred in or around August 2024.”
 - Case: Freeman, et al. v. Sherr Puttmann Akins Lamb PC, 2024CV33283, 2nd District Court of Denver, Colorado
@@ -115,7 +115,7 @@
 
 - Claim deadline: 2026-12-29 (5 days left on 2026-12-24)
 - Pays: Reimbursement up to $4,000 for documented out-of-pocket losses from the Data Incident. | Pro rata cash payment; no documentation required. | 24 months of three-bureau credit and identity theft monitoring with $1,000,000 insurance. | CAM will improve security measures, paid separately.
-- Most cash: $4,000; option without receipts: yes
+- Most cash: Up to $4,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class consists of all individuals residing in the United States whose PII/PHI was identified as at issue in the Data Incident discovered by CAM in October 2024, including all those individuals who received notice of the Data Incident.
 - Case: In re Cardiology Associates Data Breach Litigation, 02-cv-2025-900139, Circuit Court for Mobile County, Alabama
@@ -128,7 +128,7 @@
 
 - Claim deadline: 2026-12-29 (5 days left on 2026-12-24)
 - Pays: Two years of CyEx Financial Shield Complete credit monitoring with $1 million fraud insurance. | Reimbursement of documented out-of-pocket expenses from the Incident, with receipts. | Reimbursement of documented identity theft or fraud losses probably caused by the Incident. | Group 1 (SSN) members may claim about $50 instead of loss reimbursement; no proof needed. | Group 2 members may claim about $10 instead of loss reimbursement; no proof needed.
-- Most cash: $4,000; option without receipts: yes
+- Most cash: Up to $4,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “All Persons whose Private Information was potentially compromised as a result of the Incident.”
 - Case: Rosalyn Rivera, individually and on behalf of all others similarly situated v. Sirva Relocation, LLC, 2026CH000111, Circuit Court of Illinois, DuPage County
@@ -141,7 +141,7 @@
 
 - Claim deadline: 2026-12-31 (7 days left on 2026-12-24)
 - Pays: Two years of three-bureau credit monitoring with $1,000,000 identity theft protection. | Up to $500 for out-of-pocket expenses from the incident, with receipts. | Up to $5,000 for unreimbursed fraud or identity theft losses, with proof. | Up to 4 hours at $25/hour with short description; counts toward $500 cap. | One-time $45 payment instead of Option 1 benefits; no proof needed.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: yes
 - Who is in the class: “All individuals residing in the United States who were sent notice by or on behalf of Defendant Bauer Built Inc. that their Personal Information was potentially affected by the April 2023 data security incident discovered by Bauer Built. Settlement Class membership is determined solely by Defendant’s records identifying the individuals to whom notice of the data breach was sent.”
 - Case: Anderson v. Bauer Built Inc. d/b/a Bauer Built Tire & Service, 2026CH05015, Circuit Court of Cook County, Illinois, Chancery Division
@@ -154,7 +154,7 @@
 
 - Claim deadline: 2026-12-31 (7 days left on 2026-12-24)
 - Pays: Reimbursement of unreimbursed losses from the Data Incident up to $5,000 with reasonable documentation and attestation. | Pro rata cash payment estimated at $50; no documentation required. | One year of Medical Records Monitoring (CyEx Medical Shield Complete) with identity theft insurance.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class consists of all individuals whose Private Information was potentially compromised in the Data Incident and to whom Defendant sent an individual notification that they may have been affected by the Data Incident.
 - Case: Hall, et al. v. Roseland Community Hospital Association, 2024CH10367, Circuit Court of Cook County, Illinois, Chancery Division
@@ -167,7 +167,7 @@
 
 - Claim deadline: 2027-01-04 (11 days left on 2026-12-24)
 - Pays: Reimbursement of documented out-of-pocket losses traceable to the incident, with documentation and attestation. | Up to 10 hours of documented time remedying misuse at $25/hour, part of out-of-pocket claim. | Alternative cash payment estimated at $50 instead of out-of-pocket losses; no documentation needed. | Two years of CyEx Medical Shield Pro medical information monitoring.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: (a) Those individuals to whom CPL, or AMCA on behalf of CPL, sent notice that their information was involved or may have been involved in the Security Incident affecting AMCA.
 (b) Those individuals to whom Austin Path, or AMCA on behalf of Austin Path, sent notice that their information was involved or may have been involved in the Security Incident affecting AMCA.
@@ -181,7 +181,7 @@
 
 - Claim deadline: 2027-01-04 (11 days left on 2026-12-24)
 - Pays: One year of CyEx Financial Shield Total credit monitoring with $1 million fraud insurance. | Reimbursement of documented out-of-pocket losses from the Data Incident, with proof such as receipts. | Up to three hours at $20/hour for time spent responding to the Data Incident, within the $3,000 cap. | Alternative one-time cash payment instead of other payments, no proof needed; $75 California, $50 elsewhere, may adjust.
-- Most cash: $3,000; option without receipts: yes
+- Most cash: Up to $3,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: “All persons residing in the United States who were sent Notification that their Private Information was compromised because of the Data Incident discovered by Riverside in or around July 2024.”
 - Case: Dapello, et al. v. Riverside Resort & Casino, Inc. and Riverside Resort & Casino, LLC, 2026CV000097, Circuit Court for Columbia County, Wisconsin
@@ -194,7 +194,7 @@
 
 - Claim deadline: 2027-01-07 (14 days left on 2026-12-24)
 - Pays: One year of CyEx Financial Shield Complete credit monitoring with $1 million fraud insurance. | Reimbursement of documented ordinary out-of-pocket losses up to $2,000 with receipts. | Extraordinary identity theft/fraud losses up to $3,000 with proof likely caused by the incident. | Up to four hours at $25/hour for time spent responding; brief description required.
-- Most cash: $3,000; option without receipts: yes
+- Most cash: Up to $3,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class to include: “All persons who were sent written notification of the Data Incident.”
 - Case: Rush et al. v. Red Coats, Inc., C-15-CV-26-001098, Circuit Court for Montgomery County, Maryland
@@ -207,7 +207,7 @@
 
 - Claim deadline: 2027-01-10 (17 days left on 2026-12-24)
 - Pays: Reimbursement of documented losses related to the Data Incident, up to $4,000. | Pro rata cash payment estimated at $75, no documentation needed, instead of documented losses. | Two years of one-bureau medical record and credit monitoring.
-- Most cash: $4,000; option without receipts: yes
+- Most cash: Up to $4,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class includes all living individuals residing in the United States whose Private Information was compromised in the Data Incident, including all those who received notice of the breach.
 - Case: In re Washington Gastroenterology, PLLC Data Breach Litigation, 25-2-11194-1, Superior Court of Washington, County of Pierce
@@ -220,7 +220,7 @@
 
 - Claim deadline: 2027-01-12 (19 days left on 2026-12-24)
 - Pays: Up to $2,500 for documented identity theft or fraud losses from the Data Incident; documentation required. | Pro rata flat cash payment from $500,000 Cash Payments Fund, instead of documented losses; no documentation needed. | One year of free Medical Data Monitoring automatically; activation code on your notice.
-- Most cash: $2,500; option without receipts: yes
+- Most cash: Up to $2,500 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: You are a member of the Settlement Class if you are a living individual residing in the United States whose Private Information may have been impacted in the Data Incident.
 - Case: Hill, et al. v. Compumedics USA, Inc., CACE-26-009585, Circuit Court of Broward County, Florida
@@ -233,7 +233,7 @@
 
 - Claim deadline: 2027-01-12 (19 days left on 2026-12-24)
 - Pays: Three years of three-bureau credit monitoring with $1 million fraud insurance. | Reimbursement of documented out-of-pocket expenses from the Data Incident, with receipts. | Reimbursement of identity theft or fraud losses likely caused by the incident, with proof. | Up to four hours at $25/hour for time spent responding; counts toward $500 cap. | One-time $50 payment instead of other cash options; no proof required.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: “All individuals residing in the United States whose PII was impacted in the Data Incident affecting Defendant in or around November 2023, including all those individuals who received notice of the Data Incident.”
 - Case: Priti Patel v. New York School of Interior Design, Index No. 156767/2026, Supreme Court for New York County, New York
@@ -246,7 +246,7 @@
 
 - Claim deadline: 2027-01-13 (20 days left on 2026-12-24)
 - Pays: Two years of CyEx Financial Shield Total credit monitoring with fraud insurance. | Reimbursement of documented out-of-pocket expenses from the Data Incident, with receipts. | Reimbursement of documented identity theft or fraud losses likely caused by the incident. | One-time $50 payment instead of other cash options, no proof needed.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: “All individuals to whom Defendant provided notice that their Personal Information was potentially affected by the Data Incident.”
 - Case: Galdun v. Lowe Engineers, LLC, 26CV003778, Superior Court of Fulton County, Georgia
@@ -259,7 +259,7 @@
 
 - Claim deadline: 2027-01-13 (20 days left on 2026-12-24)
 - Pays: Three years of CyEx Financial Shield Complete credit monitoring with $1 million fraud insurance. | Reimbursement of documented out-of-pocket losses from the Data Incident, with proof. | Up to three hours at $20/hour for time spent responding; attestation required. | One-time $40 payment instead of lost time; no proof needed.
-- Most cash: $4,000; option without receipts: yes
+- Most cash: Up to $4,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “All living individuals residing in the United States who were sent notice by Defendant that their Private Information was impacted in the Data Incident.”
 - Case: Echo Dawn Cundiff, et al. v. Renkim Corporation, 26-010626-CZ, The Circuit Court for Wayne County, Michigan
@@ -272,7 +272,7 @@
 
 - Claim deadline: 2027-01-13 (20 days left on 2026-12-24)
 - Pays: Two years of CyEx Financial Shield Complete credit monitoring with $1 million identity theft insurance. | Reimbursement of documented out-of-pocket losses from the Data Incident, with proof like receipts. | One-time $60 cash payment instead of documented losses; no proof needed.
-- Most cash: $3,500; option without receipts: yes
+- Most cash: Up to $3,500 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: “All living individuals in the United States whose Private Information was implicated in the Data Incident.”
 - Case: In re: Woodloch Pines Data Breach Litigation, 594-CV-2024, Court of Common Pleas of Wayne County, Pennsylvania
@@ -285,7 +285,7 @@
 
 - Claim deadline: 2027-01-14 (21 days left on 2026-12-24)
 - Pays: Two years of three-bureau credit monitoring with $1 million fraud insurance; no proof needed. | Reimbursement of documented extraordinary losses like identity theft or fraud, up to $2,500, with proof. | Reimbursement of documented ordinary expenses like credit fees, ID replacement, postage, up to $500, with receipts. | One-time $50 cash payment instead of loss reimbursement; no proof required.
-- Most cash: $2,500; option without receipts: yes
+- Most cash: Up to $2,500 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “All individuals residing in the United States whose Personal Information was impacted in the Data Incident affecting Blue Ridge on or around July 2024, including all those who received notice of the Data Incident.”
 - Case: Lawrence v. Blue Ridge Rural Water Company, Inc., 2025-CP-23-03210, South Carolina Court of Common Pleas for Greenville County
@@ -298,7 +298,7 @@
 
 - Claim deadline: 2027-01-17 (24 days left on 2026-12-24)
 - Pays: $45 cash payment with no proof required, instead of documented loss reimbursement. | Reimbursement of documented out-of-pocket losses from the breach, up to $2,000, with supporting documentation. | Two years of one-bureau credit monitoring for those who file a valid claim.
-- Most cash: $2,000; option without receipts: yes
+- Most cash: Up to $2,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “all individuals who were notified that their Private Information was potentially compromised in [the] October 2024 Data Breach.”
 - Case: Butler v. Case Foods, Inc., 25CVS003530-480, North Carolina Superior Court for Iredell County
@@ -311,7 +311,7 @@
 
 - Claim deadline: 2027-01-18 (25 days left on 2026-12-24)
 - Pays: Two years of CyEx Medical Shield Complete with $1 million medical identity theft insurance. | Reimbursement of documented out-of-pocket losses from the incident, with proof like receipts. | Up to four hours at $20 per hour for time spent responding to the incident. | One-time $50 payment instead of other cash payments; no proof needed.
-- Most cash: $3,500; option without receipts: yes
+- Most cash: Up to $3,500 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: “All individuals residing in the United States whose Private Information was potentially impacted in the Data Incident affecting VSHSI on or around October 2025, including all those who received notice of the Data Incident.”
 - Case: Murray, et al. v. Vida Y Salud-Health Systems, Inc., 26-01-15726-ZCV, 293rd District Court for Zavala County, Texas
@@ -324,7 +324,7 @@
 
 - Claim deadline: 2027-01-19 (26 days left on 2026-12-24)
 - Pays: Pro rata cash payment, estimated $50. | 3 years of one-bureau credit monitoring and identity theft restoration. | Reimbursement of documented out-of-pocket losses up to $2,500.
-- Most cash: $2,500; option without receipts: yes
+- Most cash: Up to $2,500 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class includes all U.S. persons whose Personal Information was potentially accessed without authorization in the Ransomware Attack.
 - Case: Jenkins v. DaVita Inc., 1:25-cv-01358
@@ -337,7 +337,7 @@
 
 - Claim deadline: 2027-01-19 (26 days left on 2026-12-24)
 - Pays: Reimbursement up to $5,000 for documented losses related to the Data Incident, with reasonable documentation. | Alternative estimated $20 cash payment, adjusted pro rata; no documentation needed. | One year of one-bureau credit monitoring with medical identity monitoring and insurance, in addition to cash.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class consists of all living individuals residing in the United States whose Private Information was impacted in the Data Incident.
 - Case: In re Hampton Regional Medical Center Data Incident Litigation, 2025CP2500280, Court of Common Pleas for the Fourteenth Judicial Circuit, Hampton County, South Carolina
@@ -349,21 +349,21 @@
 ## Kisco Senior Living (data breach)
 
 - Claim deadline: 2027-01-19 (26 days left on 2026-12-24)
-- Pays: Credit monitoring services for approved claims. | Reimbursement of ordinary out-of-pocket losses. | Reimbursement of extraordinary out-of-pocket losses and attested time. | $250 payment for California residents at time of the incident. | Residual cash payments from remaining fund.
-- Most cash: $250; option without receipts: yes
+- Pays: Three years of three bureau credit monitoring. | Up to $10,000 for proven monetary losses more likely than not caused by the incident. | Up to $1,000 for out-of-pocket costs of responding to the notice. | $30 per hour, up to 5 hours, for time spent fixing issues from the incident (at least 1 full hour). | $250 for people who lived in California at the time of the incident. | A residual cash payment from what is left in the fund; no amount is stated.
+- Most cash: Up to $10,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class is defined by the Court as all individual U.S. residents to whom Kisco sent written notification of the Data Incident.
 - Case: Gois, et al. v. Kisco Senior Living, LLC, 24-cv-751-BJC-AHG, United States District Court, Southern District of California
 - Administrator: CPT Group
 - Official site: https://www.kiscosettlement.com/ ; claim form: https://www.kiscosettlement.com/Login
-- Read from: https://www.kiscosettlement.com/, https://www.kiscosettlement.com/Dates on 2026-12-24
+- Read from: https://www.kiscosettlement.com/, https://www.kiscosettlement.com/Dates, https://www.kiscosettlement.com/Content/Docs/Long%20Form%20Notice.pdf on 2026-12-24
 - Page: https://breach-to-claim.vercel.app/s/kisco-senior-living/
 
 ## Warrior Met Coal (data breach)
 
 - Claim deadline: 2027-01-21 (28 days left on 2026-12-24)
 - Pays: $15 per hour up to four hours for time spent on the incident; describe time, no documentation. | Up to $250 for documented ordinary out-of-pocket costs. | Up to $2,500 for documented, unreimbursed fraud or misuse losses. | Flat $25 payment instead of other monetary benefits. | One year of three-bureau credit monitoring and identity-theft protection.
-- Most cash: $2,500; option without receipts: yes
+- Most cash: Up to $2,500 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: You are included in this settlement as a Settlement Class Member if you received a letter from Defendant notifying you that your personal identifiable information (“PII”) may have been accessed as a result of the Data Incident.
 - Case: Gibson v. Warrior Met Coal, Inc., 7:24-cv-00095, United States District Court, Northern District of Alabama, Western Division
@@ -376,7 +376,7 @@
 
 - Claim deadline: 2027-01-21 (28 days left on 2026-12-24)
 - Pays: Reimbursement of documented losses caused by the Cyberattack, with supporting documentation. | Alternative pro rata cash payment from remaining fund instead of documented losses. | Two years of three-bureau credit monitoring, dark web monitoring, identity insurance and recovery services. | Columbia maintains additional security measures for 3 years.
-- Most cash: $8,500; option without receipts: yes
+- Most cash: Up to $8,500 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: You are part of the Settlement Class if you are an individual residing in the United States whose Private Information was compromised as a result of the Cyberattack and who were sent notice of the Cyberattack that occurred in May 2025.
 - Case: In re Columbia University Data Breach Litigation, 1:25-cv-05541 (PKC), United States District Court for the Southern District of New York
@@ -402,7 +402,7 @@
 
 - Claim deadline: 2027-01-25 (32 days left on 2026-12-24)
 - Pays: Two years of three-bureau CyEx Financial Shield monitoring with $1 million identity theft insurance. | Reimbursement of documented out-of-pocket losses traceable to the incident, up to $5,000 total including lost time. | $20/hour for up to 3 hours of time spent, with attestation. | $50 alternative cash payment instead of loss/time reimbursement; no documentation needed. | CQT will implement cybersecurity business practice enhancements.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class is defined as “all individuals within the United States whose Private Information was potentially impacted by the Data Incident publicly announced by Defendant in September 2025, including all those who were sent a notice letter.”
 - Case: Cox, et al. v. The Cornwell Quality Tools Company, 2026CIV0649, The Court of Common Pleas Medina County, Ohio
@@ -428,7 +428,7 @@
 
 - Claim deadline: 2027-01-26 (33 days left on 2026-12-24)
 - Pays: Up to $2,500 for documented losses fairly traceable to the Data Incident; documentation required. | Two years of free medical data monitoring.
-- Most cash: $2,500; option without receipts: no
+- Most cash: Up to $2,500 (documented losses); option without receipts: no
 - Needs the code on the notice: not stated
 - Who is in the class: You are a member of the Settlement Class if you are a living individual residing in the United States whose Private Information may have been impacted in the Data Incident.
 - Case: Jessica Marcantel, et al. v. Doctors Imaging Group, LLC, 01-2025-CA-002937, Circuit Court of Alachua County, Florida
@@ -441,7 +441,7 @@
 
 - Claim deadline: 2027-01-27 (34 days left on 2026-12-24)
 - Pays: Reimbursement up to $3,000 for documented unreimbursed losses related to the Data Incident; documentation required. | One-time pro rata cash payment, no documentation; California residents get double with residency attestation. | Three years of single-bureau credit monitoring, dark web monitoring, identity theft insurance, and identity recovery services. | Defendant made information security enhancements.
-- Most cash: $3,000; option without receipts: yes
+- Most cash: Up to $3,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class consists of all living persons residing in the United States who were notified by Defendant that their Personal Information may have been impacted by the Data Incident.
 - Case: Stern, et al. v. Academy Mortgage Corporation, 2:24-cv-00015-DBB-DAO, United States District Court for the District of Utah
@@ -454,7 +454,7 @@
 
 - Claim deadline: 2027-01-27 (34 days left on 2026-12-24)
 - Pays: Automatic cash payment, estimated $45 for California residents in February 2024; Non-Employees must file a claim. | Automatic $15 cash payment for class members from other states; Non-Employees must file a claim. | Two years of CyEx Identity Defense credit monitoring with $1 million fraud insurance. | Reimbursement up to $2,000 for documented out-of-pocket losses caused by the incident; proof required.
-- Most cash: $2,000; option without receipts: yes
+- Most cash: Up to $2,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “The individuals whose information was impacted by the Cybersecurity Incident.”
 - Case: Victor Estrada v. The Merchant of Tennis, Inc. et al., 24STCV09656, Superior Court of Los Angeles County, California
@@ -467,7 +467,7 @@
 
 - Claim deadline: 2027-01-29 (36 days left on 2026-12-24)
 - Pays: Two years of CyEx Medical Shield Complete monitoring with $1 million fraud insurance. | Reimbursement of documented out-of-pocket losses from the Data Incident, with proof. | One-time pro rata cash payment, estimated $40, no proof needed; alternative to documented losses.
-- Most cash: $2,000; option without receipts: yes
+- Most cash: Up to $2,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “(i) former or current Massachusetts residents who were part of the Notice Class or (ii) individuals who were not and are not Massachusetts residents but are part of the Notice Class and choose to participate in the Settlement.”
 - Case: Peter Samiotes, et al. v. DotHouse Health, Inc., 2584CV01999, Superior Court for Suffolk County, Massachusetts
@@ -480,7 +480,7 @@
 
 - Claim deadline: 2027-02-01 (39 days left on 2026-12-24)
 - Pays: Reimbursement up to $5,000 for documented losses related to the Data Incident; documentation required. | Alternate pro rata cash payment estimated at $50; no documentation needed. | Two years of one-bureau credit monitoring with real-time alerts and $1,000,000 identity theft insurance.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class consists of all living individuals residing in the United States who were sent notice that their Private Information may have been compromised as a result of the Data Incident.
 - Case: In re Johnson Controls Inc. Data Incident Litigation, 25-cv-00955-BHL, United States District Court for the Eastern District of Wisconsin
@@ -493,7 +493,7 @@
 
 - Claim deadline: 2027-02-01 (39 days left on 2026-12-24)
 - Pays: Reimbursement of documented out-of-pocket losses from the Data Incident, with third-party proof. | One-time pro rata cash payment from remaining fund; no proof needed. | Automatic one year of medical data monitoring with $1,000,000 insurance coverage. | YRMC committed over $750,000 to data security enhancements.
-- Most cash: $4,000; option without receipts: yes
+- Most cash: Up to $4,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class as “All living individuals who were sent notice of the Data Incident.”
 - Case: Dillon Clarke, et al. v. Yuma Regional Medical Center, 2:22-cv-01061-PHX-SMB, United States District Court for the District of Arizona
@@ -506,7 +506,7 @@
 
 - Claim deadline: 2027-02-10 (48 days left on 2026-12-24)
 - Pays: Reimbursement of documented out-of-pocket losses from the incident; receipts or proof required. | One-time cash payment instead of documented losses, expected $25, no proof needed. | California residents get extra payment, estimated $75; sworn attestation of residency suffices. | One year of CyEx Financial Shield Complete with fraud insurance for all class members. | International Coffee implements $420,000 in data security enhancements.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Settlement Class this way: “All approximately 53,901 individuals residing in the United States who were allegedly potentially impacted by the Data Security Incident.”
 - Case: Aguilar v. International Coffee & Tea, LLC, 25STCV00002, Superior Court for Los Angeles County, California
@@ -519,7 +519,7 @@
 
 - Claim deadline: 2027-02-11 (49 days left on 2026-12-24)
 - Pays: Up to $5,000 for documented, unreimbursed losses from the Data Incident; requires reasonable third-party documentation. | Pro rata cash payment estimated at $75; no documentation needed. | Two years of CyEx Medical Shield Complete credit monitoring, automatically provided. | Defendants' security enhancements to systems.
-- Most cash: $5,000; option without receipts: yes
+- Most cash: Up to $5,000 (documented losses); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Settlement Class consists of all persons residing in the United States whose Private Information was compromised by the Data Incident and who were sent notice of the Data Incident.
 - Case: In re: Covenant Health Data Security Litigation, PENSC-CV-2025-63, Superior Court of Penobscot County, Maine
@@ -532,7 +532,7 @@
 
 - Claim deadline: 2027-03-15 (81 days left on 2026-12-24)
 - Pays: One-time $16 cash payment; no proof needed. | Two years of CyEx Privacy Shield Pro privacy protection using enrollment code sent by postcard.
-- Most cash: $16; option without receipts: yes
+- Most cash: $16 (cash payment); option without receipts: yes
 - Needs the code on the notice: not stated
 - Who is in the class: The Court has defined the Class this way: “All Identifiable Individuals that used or accessed the Online Platforms during the Class Period.”
 - Case: Jane Doe v. AMISUB (SFH), Inc. d/b/a Saint Francis Hospital-Memphis, CT-3086-23, Circuit Court for Shelby County, Tennessee

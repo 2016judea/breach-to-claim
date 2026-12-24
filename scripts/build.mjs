@@ -3,6 +3,7 @@
 // here in the generator, so a rebuild can never drop them.
 import fs from "node:fs";
 import { loadData, statusOf, openSettlements, summary, money } from "../lib/data.js";
+import { amountIs, fundIs, topCash } from "../lib/amounts.js";
 import { checklist, noDocsOption } from "../lib/checklist.js";
 import { SITE } from "../api/mcp.js";
 
@@ -78,11 +79,19 @@ ${TRACK}
 </body></html>`;
 }
 
+// "Up to $5,000" for a maximum, "About $75" for an estimate, "$50" for a flat payment.
+const lower = (t) => t.charAt(0).toLowerCase() + t.slice(1);
+function topText(s, wrap = (m) => m) {
+  const top = topCash(s), k = top && top.amount_is;
+  return (k === "estimate" ? "About " : k === "stated amount" ? "" : "Up to ") + wrap(money(s.max_cash_usd));
+}
+
 function payLine(s) {
   const parts = [];
-  if (s.max_cash_usd) parts.push(`Up to <b>${money(s.max_cash_usd)}</b>`);
-  const cash = s.benefits.find((b) => (b.type === "cash_payment" || b.type === "statutory_subclass_payment") && !b.needs_documents);
-  if (cash && cash.max_usd && cash.max_usd !== s.max_cash_usd) parts.push(`${money(cash.max_usd)} with no receipts`);
+  const top = topCash(s);
+  if (s.max_cash_usd) parts.push(topText(s, (m) => `<b>${m}</b>`) + (top && top.needs_documents ? " for documented losses" : ""));
+  const cash = s.benefits.find((b) => b.type === "cash_payment" && b.needs_documents === false) || s.benefits.find((b) => b.type === "statutory_subclass_payment" && b.needs_documents === false);
+  if (cash && cash.max_usd && cash.max_usd !== s.max_cash_usd) parts.push(`${amountIs(cash) === "estimate" ? "about " : ""}${money(cash.max_usd)} with no receipts${cash.type === "statutory_subclass_payment" ? ", for some class members" : ""}`);
   else if (noDocsOption(s) && !cash) parts.push("an option with no receipts");
   else if (cash && !cash.max_usd) parts.push("cash with no receipts");
   if (!parts.length && s.benefits.some((b) => b.type === "credit_monitoring")) parts.push("Credit monitoring");
@@ -128,11 +137,11 @@ function settlementPage(s, data, today) {
   const rec = { benefits: s.benefits.map(({ quote, ...b }) => b), deadlines: { claim: s.deadlines.claim ? { date: d } : null }, notice_id_required: s.notice_id_required, contact: s.contact, claim_url: s.claim_url, official_site: s.official_site, losses_from: s.losses_from };
   const benefits = s.benefits.filter((b) => b.type !== "business_changes").map((b) => `<div class="benefit"><b>${esc(b.summary)}</b><details><summary>Official wording</summary>“${esc(b.quote)}”</details></div>`).join("");
   const dates = [["Claim deadline", s.deadlines.claim], ["Opt out by", s.deadlines.opt_out], ["Object by", s.deadlines.objection], ["Final approval hearing", s.deadlines.final_approval_hearing]].filter(([, v]) => v && v.date).map(([k, v]) => `<dt>${k}</dt><dd>${fmt(v.date)}</dd>`).join("");
-  const title = `${s.name} ${s.kind === "privacy_tracking" ? "privacy" : "data breach"} settlement: ${open ? "claim by " + fmt(d) : d ? "deadline passed" : "how to claim"}${s.max_cash_usd ? ", up to " + money(s.max_cash_usd) : ""}`;
+  const title = `${s.name} ${s.kind === "privacy_tracking" ? "privacy" : "data breach"} settlement: ${open ? "claim by " + fmt(d) : d ? "deadline passed" : "how to claim"}${s.max_cash_usd ? ", " + lower(topText(s)) : ""}`;
   const body = `<p style="margin:14px 0 0"><a href="/">← All open settlements</a></p>
 <h1>${esc(s.name)} ${s.kind === "privacy_tracking" ? "privacy" : "data breach"} settlement</h1>
 ${open ? `<p class="big">File by ${fmt(d)}</p><p class="due" style="margin:0"><b class="left" data-deadline="${d}">${st.days_left} days left</b></p>` : d ? `<p class="big">The claim deadline (${fmt(d)}) has passed.</p>` : `<p class="big">Deadline: on the official site</p><p class="due" style="margin:0">The pages we read did not print a claim deadline.</p>`}
-<p class="pay" style="margin:8px 0 0">${payLine(s)}</p>${s.stale ? `<p class="miss">${esc(s.stale)}</p>` : ""}
+<p class="pay" style="margin:8px 0 0">${payLine(s)}</p>${s.stale ? `<p class="miss">${esc(s.stale)}</p>` : ""}${s.status_note ? `<p>${esc(s.status_note)}</p>` : ""}
 <a class="btn" href="${esc(claim)}" data-claim="${s.slug}" data-where="page" rel="nofollow noopener" target="_blank">${open || !d ? "File on the official site ↗" : "Open the official site ↗"}</a>
 <p class="sub">${esc(host(claim))} · the court-authorized settlement website</p>
 ${open || !d ? `<h2>Your checklist</h2><div class="card">
@@ -143,7 +152,7 @@ ${open || !d ? `<h2>Your checklist</h2><div class="card">
 ${s.subclasses.map((x) => `<p><b>${esc(x.name)}</b></p><blockquote>${esc(x.definition)}</blockquote>`).join("")}
 ${s.notice_id_quote ? `<p><b>Letter code:</b> “${esc(s.notice_id_quote)}”</p>` : ""}
 <h2>What it pays</h2>${benefits || "<p>See the official site.</p>"}
-${s.fund_total_usd ? `<p>Total fund: ${money(s.fund_total_usd)}${s.class_size ? ` for about ${s.class_size.toLocaleString("en-US")} people` : ""}.</p>` : s.class_size ? `<p>About ${s.class_size.toLocaleString("en-US")} people are in the class.</p>` : ""}
+${s.fund_total_usd ? `<p>${fundIs(s) === "total fund" ? "Total fund, shared by everyone who claims" : "Most the company will pay to everyone together"}: ${money(s.fund_total_usd)}${s.class_size ? ` for about ${s.class_size.toLocaleString("en-US")} people` : ""}.</p>` : s.class_size ? `<p>About ${s.class_size.toLocaleString("en-US")} people are in the class.</p>` : ""}
 <h2>What happened</h2>${s.incident.quote ? `<blockquote>${esc(s.incident.quote)}</blockquote>` : ""}${s.incident.data_exposed.length ? `<p>Data involved: ${esc(s.incident.data_exposed.join(", "))}.</p>` : ""}
 <h2>Is this real?</h2><dl class="facts">
 <dt>Defendant</dt><dd>${esc(s.defendant)}${s.aliases.length ? " (also " + esc(s.aliases.join(", ")) + ")" : ""}</dd>
@@ -196,12 +205,12 @@ function llms(data, today, full) {
 - Full list as JSON: ${SITE}/settlements.json
 - Each settlement page: ${SITE}/s/<slug>/
 `;
-  if (!full) return head + `\n## Settlements\n\n${open.map((s) => `- [${s.name}](${SITE}/s/${s.slug}/): claim by ${s.deadlines.claim.date}${s.max_cash_usd ? ", up to " + money(s.max_cash_usd) : ""}`).join("\n")}\n\n## Optional\n\n- [Full text of every settlement](${SITE}/llms-full.txt)\n`;
+  if (!full) return head + `\n## Settlements\n\n${open.map((s) => `- [${s.name}](${SITE}/s/${s.slug}/): claim by ${s.deadlines.claim.date}${s.max_cash_usd ? ", " + lower(topText(s)) : ""}`).join("\n")}\n\n## Optional\n\n- [Full text of every settlement](${SITE}/llms-full.txt)\n`;
   return head + "\n" + open.map((s) => `## ${s.name} (${KIND[s.kind]})
 
 - Claim deadline: ${s.deadlines.claim.date} (${statusOf(s, today).days_left} days left on ${today})
 - Pays: ${s.benefits.map((b) => b.summary).join(" | ")}
-- Most cash: ${money(s.max_cash_usd) || "not stated"}; option without receipts: ${noDocsOption(s) ? "yes" : "no"}
+- Most cash: ${s.max_cash_usd ? topText(s) + (topCash(s) ? " (" + topCash(s).paid_for + ")" : "") : "not stated"}; option without receipts: ${noDocsOption(s) ? "yes" : "no"}
 - Needs the code on the notice: ${s.notice_id_required ? "yes" : "not stated"}
 - Who is in the class: ${s.class_definition || "see official site"}
 - Case: ${[s.case_name, s.case_number, s.court].filter(Boolean).join(", ")}

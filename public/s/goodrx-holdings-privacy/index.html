@@ -68,7 +68,7 @@ function checklist(s, a) {
   } else if (a.had_out_of_pocket_losses === false && cash.length) {
     steps.push("With no costs to show, take the cash payment. " + list(cash));
   } else if (losses.length || cash.length) {
-    steps.push("Pick one: " + losses.concat(cash).map(function (b) { return b.summary; }).join(" Or: "));
+    steps.push((losses.length + cash.length > 1 ? "Choose what fits you (the official wording says which can be combined): " : "") + list(losses.concat(cash)));
   }
   var mon = s.benefits.filter(function (b) { return b.type === "credit_monitoring"; })[0];
   if (mon) steps.push("Credit monitoring: " + mon.summary);
@@ -77,7 +77,7 @@ function checklist(s, a) {
 }
 
 var CASH = { documented_losses: 1, lost_time: 1, cash_payment: 1, statutory_subclass_payment: 1, other: 1 };
-function noDocsOption(s) { return s.benefits.some(function (b) { return CASH[b.type] && !b.needs_documents; }); }
+function noDocsOption(s) { return s.benefits.some(function (b) { return CASH[b.type] && b.needs_documents === false; }); }
 
 var u=new URLSearchParams(location.search),a={};function b(v){return v==="1"?true:v==="0"?false:undefined;}a.got_notice_letter=b(u.get("n"));a.had_out_of_pocket_losses=b(u.get("l"));
 var steps=document.getElementById("steps"),keys={n:"got_notice_letter",l:"had_out_of_pocket_losses"};

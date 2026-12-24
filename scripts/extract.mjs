@@ -6,6 +6,7 @@
 // in `unverified`, so nothing on the site is the model's own words about the law or the money.
 // Only sites whose text changed since the last run are sent (page hash), so a daily run costs
 // cents. The same honesty rule as breach-to-complaint's draft.py.
+import { firstMoney, firstCount, amountPattern } from "../lib/amounts.js";
 import fs from "node:fs";
 import Anthropic from "@anthropic-ai/sdk";
 import { squash, quoteOnPage, parseDate, slugify } from "../lib/text.js";
@@ -68,9 +69,6 @@ Rules:
 - Never add facts that are not on the page. Do not guess amounts, dates or courts.
 - Short quotes are fine: the shortest exact passage that carries the fact and its date or amount.`;
 
-const MONEY = (n) => new RegExp("\\$\\s?" + Math.round(n).toLocaleString("en-US").replace(/,/g, ",?") + "(\\.\\d{2})?(?!\\d)");
-const firstMoney = (s) => { const m = String(s).match(/\$\s?([\d,]+(?:\.\d{2})?)(\s*(million|billion))?/i); if (!m) return null; let v = Number(m[1].replace(/,/g, "")); if (m[3]) v *= /billion/i.test(m[3]) ? 1e9 : 1e6; return v; };
-const firstCount = (s) => { const m = String(s).replace(/\$[\d,.]+/g, "").match(/(\d{1,3}(?:,\d{3})+|\d{4,})(\s*(million))?/i); if (!m) return null; let v = Number(m[1].replace(/,/g, "")); if (m[3]) v *= 1e6; return v; };
 
 // The name people know: "Trustees of Columbia University in the City of New York" is
 // "Columbia University" on the letter. For a long legal name only, use an alias of two or more
@@ -96,7 +94,7 @@ export function buildRecord(x, site, cand) {
   for (const b of x.benefits || []) {
     const kq = keep("benefit:" + b.type, b.quote);
     if (!kq) continue;
-    const amt = b.max_amount_usd != null && MONEY(b.max_amount_usd).test(kq) ? b.max_amount_usd : null;
+    const amt = b.max_amount_usd != null && amountPattern(b.max_amount_usd).test(kq) ? b.max_amount_usd : null;
     benefits.push({ type: b.type, summary: b.summary, max_usd: amt, needs_documents: !!b.requires_documentation, quote: kq });
   }
   const CASH = new Set(["documented_losses", "lost_time", "cash_payment", "statutory_subclass_payment", "other"]);
