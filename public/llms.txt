@@ -1,16 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-24T17:54:52.154Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-25T17:56:34.849Z.
 
-- 41 settlements open for claims; 30 close within 30 days, 12 within 7.
+- 39 settlements open for claims; 28 close within 30 days, 10 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Antigo Construction](https://breach-to-claim.vercel.app/s/antigo-construction/): claim by 2026-12-24, up to $3,000
-- [CBIZ Benefits & Insurance Services](https://breach-to-claim.vercel.app/s/cbiz-benefits-and-insurance-services/): claim by 2026-12-24, up to $5,000
 - [Arizona Labor Force](https://breach-to-claim.vercel.app/s/arizona-labor-force/): claim by 2026-12-28
 - [Chimienti & Associates](https://breach-to-claim.vercel.app/s/chimienti-and-associates/): claim by 2026-12-28, up to $5,000
 - [Grayback Forestry](https://breach-to-claim.vercel.app/s/grayback-forestry/): claim by 2026-12-28, up to $5,000
