@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:56:34.849Z",
+ "generated_at": "2026-12-26T17:00:13.283Z",
  "method": "https://breach-to-claim.vercel.app/llms.txt",
  "settlements": [
   {
@@ -72,7 +72,7 @@
    "verified_at": "2026-12-16T05:03:56.418Z",
    "first_seen": "2026-11-19",
    "name": "Arizona Labor Force",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "chimienti-and-associates",
@@ -160,7 +160,7 @@
    "verified_at": "2026-12-16T05:04:53.959Z",
    "first_seen": "2026-11-19",
    "name": "Chimienti & Associates",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "grayback-forestry",
@@ -251,7 +251,7 @@
    "verified_at": "2026-12-16T05:06:24.309Z",
    "first_seen": "2026-11-19",
    "name": "Grayback Forestry",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "missouri-delta-medical-center-privacy",
@@ -325,7 +325,7 @@
    "verified_at": "2026-12-22T18:05:41.354Z",
    "first_seen": "2026-11-19",
    "name": "Missouri Delta Medical Center",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "prime-healthcare-services-privacy",
@@ -414,7 +414,7 @@
    "verified_at": "2026-11-19T22:04:59.861Z",
    "first_seen": "2026-11-19",
    "name": "Prime Healthcare Services",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "sherr-puttmann-akins-lamb-pc",
@@ -516,7 +516,7 @@
    "verified_at": "2026-12-16T05:09:16.654Z",
    "first_seen": "2026-11-19",
    "name": "Sherr Puttmann Akins Lamb PC",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "cardiology-associates-of-mobile",
@@ -610,7 +610,7 @@
    "verified_at": "2026-12-22T18:00:48.570Z",
    "first_seen": "2026-11-19",
    "name": "Cardiology Associates of Mobile",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "sirva-relocation",
@@ -728,7 +728,7 @@
    "verified_at": "2026-12-16T05:09:11.226Z",
    "first_seen": "2026-11-19",
    "name": "Sirva Relocation",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "bauer-built",
@@ -831,7 +831,7 @@
    "verified_at": "2026-12-16T05:03:59.168Z",
    "first_seen": "2026-11-19",
    "name": "Bauer Built",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "roseland-community-hospital-association",
@@ -919,7 +919,7 @@
    "verified_at": "2026-12-08T22:32:10.291Z",
    "first_seen": "2026-11-19",
    "name": "Roseland Community Hospital Association",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "sonic-healthcare-u-s-a",
@@ -1015,7 +1015,7 @@
    "verified_at": "2026-12-18T16:48:43.560Z",
    "first_seen": "2026-11-19",
    "name": "Sonic Healthcare U.S.A.",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "riverside-resort-and-casino",
@@ -1112,7 +1112,7 @@
    "verified_at": "2026-12-16T05:08:57.914Z",
    "first_seen": "2026-11-19",
    "name": "Riverside Resort & Casino",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "red-coats",
@@ -1203,7 +1203,7 @@
    "verified_at": "2026-12-16T05:08:51.866Z",
    "first_seen": "2026-11-19",
    "name": "Red Coats",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "washington-gastroenterology",
@@ -1283,7 +1283,7 @@
    "sources": [
     "https://wagastrodataincidentsettlement.com/"
    ],
-   "verified_at": "2026-12-25T17:56:19.376Z",
+   "verified_at": "2026-12-26T16:59:58.115Z",
    "first_seen": "2026-11-19",
    "name": "Washington Gastroenterology"
   },
@@ -1362,7 +1362,7 @@
    "verified_at": "2026-12-22T18:01:47.929Z",
    "first_seen": "2026-11-19",
    "name": "Compumedics USA",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "new-york-school-of-interior-design",
@@ -1468,7 +1468,7 @@
    "verified_at": "2026-12-16T05:08:31.778Z",
    "first_seen": "2026-11-19",
    "name": "New York School of Interior Design",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "lowe-engineers",
@@ -1571,7 +1571,7 @@
    "verified_at": "2026-12-16T05:07:52.132Z",
    "first_seen": "2026-11-19",
    "name": "Lowe Engineers",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "renkim-corporation",
@@ -1665,7 +1665,7 @@
    "verified_at": "2026-12-16T05:08:55.149Z",
    "first_seen": "2026-11-19",
    "name": "Renkim Corporation",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "woodloch-pines",
@@ -1761,7 +1761,7 @@
    "verified_at": "2026-12-16T05:10:10.112Z",
    "first_seen": "2026-11-19",
    "name": "Woodloch Pines",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "blue-ridge-rural-water-company",
@@ -1853,7 +1853,7 @@
    "verified_at": "2026-12-16T05:04:13.631Z",
    "first_seen": "2026-11-19",
    "name": "Blue Ridge Rural Water Company",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "case-foods",
@@ -1937,7 +1937,7 @@
    "verified_at": "2026-12-16T05:04:48.398Z",
    "first_seen": "2026-11-19",
    "name": "Case Foods",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "vida-y-salud-health-systems",
@@ -2031,7 +2031,7 @@
    "verified_at": "2026-12-16T05:09:53.387Z",
    "first_seen": "2026-11-19",
    "name": "Vida Y Salud-Health Systems",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "davita",
@@ -2120,7 +2120,7 @@
    "verified_at": "2026-12-22T18:02:46.830Z",
    "first_seen": "2026-11-19",
    "name": "DaVita",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "hampton-regional-medical-center",
@@ -2204,7 +2204,7 @@
    "verified_at": "2026-12-06T19:22:23.074Z",
    "first_seen": "2026-11-19",
    "name": "Hampton Regional Medical Center",
-   "last_read_failed": "2026-12-25",
+   "last_read_failed": "2026-12-26",
    "stale": "The official site changed since it was read; check its dates there."
   },
   {
@@ -2309,7 +2309,7 @@
     "https://www.kiscosettlement.com/Dates",
     "https://www.kiscosettlement.com/Content/Docs/Long%20Form%20Notice.pdf"
    ],
-   "verified_at": "2026-12-25T17:53:21.593Z",
+   "verified_at": "2026-12-26T16:57:03.017Z",
    "first_seen": "2026-11-19",
    "name": "Kisco Senior Living"
   },
@@ -2405,7 +2405,7 @@
    "verified_at": "2026-12-22T18:01:38.012Z",
    "first_seen": "2026-11-19",
    "name": "Warrior Met Coal",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "columbia-university",
@@ -2489,7 +2489,7 @@
     "https://columbiauniversitydatasettlement.com/",
     "https://columbiauniversitydatasettlement.com/faqs"
    ],
-   "verified_at": "2026-12-25T17:50:34.107Z",
+   "verified_at": "2026-12-26T16:54:21.482Z",
    "first_seen": "2026-11-19",
    "name": "Columbia University"
   },
@@ -2569,7 +2569,7 @@
     "https://www.wmgdatasettlement.com/",
     "https://www.wmgdatasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-25T17:56:21.614Z",
+   "verified_at": "2026-12-26T17:00:00.248Z",
    "first_seen": "2026-11-19",
    "name": "Warner Music Group Corp."
   },
@@ -2666,7 +2666,7 @@
    "verified_at": "2026-12-16T05:05:18.732Z",
    "first_seen": "2026-11-19",
    "name": "The Cornwell Quality Tools Company",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "dental-intelligence-privacy",
@@ -2741,7 +2741,7 @@
    "verified_at": "2026-12-16T05:05:42.403Z",
    "first_seen": "2026-11-19",
    "name": "Dental Intelligence",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "doctors-imaging-group",
@@ -2823,7 +2823,8 @@
    ],
    "verified_at": "2026-12-25T17:51:10.981Z",
    "first_seen": "2026-11-19",
-   "name": "Doctors Imaging Group"
+   "name": "Doctors Imaging Group",
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "academy-mortgage-corporation",
@@ -2913,7 +2914,7 @@
    "verified_at": "2026-12-22T17:59:38.093Z",
    "first_seen": "2026-11-19",
    "name": "Academy Mortgage Corporation",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "the-merchant-of-tennis",
@@ -3007,7 +3008,7 @@
    "verified_at": "2026-12-16T05:09:41.108Z",
    "first_seen": "2026-11-19",
    "name": "The Merchant of Tennis",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "dothouse-health",
@@ -3093,7 +3094,7 @@
    "verified_at": "2026-12-16T05:05:45.192Z",
    "first_seen": "2026-11-19",
    "name": "DotHouse Health",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "johnson-controls",
@@ -3179,7 +3180,7 @@
    "verified_at": "2026-12-18T16:53:07.123Z",
    "first_seen": "2026-11-19",
    "name": "Johnson Controls",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "yuma-regional-medical-center",
@@ -3268,7 +3269,7 @@
     "https://www.yumasettlement.com/",
     "https://www.yumasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-25T17:56:30.122Z",
+   "verified_at": "2026-12-26T17:00:08.598Z",
    "first_seen": "2026-11-19",
    "name": "Yuma Regional Medical Center"
   },
@@ -3384,7 +3385,7 @@
    "verified_at": "2026-12-16T05:07:04.121Z",
    "first_seen": "2026-11-19",
    "name": "International Coffee & Tea",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "covenant-health",
@@ -3481,7 +3482,7 @@
    "verified_at": "2026-12-22T18:01:55.776Z",
    "first_seen": "2026-11-19",
    "name": "Covenant Health",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   },
   {
    "slug": "amisub-sfh-privacy",
@@ -3557,7 +3558,7 @@
    "verified_at": "2026-12-16T05:09:29.742Z",
    "first_seen": "2026-11-19",
    "name": "AMISUB (SFH)",
-   "last_read_failed": "2026-12-25"
+   "last_read_failed": "2026-12-26"
   }
  ]
 }
