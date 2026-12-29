@@ -1,523 +1,7 @@
 {
- "generated_at": "2026-12-28T21:40:52.805Z",
+ "generated_at": "2026-12-29T19:00:39.677Z",
  "method": "https://breach-to-claim.vercel.app/llms.txt",
  "settlements": [
-  {
-   "slug": "arizona-labor-force",
-   "kind": "data_breach",
-   "defendant": "Arizona Labor Force",
-   "aliases": [
-    "Labor Systems"
-   ],
-   "case_name": "Daniel Bozek, et al. v. Arizona Labor Force, Inc., et al.",
-   "case_number": "2:24-cv-00210-SHD",
-   "court": "District Court for the District of Arizona",
-   "administrator": "Simpluris",
-   "official_site": "https://azlaborforcesettlement.com/",
-   "claim_url": "https://azlaborforcesettlement.com/form/claim",
-   "incident": {
-    "quote": "This case is about the targeted cyberattack on Arizona Labor Force's computer systems that occurred in January 2023 (the “Data Incident”). Certain files that contained private information were accessed.",
-    "period": "January 2023",
-    "data_exposed": [
-     "names",
-     "addresses",
-     "financial history",
-     "Social Security numbers"
-    ]
-   },
-   "class_definition": "The Court has defined the Class this way: “All United States residents whose PII may have been compromised in the Data Incident.”",
-   "subclasses": [],
-   "notice_id_required": null,
-   "notice_id_quote": null,
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-28",
-     "quote": "Claim Deadline\n12/28/2026"
-    },
-    "opt_out": {
-     "date": "2026-12-13",
-     "quote": "The deadline to exclude yourself from the Settlement is December 13, 2026."
-    },
-    "objection": {
-     "date": "2026-12-13",
-     "quote": "Your objection must be postmarked by December 13, 2026."
-    },
-    "final_approval_hearing": {
-     "date": "2027-01-12",
-     "quote": "The Court will hold a Final Approval Hearing on January 12, 2027, at 10:00 a.m. Mountain Time, in Courtroom 502 of the District Court for the District of Arizona, at 401 W. Washington Street, Phoenix, AZ, 85003."
-    }
-   },
-   "fund_total_usd": 300000,
-   "fund_total_quote": "Arizona Labor Force will establish a Settlement Fund of $300,000.00.",
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": null,
-   "benefits": [
-    {
-     "type": "cash_payment",
-     "summary": "Pro rata share of net fund, expected about $25; no proof needed.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "This payment is expected to be $25.00, but may be larger or smaller depending on the total claims filed."
-    }
-   ],
-   "losses_from": null,
-   "loss_window_quote": null,
-   "contact": "Questions? Contact the Settlement Administrator at info@AZLaborForceSettlement.com or (833) 421-7257 .",
-   "sources": [
-    "https://azlaborforcesettlement.com/",
-    "https://azlaborforcesettlement.com/faq/",
-    "https://azlaborforcesettlement.com/dates/"
-   ],
-   "verified_at": "2026-12-16T05:03:56.418Z",
-   "first_seen": "2026-11-19",
-   "name": "Arizona Labor Force",
-   "last_read_failed": "2026-12-28"
-  },
-  {
-   "slug": "chimienti-and-associates",
-   "kind": "data_breach",
-   "defendant": "Chimienti & Associates",
-   "aliases": [
-    "Chimienti"
-   ],
-   "case_name": "David Fonseca v. Chimienti & Associates",
-   "case_number": "VCU315048",
-   "court": "Superior Court of Tulare County, California",
-   "administrator": "Simpluris",
-   "official_site": "https://chimientidatasettlement.com/",
-   "claim_url": "https://chimientidatasettlement.com/form/claim",
-   "incident": {
-    "quote": "This case is about the targeted cyberattack impacting Chimienti that occurred in March 2024 (the “Data Incident”).",
-    "period": "March 2024",
-    "data_exposed": [
-     "names",
-     "Social Security numbers",
-     "dates of birth",
-     "state-issued identification",
-     "financial account information",
-     "health information"
-    ]
-   },
-   "class_definition": "The Court has defined the Settlement Class this way: “All living individuals residing in the United States whose Private Information was impacted in the Data Incident.”",
-   "subclasses": [],
-   "notice_id_required": null,
-   "notice_id_quote": null,
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-28",
-     "quote": "If you are submitting a Claim Form online here , you must do so by December 28, 2026."
-    },
-    "opt_out": {
-     "date": "2026-12-14",
-     "quote": "The deadline to opt out from the Settlement is December 14, 2026."
-    },
-    "objection": {
-     "date": "2026-12-14",
-     "quote": "To be considered by the Court, you must file your complete objection with the Clerk of Court by December 14, 2026."
-    },
-    "final_approval_hearing": {
-     "date": "2027-01-12",
-     "quote": "The Court will hold a final approval on January 12, 2027, at 8:30 a.m. Pacific Time, in Department 02 of the Superior Court of Tulare County, California, at 640 South Alta Avenue, Dinuba, CA 93618."
-    }
-   },
-   "fund_total_usd": 650000,
-   "fund_total_quote": "Chimienti has agreed to create a $650,000.00 Settlement Fund.",
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 5000,
-   "benefits": [
-    {
-     "type": "credit_monitoring",
-     "summary": "Two years of CyEx Financial Shield Complete credit monitoring with $1 million fraud insurance.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "All Settlement Class Members are eligible to enroll in two years of CyEx Financial Shield Complete."
-    },
-    {
-     "type": "documented_losses",
-     "summary": "Reimbursement of documented out-of-pocket losses from the Data Incident, with receipts or proof.",
-     "max_usd": 5000,
-     "needs_documents": true,
-     "quote": "If you incurred actual, documented out-of-pocket losses due to the Data Incident, you can get back up to $5,000.00."
-    },
-    {
-     "type": "cash_payment",
-     "summary": "Alternative pro rata cash payment, no proof needed.",
-     "max_usd": 100,
-     "needs_documents": false,
-     "quote": "Instead of Cash Payment A, you may claim a one-time pro rata cash payment of up to $100.00."
-    }
-   ],
-   "losses_from": "2024-03-22",
-   "loss_window_quote": "The losses must have occurred between March 22, 2024, and December 28, 2026.",
-   "contact": "Questions? Contact the Settlement Administrator at info@ChimientiDataSettlement.com or (833) 421-7301 .",
-   "sources": [
-    "https://chimientidatasettlement.com/",
-    "https://chimientidatasettlement.com/faq/",
-    "https://chimientidatasettlement.com/dates/"
-   ],
-   "verified_at": "2026-12-16T05:04:53.959Z",
-   "first_seen": "2026-11-19",
-   "name": "Chimienti & Associates",
-   "last_read_failed": "2026-12-28"
-  },
-  {
-   "slug": "grayback-forestry",
-   "kind": "data_breach",
-   "defendant": "Grayback Forestry",
-   "aliases": [
-    "Grayback"
-   ],
-   "case_name": "Mull v. Grayback Forestry, Inc.",
-   "case_number": "26CV37687",
-   "court": "Josephine County Circuit Court, State of Oregon",
-   "administrator": "Simpluris",
-   "official_site": "https://graybackforestrydatasettlement.com/",
-   "claim_url": "https://graybackforestrydatasettlement.com/form/claim",
-   "incident": {
-    "quote": "This case is about the targeted cyberattack on Grayback's computer systems that occurred in January 2026 (the “Data Breach”).",
-    "period": "January 2026",
-    "data_exposed": [
-     "names",
-     "Social Security numbers"
-    ]
-   },
-   "class_definition": "The Court has defined the Class this way: “All Persons who received direct notice that their Private Information may have been compromised as a result of the Data Breach.”",
-   "subclasses": [],
-   "notice_id_required": null,
-   "notice_id_quote": null,
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-28",
-     "quote": "Claim Deadline\n12/28/2026"
-    },
-    "opt_out": {
-     "date": "2026-11-27",
-     "quote": "The deadline to exclude yourself from the Settlement is November 27, 2026 ."
-    },
-    "objection": {
-     "date": "2026-11-27",
-     "quote": "you must file your complete objection with the Clerk of Court by November 27, 2026 ."
-    },
-    "final_approval_hearing": {
-     "date": "2027-01-25",
-     "quote": "The Court will hold a Final Approval Hearing on January 25, 2027, at 9:00 a.m. Pacific Time at the Josephine County Circuit Court in the State of Oregon."
-    }
-   },
-   "fund_total_usd": null,
-   "fund_total_quote": null,
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 5000,
-   "benefits": [
-    {
-     "type": "documented_losses",
-     "summary": "Reimbursement of documented out-of-pocket losses caused by the breach, up to $5,000.",
-     "max_usd": 5000,
-     "needs_documents": true,
-     "quote": "If you incurred actual, documented out-of-pocket losses due to the Data Breach, you can get back up to $5,000.00 ."
-    },
-    {
-     "type": "lost_time",
-     "summary": "Up to five hours at $25/hour for time spent responding to the breach.",
-     "max_usd": 125,
-     "needs_documents": false,
-     "quote": "Class Members who spent time responding to the Data Breach may claim up to five hours, at $25.00 per hour, for a maximum of $125.00 ."
-    },
-    {
-     "type": "cash_payment",
-     "summary": "One-time $65 payment instead of losses or lost time; no documentation needed.",
-     "max_usd": 65,
-     "needs_documents": false,
-     "quote": "you may claim a one-time Alternative Cash Payment of $65.00."
-    },
-    {
-     "type": "credit_monitoring",
-     "summary": "Three years of CyEx Financial Shield Complete with $1 million fraud insurance.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "All Class Members are eligible to enroll in three years of CyEx Financial Shield Complete."
-    }
-   ],
-   "losses_from": "2026-01-05",
-   "loss_window_quote": "The losses must have occurred between January 5, 2026, and December 28, 2026.",
-   "contact": "Questions? Contact the Settlement Administrator at info@GraybackForestryDataSettlement.com or (866) 675-2407 .",
-   "sources": [
-    "https://graybackforestrydatasettlement.com/",
-    "https://graybackforestrydatasettlement.com/faq/",
-    "https://graybackforestrydatasettlement.com/dates/"
-   ],
-   "verified_at": "2026-12-16T05:06:24.309Z",
-   "first_seen": "2026-11-19",
-   "name": "Grayback Forestry",
-   "last_read_failed": "2026-12-28"
-  },
-  {
-   "slug": "missouri-delta-medical-center-privacy",
-   "kind": "privacy_tracking",
-   "defendant": "Missouri Delta Medical Center",
-   "aliases": [
-    "MDMC"
-   ],
-   "case_name": "Jane Doe and Janet Doe v. Missouri Delta Medical Center",
-   "case_number": "23PE-CC00038",
-   "court": "Circuit Court of Pemiscot County, State of Missouri",
-   "administrator": "Atticus Administration",
-   "official_site": "https://www.mdmcpixelsettlement.com/",
-   "claim_url": "https://www.mdmcpixelsettlement.com/doe-v-missouri-claim-form-login/",
-   "incident": {
-    "quote": "A settlement has been reached in a class action lawsuit claiming that Defendant, Missouri Delta Medical Center (“MDMC” or “Defendant”), utilized third-party website technologies on its public website, resulting in the transmission of certain information to third parties.",
-    "period": "between October 1, 2017, and December 31, 2022",
-    "data_exposed": []
-   },
-   "class_definition": "The Settlement Class is defined as: “[A]ll living Missouri patients of MDMC who logged into the Patient Portal between October 1, 2017, and December 31, 2022, who are included on the Settlement Class List.”",
-   "subclasses": [],
-   "notice_id_required": true,
-   "notice_id_quote": "You must verify that you are a Settlement Class Member when filing a Claim by providing the Settlement Class Member Login ID and Settlement Class Member Password on the Notice you received by email or mail.",
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-28",
-     "quote": "Claim Forms must be submitted online by 11:59 p.m. EST on December 28, 2026 or postmarked and mailed by December 28, 2026."
-    },
-    "opt_out": {
-     "date": "2026-11-25",
-     "quote": "EXCLUDE YOURSELF BY NOVEMBER 25, 2026"
-    },
-    "objection": {
-     "date": "2026-12-28",
-     "quote": "OBJECT BY DECEMBER 28, 2026"
-    },
-    "final_approval_hearing": {
-     "date": "2027-01-04",
-     "quote": "The Court will hold the Final Approval Hearing on January 4, 2027, at 9:00 a.m."
-    }
-   },
-   "fund_total_usd": null,
-   "fund_total_quote": null,
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 20,
-   "benefits": [
-    {
-     "type": "cash_payment",
-     "summary": "$20 cash payment for class members who file a valid claim.",
-     "max_usd": 20,
-     "needs_documents": false,
-     "quote": "If you submit a valid Claim Form and elect to receive a Cash Payment, you will receive a $20.00 Cash Payment."
-    },
-    {
-     "type": "credit_monitoring",
-     "summary": "Code to enroll in Privacy Shield Pro, provided automatically on the notice.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "Each Settlement Class Member will automatically receive a code to enroll in Privacy Shield Pro."
-    }
-   ],
-   "losses_from": null,
-   "loss_window_quote": null,
-   "contact": "You can call the Claims Administrator at 1-800-870-5147",
-   "sources": [
-    "https://www.mdmcpixelsettlement.com/",
-    "https://www.mdmcpixelsettlement.com/faqs-2/",
-    "https://www.mdmcpixelsettlement.com/important-dates/"
-   ],
-   "verified_at": "2026-12-22T18:05:41.354Z",
-   "first_seen": "2026-11-19",
-   "name": "Missouri Delta Medical Center",
-   "last_read_failed": "2026-12-28"
-  },
-  {
-   "slug": "prime-healthcare-services-privacy",
-   "kind": "privacy_tracking",
-   "defendant": "Prime Healthcare Services",
-   "aliases": [
-    "Prime Healthcare"
-   ],
-   "case_name": "Doe, et al. v. Prime Healthcare Services, Inc., et al.",
-   "case_number": "23STCV26800",
-   "court": "Superior Court of California, Los Angeles County",
-   "administrator": "Kroll",
-   "official_site": "https://phsettlement.com/",
-   "claim_url": "https://forms.ksacms.com/efiling/fr/tform/doe_v_primehealthcareservices_claimform/new?form-version=1",
-   "incident": {
-    "quote": "This lawsuit concerned the Defendants’ use of third-party tracking technologies, called “tracking pixels,” on its web pages.",
-    "period": "between November 1, 2019, and October 18, 2023",
-    "data_exposed": []
-   },
-   "class_definition": "Settlement Class is defined to mean all patients of Prime Healthcare and the Relevant Hospitals that accessed and/or utilized any of the Prime Web Properties during the period from November 1, 2019, through the date all tracking pixels were definitively removed from the respective Prime Web Property for each such Relevant Hospital, as reflected in Appendix A.",
-   "subclasses": [
-    {
-     "name": "Patient Portal Subclass",
-     "definition": "Settlement Class Members who accessed one of Prime Healthcare’s patient portals between November 1, 2019, and the Class Period End Date for the relevant Prime Web Property, which you may review at Question 5 (the Patient Portal Subclass)"
-    },
-    {
-     "name": "Email Subclass",
-     "definition": "individuals who were patients at one of Prime Healthcare’s California hospitals between November 1, 2021, and the Class Period End Date for the relevant California hospital, which you may review at Question 5, and who provided Prime Healthcare an email address (the Email Subclass)"
-    }
-   ],
-   "notice_id_required": null,
-   "notice_id_quote": null,
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-28",
-     "quote": "You must submit your Claim Form online no later than Monday, December 28, 2026, or mail your completed paper Claim Form so that it is postmarked no later than Monday, December 28, 2026."
-    },
-    "opt_out": {
-     "date": "2026-12-21",
-     "quote": "You must submit your written Request for Exclusion so that it is emailed, postmarked, or faxed no later than Monday, December 21, 2026."
-    },
-    "objection": {
-     "date": "2027-01-20",
-     "quote": "You must submit your objection so that it is emailed, postmarked, or faxed no later than Wednesday, January 20, 2027."
-    },
-    "final_approval_hearing": {
-     "date": "2027-03-09",
-     "quote": "The Final Approval Hearing is scheduled for Tuesday, March 9, 2027 at 10:00 a.m. Pacific Time"
-    }
-   },
-   "fund_total_usd": null,
-   "fund_total_quote": null,
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 20,
-   "benefits": [
-    {
-     "type": "cash_payment",
-     "summary": "Patient Portal Subclass Members get a one-time $20 payment by submitting a valid claim form.",
-     "max_usd": 20,
-     "needs_documents": false,
-     "quote": "Cash Payment : All Patient Portal Subclass Members may claim a one-time $20 cash payment by submitting a valid and timely Claim Form."
-    },
-    {
-     "type": "credit_monitoring",
-     "summary": "Patient Portal and Email Subclass Members automatically get one year of CyEx Medical Shield Pro; activate code from notice.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "All Patient Portal Subclass and Email Subclass Members receive a code for one (1) year of CyEx Medical Shield Pro privacy monitoring services, transmitted with their Notice; no Claim Form is required."
-    },
-    {
-     "type": "business_changes",
-     "summary": "Prime will not use Google Analytics or Meta Pixel on its websites for five years, with annual audits.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "Injunctive Relief : Prime Healthcare shall not use Google Analytics or the Meta Pixel on the Prime Web Properties for a period of five years following final approval of the Settlement"
-    }
-   ],
-   "losses_from": null,
-   "loss_window_quote": null,
-   "contact": "Call toll free: (833) 319-5511",
-   "sources": [
-    "https://phsettlement.com/",
-    "https://phsettlement.com/faq"
-   ],
-   "verified_at": "2026-11-19T22:04:59.861Z",
-   "first_seen": "2026-11-19",
-   "name": "Prime Healthcare Services",
-   "last_read_failed": "2026-12-28"
-  },
-  {
-   "slug": "sherr-puttmann-akins-lamb-pc",
-   "kind": "data_breach",
-   "defendant": "Sherr Puttmann Akins Lamb PC",
-   "aliases": [
-    "SPAL"
-   ],
-   "case_name": "Freeman, et al. v. Sherr Puttmann Akins Lamb PC",
-   "case_number": "2024CV33283",
-   "court": "2nd District Court of Denver, Colorado",
-   "administrator": "Simpluris",
-   "official_site": "https://spaldataincident.com/",
-   "claim_url": "https://spaldataincident.com/form/claim",
-   "incident": {
-    "quote": "This case is about the targeted cyberattack on SPAL's computer systems that occurred in August 2024 (the “Data Security Incident”).",
-    "period": "August 2024",
-    "data_exposed": [
-     "names",
-     "Social Security numbers",
-     "dates of birth",
-     "state-issued identification",
-     "financial account information",
-     "health information"
-    ]
-   },
-   "class_definition": "The Court has defined the Class this way: “All persons whose Private Information was potentially compromised as a result of the Data Security Incident which occurred in or around August 2024.”",
-   "subclasses": [],
-   "notice_id_required": null,
-   "notice_id_quote": null,
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-28",
-     "quote": "If you are submitting a Claim Form online here , you must do so by December 28, 2026 ."
-    },
-    "opt_out": {
-     "date": "2026-12-28",
-     "quote": "The deadline to exclude yourself from the Settlement is December 28, 2026 ."
-    },
-    "objection": {
-     "date": "2026-12-28",
-     "quote": "To be considered by the Court, you must file your complete objection with the Clerk of Court by December 28, 2026 ."
-    },
-    "final_approval_hearing": {
-     "date": "2027-02-05",
-     "quote": "The Court will hold a final approval on February 5, 2027, at 1:30 p.m. Mountain Time"
-    }
-   },
-   "fund_total_usd": 455000,
-   "fund_total_quote": "SPAL will establish a Settlement Fund of $455,000.00.",
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 900,
-   "benefits": [
-    {
-     "type": "credit_monitoring",
-     "summary": "Two years of CyEx Identity Defense Complete credit monitoring with $1 million identity theft insurance.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "All Class Members are eligible to claim two years of CyEx Identity Defense Complete."
-    },
-    {
-     "type": "documented_losses",
-     "summary": "Reimbursement of documented out-of-pocket expenses from the incident, with receipts.",
-     "max_usd": 100,
-     "needs_documents": true,
-     "quote": "If you incurred actual, documented out-of-pocket expenses due to the Data Security Incident, you can get back up to $100.00 ."
-    },
-    {
-     "type": "documented_losses",
-     "summary": "Reimbursement of documented identity theft or fraud losses likely caused by the incident.",
-     "max_usd": 900,
-     "needs_documents": true,
-     "quote": "If you lost money because of identity theft or fraud, you can get back up to $900.00 ."
-    },
-    {
-     "type": "lost_time",
-     "summary": "Up to four hours at $15/hour for time spent responding; brief description required; counts toward $100 cap.",
-     "max_usd": 60,
-     "needs_documents": false,
-     "quote": "Class Members who spent time responding to the Data Security Incident may claim up to four hours, at $15.00 per hour, for a maximum of $60.00 ."
-    },
-    {
-     "type": "cash_payment",
-     "summary": "One-time cash payment instead of other benefits, no proof needed.",
-     "max_usd": 50,
-     "needs_documents": false,
-     "quote": "Instead of any of the other benefits explained above, you may claim a one-time cash payment of up to $50.00 ."
-    }
-   ],
-   "losses_from": "2024-08-10",
-   "loss_window_quote": "The losses must have occurred between August 10, 2024, and December 28, 2026.",
-   "contact": "Questions? Contact the Settlement Administrator at info@SPALDataIncident.com or (833) 360-6888 .",
-   "sources": [
-    "https://spaldataincident.com/",
-    "https://spaldataincident.com/faq/",
-    "https://spaldataincident.com/dates/"
-   ],
-   "verified_at": "2026-12-16T05:09:16.654Z",
-   "first_seen": "2026-11-19",
-   "name": "Sherr Puttmann Akins Lamb PC",
-   "last_read_failed": "2026-12-28"
-  },
   {
    "slug": "cardiology-associates-of-mobile",
    "kind": "data_breach",
@@ -610,7 +94,7 @@
    "verified_at": "2026-12-22T18:00:48.570Z",
    "first_seen": "2026-11-19",
    "name": "Cardiology Associates of Mobile",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "sirva-relocation",
@@ -728,7 +212,7 @@
    "verified_at": "2026-12-16T05:09:11.226Z",
    "first_seen": "2026-11-19",
    "name": "Sirva Relocation",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "bauer-built",
@@ -831,7 +315,7 @@
    "verified_at": "2026-12-16T05:03:59.168Z",
    "first_seen": "2026-11-19",
    "name": "Bauer Built",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "roseland-community-hospital-association",
@@ -919,7 +403,7 @@
    "verified_at": "2026-12-08T22:32:10.291Z",
    "first_seen": "2026-11-19",
    "name": "Roseland Community Hospital Association",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "sonic-healthcare-u-s-a",
@@ -1014,7 +498,8 @@
    ],
    "verified_at": "2026-12-28T21:32:43.702Z",
    "first_seen": "2026-11-19",
-   "name": "Sonic Healthcare U.S.A."
+   "name": "Sonic Healthcare U.S.A.",
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "riverside-resort-and-casino",
@@ -1111,7 +596,7 @@
    "verified_at": "2026-12-16T05:08:57.914Z",
    "first_seen": "2026-11-19",
    "name": "Riverside Resort & Casino",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "red-coats",
@@ -1202,7 +687,7 @@
    "verified_at": "2026-12-16T05:08:51.866Z",
    "first_seen": "2026-11-19",
    "name": "Red Coats",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "washington-gastroenterology",
@@ -1282,7 +767,7 @@
    "sources": [
     "https://wagastrodataincidentsettlement.com/"
    ],
-   "verified_at": "2026-12-28T21:40:37.719Z",
+   "verified_at": "2026-12-29T19:00:24.564Z",
    "first_seen": "2026-11-19",
    "name": "Washington Gastroenterology"
   },
@@ -1360,7 +845,8 @@
    ],
    "verified_at": "2026-12-28T21:34:29.989Z",
    "first_seen": "2026-11-19",
-   "name": "Compumedics USA"
+   "name": "Compumedics USA",
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "new-york-school-of-interior-design",
@@ -1466,7 +952,7 @@
    "verified_at": "2026-12-16T05:08:31.778Z",
    "first_seen": "2026-11-19",
    "name": "New York School of Interior Design",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "lowe-engineers",
@@ -1569,7 +1055,7 @@
    "verified_at": "2026-12-16T05:07:52.132Z",
    "first_seen": "2026-11-19",
    "name": "Lowe Engineers",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "renkim-corporation",
@@ -1663,7 +1149,7 @@
    "verified_at": "2026-12-16T05:08:55.149Z",
    "first_seen": "2026-11-19",
    "name": "Renkim Corporation",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "woodloch-pines",
@@ -1759,7 +1245,7 @@
    "verified_at": "2026-12-16T05:10:10.112Z",
    "first_seen": "2026-11-19",
    "name": "Woodloch Pines",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "blue-ridge-rural-water-company",
@@ -1851,7 +1337,7 @@
    "verified_at": "2026-12-16T05:04:13.631Z",
    "first_seen": "2026-11-19",
    "name": "Blue Ridge Rural Water Company",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "case-foods",
@@ -1935,7 +1421,7 @@
    "verified_at": "2026-12-16T05:04:48.398Z",
    "first_seen": "2026-11-19",
    "name": "Case Foods",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "vida-y-salud-health-systems",
@@ -2029,7 +1515,7 @@
    "verified_at": "2026-12-16T05:09:53.387Z",
    "first_seen": "2026-11-19",
    "name": "Vida Y Salud-Health Systems",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "davita",
@@ -2117,7 +1603,8 @@
    ],
    "verified_at": "2026-12-28T21:35:23.857Z",
    "first_seen": "2026-11-19",
-   "name": "DaVita"
+   "name": "DaVita",
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "hampton-regional-medical-center",
@@ -2201,7 +1688,7 @@
    "verified_at": "2026-12-06T19:22:23.074Z",
    "first_seen": "2026-11-19",
    "name": "Hampton Regional Medical Center",
-   "last_read_failed": "2026-12-28",
+   "last_read_failed": "2026-12-29",
    "stale": "The official site changed since it was read; check its dates there."
   },
   {
@@ -2306,7 +1793,7 @@
     "https://www.kiscosettlement.com/Dates",
     "https://www.kiscosettlement.com/Content/Docs/Long%20Form%20Notice.pdf"
    ],
-   "verified_at": "2026-12-28T21:37:34.830Z",
+   "verified_at": "2026-12-29T18:57:31.087Z",
    "first_seen": "2026-11-19",
    "name": "Kisco Senior Living"
   },
@@ -2402,7 +1889,7 @@
    "verified_at": "2026-12-22T18:01:38.012Z",
    "first_seen": "2026-11-19",
    "name": "Warrior Met Coal",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "columbia-university",
@@ -2486,7 +1973,7 @@
     "https://columbiauniversitydatasettlement.com/",
     "https://columbiauniversitydatasettlement.com/faqs"
    ],
-   "verified_at": "2026-12-28T21:34:22.347Z",
+   "verified_at": "2026-12-29T18:54:45.655Z",
    "first_seen": "2026-11-19",
    "name": "Columbia University"
   },
@@ -2566,7 +2053,7 @@
     "https://www.wmgdatasettlement.com/",
     "https://www.wmgdatasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-28T21:40:39.791Z",
+   "verified_at": "2026-12-29T19:00:26.603Z",
    "first_seen": "2026-11-19",
    "name": "Warner Music Group Corp."
   },
@@ -2663,7 +2150,7 @@
    "verified_at": "2026-12-16T05:05:18.732Z",
    "first_seen": "2026-11-19",
    "name": "The Cornwell Quality Tools Company",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "dental-intelligence-privacy",
@@ -2738,7 +2225,7 @@
    "verified_at": "2026-12-16T05:05:42.403Z",
    "first_seen": "2026-11-19",
    "name": "Dental Intelligence",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "doctors-imaging-group",
@@ -2820,7 +2307,8 @@
    ],
    "verified_at": "2026-12-28T21:35:06.870Z",
    "first_seen": "2026-11-19",
-   "name": "Doctors Imaging Group"
+   "name": "Doctors Imaging Group",
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "academy-mortgage-corporation",
@@ -2910,7 +2398,7 @@
    "verified_at": "2026-12-28T21:32:36.426Z",
    "first_seen": "2026-11-19",
    "name": "Academy Mortgage Corporation",
-   "last_read_failed": "2026-12-27"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "the-merchant-of-tennis",
@@ -3004,7 +2492,7 @@
    "verified_at": "2026-12-16T05:09:41.108Z",
    "first_seen": "2026-11-19",
    "name": "The Merchant of Tennis",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "dothouse-health",
@@ -3090,7 +2578,7 @@
    "verified_at": "2026-12-16T05:05:45.192Z",
    "first_seen": "2026-11-19",
    "name": "DotHouse Health",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "johnson-controls",
@@ -3176,7 +2664,7 @@
    "verified_at": "2026-12-28T21:37:28.144Z",
    "first_seen": "2026-11-19",
    "name": "Johnson Controls",
-   "last_read_failed": "2026-12-27"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "yuma-regional-medical-center",
@@ -3265,7 +2753,7 @@
     "https://www.yumasettlement.com/",
     "https://www.yumasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-28T21:40:48.036Z",
+   "verified_at": "2026-12-29T19:00:34.989Z",
    "first_seen": "2026-11-19",
    "name": "Yuma Regional Medical Center"
   },
@@ -3381,7 +2869,7 @@
    "verified_at": "2026-12-16T05:07:04.121Z",
    "first_seen": "2026-11-19",
    "name": "International Coffee & Tea",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "covenant-health",
@@ -3478,7 +2966,7 @@
    "verified_at": "2026-12-22T18:01:55.776Z",
    "first_seen": "2026-11-19",
    "name": "Covenant Health",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   },
   {
    "slug": "amisub-sfh-privacy",
@@ -3554,7 +3042,7 @@
    "verified_at": "2026-12-16T05:09:29.742Z",
    "first_seen": "2026-11-19",
    "name": "AMISUB (SFH)",
-   "last_read_failed": "2026-12-28"
+   "last_read_failed": "2026-12-29"
   }
  ]
 }

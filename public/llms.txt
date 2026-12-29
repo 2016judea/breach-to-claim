@@ -1,20 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-28T21:40:52.805Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-29T19:00:39.677Z.
 
-- 39 settlements open for claims; 33 close within 30 days, 12 within 7.
+- 33 settlements open for claims; 27 close within 30 days, 6 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Arizona Labor Force](https://breach-to-claim.vercel.app/s/arizona-labor-force/): claim by 2026-12-28
-- [Chimienti & Associates](https://breach-to-claim.vercel.app/s/chimienti-and-associates/): claim by 2026-12-28, up to $5,000
-- [Grayback Forestry](https://breach-to-claim.vercel.app/s/grayback-forestry/): claim by 2026-12-28, up to $5,000
-- [Missouri Delta Medical Center](https://breach-to-claim.vercel.app/s/missouri-delta-medical-center-privacy/): claim by 2026-12-28, $20
-- [Prime Healthcare Services](https://breach-to-claim.vercel.app/s/prime-healthcare-services-privacy/): claim by 2026-12-28, $20
-- [Sherr Puttmann Akins Lamb PC](https://breach-to-claim.vercel.app/s/sherr-puttmann-akins-lamb-pc/): claim by 2026-12-28, up to $900
 - [Cardiology Associates of Mobile](https://breach-to-claim.vercel.app/s/cardiology-associates-of-mobile/): claim by 2026-12-29, up to $4,000
 - [Sirva Relocation](https://breach-to-claim.vercel.app/s/sirva-relocation/): claim by 2026-12-29, up to $4,000
 - [Bauer Built](https://breach-to-claim.vercel.app/s/bauer-built/): claim by 2026-12-31, up to $5,000
