@@ -1,16 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-29T19:00:39.677Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-30T18:37:38.060Z.
 
-- 33 settlements open for claims; 27 close within 30 days, 6 within 7.
+- 31 settlements open for claims; 26 close within 30 days, 4 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Cardiology Associates of Mobile](https://breach-to-claim.vercel.app/s/cardiology-associates-of-mobile/): claim by 2026-12-29, up to $4,000
-- [Sirva Relocation](https://breach-to-claim.vercel.app/s/sirva-relocation/): claim by 2026-12-29, up to $4,000
 - [Bauer Built](https://breach-to-claim.vercel.app/s/bauer-built/): claim by 2026-12-31, up to $5,000
 - [Roseland Community Hospital Association](https://breach-to-claim.vercel.app/s/roseland-community-hospital-association/): claim by 2026-12-31, up to $5,000
 - [Sonic Healthcare U.S.A.](https://breach-to-claim.vercel.app/s/sonic-healthcare-u-s-a/): claim by 2027-01-04, up to $5,000
