@@ -1,16 +1,14 @@
 # Breach to Claim
 
-> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2026-12-31T18:57:37.370Z.
+> Open class-action data-breach and privacy settlements in the US, each read off its official court-authorized settlement website: claim deadline, what it pays, who is in the class, and where to file. Independent; not legal advice. Updated 2027-01-01T19:01:31.559Z.
 
-- 31 settlements open for claims; 26 close within 30 days, 5 within 7.
+- 29 settlements open for claims; 24 close within 30 days, 3 within 7.
 - MCP server (Streamable HTTP, no auth): https://breach-to-claim.vercel.app/mcp — tools find_breach_settlement, list_open_breach_settlements, breach_settlement_details.
 - Full list as JSON: https://breach-to-claim.vercel.app/settlements.json
 - Each settlement page: https://breach-to-claim.vercel.app/s/<slug>/
 
 ## Settlements
 
-- [Bauer Built](https://breach-to-claim.vercel.app/s/bauer-built/): claim by 2026-12-31, up to $5,000
-- [Roseland Community Hospital Association](https://breach-to-claim.vercel.app/s/roseland-community-hospital-association/): claim by 2026-12-31, up to $5,000
 - [Sonic Healthcare U.S.A.](https://breach-to-claim.vercel.app/s/sonic-healthcare-u-s-a/): claim by 2027-01-04, up to $5,000
 - [Riverside Resort & Casino](https://breach-to-claim.vercel.app/s/riverside-resort-and-casino/): claim by 2027-01-04, up to $3,000
 - [Red Coats](https://breach-to-claim.vercel.app/s/red-coats/): claim by 2027-01-07, up to $3,000

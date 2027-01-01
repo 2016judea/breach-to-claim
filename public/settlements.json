@@ -1,198 +1,7 @@
 {
- "generated_at": "2026-12-31T18:57:37.370Z",
+ "generated_at": "2027-01-01T19:01:31.559Z",
  "method": "https://breach-to-claim.vercel.app/llms.txt",
  "settlements": [
-  {
-   "slug": "bauer-built",
-   "kind": "data_breach",
-   "defendant": "Bauer Built",
-   "aliases": [
-    "Bauer Built Tire & Service",
-    "Bauer"
-   ],
-   "case_name": "Anderson v. Bauer Built Inc. d/b/a Bauer Built Tire & Service",
-   "case_number": "2026CH05015",
-   "court": "Circuit Court of Cook County, Illinois, Chancery Division",
-   "administrator": "Simpluris",
-   "official_site": "https://bauersecurityincident.com/",
-   "claim_url": "https://bauersecurityincident.com/form/claim",
-   "incident": {
-    "quote": "This class action lawsuit concerned the targeted cyberattack on Bauer's computer systems that occurred between April 16, 2023, and April 21, 2023 (the “Security Incident”).",
-    "period": "between April 16, 2023, and April 21, 2023",
-    "data_exposed": [
-     "full names",
-     "Social Security numbers",
-     "government identification numbers",
-     "driver’s license numbers",
-     "state identification numbers",
-     "financial account numbers"
-    ]
-   },
-   "class_definition": "“All individuals residing in the United States who were sent notice by or on behalf of Defendant Bauer Built Inc. that their Personal Information was potentially affected by the April 2023 data security incident discovered by Bauer Built. Settlement Class membership is determined solely by Defendant’s records identifying the individuals to whom notice of the data breach was sent.”",
-   "subclasses": [],
-   "notice_id_required": true,
-   "notice_id_quote": "If you received notice, Bauer's records indicate that you are a Class Member and are entitled to benefits under the Settlement.",
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-31",
-     "quote": "If you are submitting a Claim Form online here , you must do so by December 31, 2026 ."
-    },
-    "opt_out": {
-     "date": "2026-12-01",
-     "quote": "The deadline to exclude yourself from the Settlement is December 1, 2026 ."
-    },
-    "objection": {
-     "date": "2026-12-01",
-     "quote": "To be considered by the Court, you must file your complete objection with the Clerk of the Court by December 1, 2026 ."
-    },
-    "final_approval_hearing": {
-     "date": "2027-01-27",
-     "quote": "The Court will hold a Final Approval Hearing on January 27, 2027, at 11:00 a.m. Central Time, via Zoom"
-    }
-   },
-   "fund_total_usd": null,
-   "fund_total_quote": null,
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 5000,
-   "benefits": [
-    {
-     "type": "credit_monitoring",
-     "summary": "Two years of three-bureau credit monitoring with $1,000,000 identity theft protection.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "You can enroll in two years of credit monitoring from the three credit bureaus. This benefit comes with $1,000,000.00 in identity theft protection."
-    },
-    {
-     "type": "documented_losses",
-     "summary": "Up to $500 for out-of-pocket expenses from the incident, with receipts.",
-     "max_usd": 500,
-     "needs_documents": true,
-     "quote": "You can get back up to $500.00 for out-of-pocket expenses."
-    },
-    {
-     "type": "documented_losses",
-     "summary": "Up to $5,000 for unreimbursed fraud or identity theft losses, with proof.",
-     "max_usd": 5000,
-     "needs_documents": true,
-     "quote": "You can be reimbursed up to $5,000.00 if you lost money because of fraud or identity theft."
-    },
-    {
-     "type": "lost_time",
-     "summary": "Up to 4 hours at $25/hour with short description; counts toward $500 cap.",
-     "max_usd": 100,
-     "needs_documents": false,
-     "quote": "You can claim up to 4 hours of time, at $25.00 per hour. The maximum lost time payment is $100.00 ."
-    },
-    {
-     "type": "cash_payment",
-     "summary": "One-time $45 payment instead of Option 1 benefits; no proof needed.",
-     "max_usd": 45,
-     "needs_documents": false,
-     "quote": "Instead of any of the benefits in Option 1, you can choose to get a one-time $45.00 payment."
-    }
-   ],
-   "losses_from": "2023-04-16",
-   "loss_window_quote": "The losses are covered only if they happened after April 16, 2023.",
-   "contact": "Questions? Contact the Settlement Administrator at info@BauerSecurityIncident.com or (888) 226-9511 .",
-   "sources": [
-    "https://bauersecurityincident.com/",
-    "https://bauersecurityincident.com/faq/",
-    "https://bauersecurityincident.com/dates/"
-   ],
-   "verified_at": "2026-12-16T05:03:59.168Z",
-   "first_seen": "2026-11-19",
-   "name": "Bauer Built",
-   "last_read_failed": "2026-12-31"
-  },
-  {
-   "slug": "roseland-community-hospital-association",
-   "kind": "data_breach",
-   "defendant": "Roseland Community Hospital Association",
-   "aliases": [
-    "Roseland"
-   ],
-   "case_name": "Hall, et al. v. Roseland Community Hospital Association",
-   "case_number": "2024CH10367",
-   "court": "Circuit Court of Cook County, Illinois, Chancery Division",
-   "administrator": "Kroll",
-   "official_site": "https://roselandsettlement.com/",
-   "claim_url": "https://forms.roselandsettlement.com/efiling/fr/eform/hallvroselandcommunityhospital_claimform/new?form-version=1",
-   "incident": {
-    "quote": "On or about June 2, 2024, Defendant experienced a data incident. Internal and external investigations determined that patients’ personally identifiable information (“PII”) and protected health information (“PHI”) (collectively, “Private Information”) was potentially impacted.",
-    "period": "on or about June 2, 2024",
-    "data_exposed": [
-     "names",
-     "addresses",
-     "date of birth",
-     "medical information",
-     "insurance information",
-     "driver’s license numbers",
-     "Social Security numbers"
-    ]
-   },
-   "class_definition": "The Settlement Class consists of all individuals whose Private Information was potentially compromised in the Data Incident and to whom Defendant sent an individual notification that they may have been affected by the Data Incident.",
-   "subclasses": [],
-   "notice_id_required": null,
-   "notice_id_quote": null,
-   "deadlines": {
-    "claim": {
-     "date": "2026-12-31",
-     "quote": "You must submit your Claim Form online no later than December 31, 2026, or mail your completed paper Claim Form so that it is postmarked no later than December 31, 2026."
-    },
-    "opt_out": {
-     "date": "2026-12-01",
-     "quote": "Your Request for Opt-Out Deadline must be postmarked by December 1, 2026"
-    },
-    "objection": {
-     "date": "2026-12-01",
-     "quote": "Your objection must be postmarked by December 1, 2026."
-    },
-    "final_approval_hearing": {
-     "date": "2027-01-06",
-     "quote": "The Final Approval Hearing is scheduled on January 6, 2027, at 9:30 a.m. CT."
-    }
-   },
-   "fund_total_usd": 650000,
-   "fund_total_quote": "the Defendant will pay $650,000.00 into a non-reversionary Settlement Fund to resolve the lawsuit.",
-   "class_size": null,
-   "class_size_quote": null,
-   "max_cash_usd": 5000,
-   "benefits": [
-    {
-     "type": "documented_losses",
-     "summary": "Reimbursement of unreimbursed losses from the Data Incident up to $5,000 with reasonable documentation and attestation.",
-     "max_usd": 5000,
-     "needs_documents": true,
-     "quote": "Cash Payment A – Documented Losses : Cash Payment of up to $5,000.00 for Documented Losses and expenses incurred as a result of the Data Incident; AND"
-    },
-    {
-     "type": "cash_payment",
-     "summary": "Pro rata cash payment estimated at $50; no documentation required.",
-     "max_usd": 50,
-     "needs_documents": false,
-     "quote": "The amount of Cash Payment B is estimated to be $50.00, but the payment amount may be adjusted on a pro rata (proportional) basis (see Question 11). No supporting documentation is required to file a Claim for Cash Payment B."
-    },
-    {
-     "type": "credit_monitoring",
-     "summary": "One year of Medical Records Monitoring (CyEx Medical Shield Complete) with identity theft insurance.",
-     "max_usd": null,
-     "needs_documents": false,
-     "quote": "The Medical Records Monitoring will include up to $1,000,000.00 of identity theft insurance coverage."
-    }
-   ],
-   "losses_from": null,
-   "loss_window_quote": null,
-   "contact": "you may contact the Settlement Administrator by telephone at (833) 453-3740",
-   "sources": [
-    "https://roselandsettlement.com/",
-    "https://roselandsettlement.com/faq"
-   ],
-   "verified_at": "2026-12-31T18:56:12.750Z",
-   "first_seen": "2026-11-19",
-   "name": "Roseland Community Hospital Association",
-   "last_read_failed": "2026-12-30"
-  },
   {
    "slug": "sonic-healthcare-u-s-a",
    "kind": "data_breach",
@@ -287,7 +96,7 @@
    "verified_at": "2026-12-28T21:32:43.702Z",
    "first_seen": "2026-11-19",
    "name": "Sonic Healthcare U.S.A.",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "riverside-resort-and-casino",
@@ -384,7 +193,7 @@
    "verified_at": "2026-12-16T05:08:57.914Z",
    "first_seen": "2026-11-19",
    "name": "Riverside Resort & Casino",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "red-coats",
@@ -475,7 +284,7 @@
    "verified_at": "2026-12-16T05:08:51.866Z",
    "first_seen": "2026-11-19",
    "name": "Red Coats",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "washington-gastroenterology",
@@ -555,7 +364,7 @@
    "sources": [
     "https://wagastrodataincidentsettlement.com/"
    ],
-   "verified_at": "2026-12-31T18:57:21.415Z",
+   "verified_at": "2027-01-01T19:01:16.562Z",
    "first_seen": "2026-11-19",
    "name": "Washington Gastroenterology"
   },
@@ -634,7 +443,7 @@
    "verified_at": "2026-12-28T21:34:29.989Z",
    "first_seen": "2026-11-19",
    "name": "Compumedics USA",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "new-york-school-of-interior-design",
@@ -740,7 +549,7 @@
    "verified_at": "2026-12-16T05:08:31.778Z",
    "first_seen": "2026-11-19",
    "name": "New York School of Interior Design",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "lowe-engineers",
@@ -843,7 +652,7 @@
    "verified_at": "2026-12-16T05:07:52.132Z",
    "first_seen": "2026-11-19",
    "name": "Lowe Engineers",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "renkim-corporation",
@@ -937,7 +746,7 @@
    "verified_at": "2026-12-16T05:08:55.149Z",
    "first_seen": "2026-11-19",
    "name": "Renkim Corporation",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "woodloch-pines",
@@ -1033,7 +842,7 @@
    "verified_at": "2026-12-16T05:10:10.112Z",
    "first_seen": "2026-11-19",
    "name": "Woodloch Pines",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "blue-ridge-rural-water-company",
@@ -1125,7 +934,7 @@
    "verified_at": "2026-12-16T05:04:13.631Z",
    "first_seen": "2026-11-19",
    "name": "Blue Ridge Rural Water Company",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "case-foods",
@@ -1209,7 +1018,7 @@
    "verified_at": "2026-12-16T05:04:48.398Z",
    "first_seen": "2026-11-19",
    "name": "Case Foods",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "vida-y-salud-health-systems",
@@ -1303,7 +1112,7 @@
    "verified_at": "2026-12-16T05:09:53.387Z",
    "first_seen": "2026-11-19",
    "name": "Vida Y Salud-Health Systems",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "davita",
@@ -1392,7 +1201,7 @@
    "verified_at": "2026-12-28T21:35:23.857Z",
    "first_seen": "2026-11-19",
    "name": "DaVita",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "hampton-regional-medical-center",
@@ -1476,7 +1285,7 @@
    "verified_at": "2026-12-06T19:22:23.074Z",
    "first_seen": "2026-11-19",
    "name": "Hampton Regional Medical Center",
-   "last_read_failed": "2026-12-31",
+   "last_read_failed": "2027-01-01",
    "stale": "The official site changed since it was read; check its dates there."
   },
   {
@@ -1581,7 +1390,7 @@
     "https://www.kiscosettlement.com/Dates",
     "https://www.kiscosettlement.com/Content/Docs/Long%20Form%20Notice.pdf"
    ],
-   "verified_at": "2026-12-31T18:54:15.453Z",
+   "verified_at": "2027-01-01T18:58:16.018Z",
    "first_seen": "2026-11-19",
    "name": "Kisco Senior Living"
   },
@@ -1674,7 +1483,7 @@
     "https://coaldatasettlement.com/",
     "https://coaldatasettlement.com/faq"
    ],
-   "verified_at": "2026-12-22T18:01:38.012Z",
+   "verified_at": "2027-01-01T18:55:23.744Z",
    "first_seen": "2026-11-19",
    "name": "Warrior Met Coal",
    "last_read_failed": "2026-12-31"
@@ -1761,7 +1570,7 @@
     "https://columbiauniversitydatasettlement.com/",
     "https://columbiauniversitydatasettlement.com/faqs"
    ],
-   "verified_at": "2026-12-31T18:51:23.386Z",
+   "verified_at": "2027-01-01T18:55:26.142Z",
    "first_seen": "2026-11-19",
    "name": "Columbia University"
   },
@@ -1841,7 +1650,7 @@
     "https://www.wmgdatasettlement.com/",
     "https://www.wmgdatasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-31T18:57:23.822Z",
+   "verified_at": "2027-01-01T19:01:18.887Z",
    "first_seen": "2026-11-19",
    "name": "Warner Music Group Corp."
   },
@@ -1938,7 +1747,7 @@
    "verified_at": "2026-12-16T05:05:18.732Z",
    "first_seen": "2026-11-19",
    "name": "The Cornwell Quality Tools Company",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "dental-intelligence-privacy",
@@ -2013,7 +1822,7 @@
    "verified_at": "2026-12-16T05:05:42.403Z",
    "first_seen": "2026-11-19",
    "name": "Dental Intelligence",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "doctors-imaging-group",
@@ -2096,7 +1905,7 @@
    "verified_at": "2026-12-28T21:35:06.870Z",
    "first_seen": "2026-11-19",
    "name": "Doctors Imaging Group",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "academy-mortgage-corporation",
@@ -2183,7 +1992,7 @@
     "https://academymortgagesettlement.com/",
     "https://academymortgagesettlement.com/faq"
    ],
-   "verified_at": "2026-12-28T21:32:36.426Z",
+   "verified_at": "2027-01-01T18:53:33.460Z",
    "first_seen": "2026-11-19",
    "name": "Academy Mortgage Corporation",
    "last_read_failed": "2026-12-31"
@@ -2280,7 +2089,7 @@
    "verified_at": "2026-12-16T05:09:41.108Z",
    "first_seen": "2026-11-19",
    "name": "The Merchant of Tennis",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "dothouse-health",
@@ -2366,7 +2175,7 @@
    "verified_at": "2026-12-16T05:05:45.192Z",
    "first_seen": "2026-11-19",
    "name": "DotHouse Health",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "johnson-controls",
@@ -2452,7 +2261,7 @@
    "verified_at": "2026-12-28T21:37:28.144Z",
    "first_seen": "2026-11-19",
    "name": "Johnson Controls",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "yuma-regional-medical-center",
@@ -2541,7 +2350,7 @@
     "https://www.yumasettlement.com/",
     "https://www.yumasettlement.com/faqs/"
    ],
-   "verified_at": "2026-12-31T18:57:32.604Z",
+   "verified_at": "2027-01-01T19:01:26.826Z",
    "first_seen": "2026-11-19",
    "name": "Yuma Regional Medical Center"
   },
@@ -2657,7 +2466,7 @@
    "verified_at": "2026-12-16T05:07:04.121Z",
    "first_seen": "2026-11-19",
    "name": "International Coffee & Tea",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "covenant-health",
@@ -2754,7 +2563,7 @@
    "verified_at": "2026-12-22T18:01:55.776Z",
    "first_seen": "2026-11-19",
    "name": "Covenant Health",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   },
   {
    "slug": "amisub-sfh-privacy",
@@ -2830,7 +2639,7 @@
    "verified_at": "2026-12-16T05:09:29.742Z",
    "first_seen": "2026-11-19",
    "name": "AMISUB (SFH)",
-   "last_read_failed": "2026-12-31"
+   "last_read_failed": "2027-01-01"
   }
  ]
 }
